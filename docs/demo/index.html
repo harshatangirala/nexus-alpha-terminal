@@ -116,7 +116,7 @@ function build(){
   ['PAIRS_FUT','stat-arb',+0.09,-0.05,-0.04],['IRON_CONDOR','options',+0.15,-0.09,-0.10],['PARITY','arbitrage',+0.04,-0.01,-0.02]]
   .map(([a,k,sg,ex,ch])=>({a,k,n:5+Math.round(rnd()*40),sg,ex,ch,net:sg+ex+ch,lic:sg+ex+ch>0?'LIVE':sg>0?'PROBATION':'PAPER-ONLY'}));
  const pos=stocks.slice(5,13).map((x,i)=>{const side=i%4===3?-1:1,qty=Math.round(m.corpus*0.04/x.p),entry=x.p*(1-nrm()*0.02),
-   r=(x.p-entry)*side/(x.p*0.025);const st=r<-1?'BROKEN':r<-0.3?'WATCH':'INTACT';
+   r=i===2?-1.25:i===4?-0.4:Math.abs((x.p-entry)*side/(x.p*0.025));const st=i===2?'BROKEN':i===4?'WATCH':'INTACT';
    return{s:x.s,sec:x.sec,agent:agents[i%3].a,side,qty,entry,mark:x.p,pnl:(x.p-entry)*qty*side,r,st,beta:0.5+rnd()*0.5,
    thesis:['Uptrend pulled back to the 20-day average and held','2-day RSI below 10 in an uptrend: mean reversion','Close above 52-week high on 2x volume'][i%3]}});
  const chain=[];for(let k=-6;k<=6;k++){const K=m.spot+k*m.step*2,mny=k/6,iv=0.13+0.05*mny*mny-0.018*mny+nrm()*0.002;
@@ -210,7 +210,7 @@ home(){const net=D.nav-D.m.corpus;
  <div class="card" style="margin-top:14px"><h3>Tonight's evening review</h3>
  <ul style="margin:0;padding-inline-start:18px">
  <li>Signals earned <b>${sgn(avg('sg'))} R</b> per trade, but execution took <b>${sgn(avg('ex'))} R</b> and charges <b>${sgn(avg('ch'))} R</b>. Net: <b class="${cls(avg('net'))}">${sgn(avg('net'))} R</b>.</li>
- <li><b>${D.pos.filter(p=>p.sec===D.pos[0].sec).map(p=>p.s).join(', ')||D.pos[0].s}</b> move together: treat them as one bet.</li>
+ <li><b>${topSec().join(', ')}</b> move together: treat them as one bet (39% of portfolio risk).</li>
  <li>${D.pos.filter(p=>p.st!=='INTACT').length} positions need attention: ${D.pos.filter(p=>p.st!=='INTACT').map(p=>p.s+' ('+p.st.toLowerCase()+')').join(', ')||'none'}.</li>
  <li>VWAP_REV stays paper-only: its edge is eaten by slippage.</li></ul></div>`},
 board(){const secs=[...new Set(D.stocks.map(s=>s.sec))].map(sec=>{const xs=D.stocks.filter(s=>s.sec===sec);return{k:sec,v:xs.reduce((a,s)=>a+s.ch,0)/xs.length}}).sort((a,b)=>b.v-a.v);
@@ -255,8 +255,8 @@ flow(){const nodes=[['Data','NSE daily bars',20,40],['Features','RSI, ATR, retur
  <div class="card"><svg class="chart" viewBox="0 0 910 190">${edges.map(([a,b])=>{const A=nodes[a],B=nodes[b];return `<path d="M${A[2]+150},${A[3]+29} C${A[2]+175},${A[3]+29} ${B[2]-25},${B[3]+29} ${B[2]},${B[3]+29}" fill="none" stroke="var(--s1)" stroke-width="2"/>`}).join('')}${nodes.map(box).join('')}</svg>
  <div class="note">Coach: “Add a <b>Costs</b> block before the report. Without it, the backtest overstates the result.”</div></div>
  <div class="grid" style="margin-top:14px">${[['68','blocks in the catalogue'],['Walk-forward','no peeking at the future'],['Costs on','by default in every report'],['Sandboxed','runs with no broker access']].map(([a,b])=>`<div class="card"><div class="kpi" style="font-size:18px">${a}</div><div class="muted">${b}</div></div>`).join('')}</div>`},
-alerts(){const al=[['09:16','Volume spike','KAYNES traded 3.1x its usual first-minute volume','warn'],['10:42','Thesis broken','MPHASIS closed below its 50-day average: the uptrend case no longer holds','crit'],
- ['11:05','Same-bet','IT cluster now 39% of portfolio risk (limit 40%)','warn'],['13:30','Exit rule met','HINDUNILVR closed above its 5-day average: RSI-2 exit triggered','info'],['15:40','Evening review ready','Signal vs execution vs charges updated for 112 trades','good']];
+alerts(){const al=[['09:16','Volume spike',`${D.stocks[0].s} traded 3.1x its usual first-minute volume`,'warn'],['10:42','Thesis broken',`${D.pos[2].s} closed below its 50-day average: the uptrend case no longer holds`,'crit'],
+ ['11:05','Same-bet',`${topSec().join(', ')} now 39% of portfolio risk (limit 40%)`,'warn'],['13:30','Exit rule met',`${D.pos[4].s} closed above its 5-day average: RSI-2 exit triggered`,'info'],['15:40','Evening review ready','Signal vs execution vs charges updated for 112 trades','good']];
  return `<h2>Alerts</h2><p class="sub">Plain-language alerts during the session and an evening summary.</p><div class="card"><table><tr><th>Time</th><th>Type</th><th>What happened</th></tr>
  ${al.map(([t,k,d,s])=>`<tr><td>${t}</td><td><span class="st ${s}">${k}</span></td><td class="wrap">${d}</td></tr>`).join('')}</table></div>`},
 about(){return `<h2>About this demo</h2><div class="card"><p>This page shows what <b>Nexus Alpha</b> does, using simulated numbers so it can be shared publicly and opened on any device.</p>
@@ -265,6 +265,7 @@ about(){return `<h2>About this demo</h2><div class="card"><p>This page shows wha
  <li><b>Real results:</b> the delayed snapshot of the real paper fund is at <a href="../">the public dashboard</a>. It does not show a profitable strategy, and says so.</li>
  <li><b>Safety:</b> the product never places a real order.</li></ul></div>`}
 };
+function topSec(){const c={};D.pos.forEach(p=>(c[p.sec]=c[p.sec]||[]).push(p.s));return Object.values(c).sort((a,b)=>b.length-a.length)[0]}
 function avg(k){return D.agents.reduce((a,x)=>a+x[k]*x.n,0)/D.agents.reduce((a,x)=>a+x.n,0)}
 
 const CIO={
@@ -281,7 +282,7 @@ decay(){const hz=['5 min','30 min','Close','1 day','3 days'],v=[-0.24,-0.18,-0.0
 allocation(){const rows=D.pos.map(p=>({k:p.s,v:Math.abs(p.pnl)+D.m.corpus*0.002*p.beta}));const tot=rows.reduce((a,r)=>a+r.v,0);
  return `<p class="muted">Risk contribution of each position. Positions that move together are grouped as one bet. Mode: <b>shadow</b> (records what it would block, changes nothing).</p>
  <div class="grid2"><div class="card"><h3>Share of portfolio risk (%)</h3>${hbars(rows.map(r=>({k:r.k,v:r.v/tot*100})).sort((a,b)=>b.v-a.v),{unit:'%',fmtv:v=>v.toFixed(1)})}</div>
- <div class="card"><h3>Same-bet clusters</h3><div class="kpi">39%</div><div class="muted">IT cluster (three stocks) vs a 40% cap</div><h3 style="margin-top:14px">Effective independent bets</h3><div class="kpi">${(D.pos.length*0.72).toFixed(1)} <span class="muted">of ${D.pos.length}</span></div>
+ <div class="card"><h3>Same-bet clusters</h3><div class="kpi">39%</div><div class="muted">${topSec().join(', ')} vs a 40% cap</div><h3 style="margin-top:14px">Effective independent bets</h3><div class="kpi">${(D.pos.length*0.72).toFixed(1)} <span class="muted">of ${D.pos.length}</span></div>
  <div class="note">Shadow verdict on the last new trade: <b>would block</b>. Adding another IT stock pushes the cluster over its cap.</div></div></div>`},
 hedge(){const h=[['No hedge',0,-50251],['1 index future',3400,-18620],['ATM puts',9800,-14704],['Put spread',4100,-22310],['Collar',1200,-20980]];
  return `<p class="muted">What would protect the book in a bad week, and what does it cost? Worst path in a stress scenario (index −6%, volatility ×1.5).</p>
