@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus Alpha: product demo (simulated data)</title>
+<style>
+:root{--plane:#f9f9f9;--surface:#ffffff;--ink:#191919;--ink2:#666666;--line:#e3e3e3;--grid:#efefef;
+--s1:#257de0;--s2:#f47230;--s3:#00b894;--s4:#f2a600;--s5:#ee7fac;--s6:#008a17;--s7:#6a4ce2;--s8:#ec4647;
+--good:#0aac23;--warn:#fbb315;--serious:#f18a59;--crit:#dc3c3d;--accent:#1b64be;--chip:#eef3fb}
+@media (prefers-color-scheme:dark){:root{--plane:#0b0b0b;--surface:#191919;--ink:#efefef;--ink2:#9c9c9c;--line:#333;--grid:#262626;
+--s1:#338ced;--s2:#e76624;--s3:#00a888;--s4:#d28e05;--s5:#e24d8b;--s6:#0aac23;--s7:#9887ef;--s8:#eb6263;--accent:#6aabf1;--chip:#1d2736}}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--plane);color:var(--ink)}
+.banner{background:#fff1c2;color:#3d2c00;padding:7px 16px;font-size:13px;border-bottom:1px solid #e0c060;text-align:center}
+.banner b{letter-spacing:.04em}
+header{display:flex;align-items:center;gap:14px;padding:10px 16px;background:var(--surface);border-bottom:1px solid var(--line);flex-wrap:wrap}
+header h1{font-size:17px;margin:0}
+header .sp{flex:1}
+select,button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.layout{display:flex;min-height:calc(100vh - 90px)}
+nav{width:210px;background:var(--surface);border-inline-end:1px solid var(--line);padding:10px 8px;flex-shrink:0}
+nav a{display:block;padding:7px 10px;border-radius:6px;color:var(--ink);text-decoration:none;margin-bottom:2px}
+nav a.on{background:var(--chip);font-weight:600}
+nav small{display:block;color:var(--ink2);padding:10px 10px 4px;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+main{flex:1;padding:18px 22px;min-width:0}
+h2{margin:0 0 4px;font-size:20px}
+.sub{color:var(--ink2);margin:0 0 16px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+.grid2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(380px,1fr))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card h3{margin:0 0 8px;font-size:14px}
+.tile{cursor:pointer}.tile:hover{border-color:var(--accent)}
+.kpi{font-size:24px;font-weight:650;margin:2px 0}
+.muted{color:var(--ink2);font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:start;white-space:nowrap}
+th{color:var(--ink2);font-weight:600;font-size:12px}
+td.num,th.num{text-align:end;font-variant-numeric:tabular-nums}
+td.wrap{white-space:normal}
+.up{color:var(--good)}.dn{color:var(--crit)}
+.st{display:inline-flex;align-items:center;gap:4px;padding:1px 8px;border-radius:10px;font-size:11px;font-weight:600}
+.st.good{background:color-mix(in srgb,var(--good) 18%,transparent)}
+.st.warn{background:color-mix(in srgb,var(--warn) 28%,transparent)}
+.st.crit{background:color-mix(in srgb,var(--crit) 18%,transparent)}
+.st.info{background:var(--chip)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{border-radius:16px}
+svg text{fill:var(--ink2);font-size:11px}
+.chart{width:100%;height:auto;display:block}
+.tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.15);display:none;z-index:9}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--ink2);margin:4px 0 6px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-inline-end:5px;vertical-align:-1px}
+.note{background:var(--chip);border-radius:8px;padding:9px 12px;font-size:13px;margin:10px 0}
+.flowbox rect{fill:var(--surface);stroke:var(--line)}
+.flowbox text{fill:var(--ink);font-size:12px}
+.planned{opacity:.55}
+.pill{display:inline-block;background:var(--chip);border-radius:10px;padding:0 8px;font-size:11px;margin-inline-start:6px;color:var(--ink2)}
+@media (max-width:760px){nav{display:none}.layout{display:block}}
+</style>
+</head>
+<body>
+<div class="banner"><b>DEMO</b> · <span data-t="banner">Every number on this page is simulated to show how the product works. It is not real trading, not live data and not investment advice.</span></div>
+<header>
+  <h1>Nexus Alpha <span class="muted" data-t="tag">AI research desk for traders</span></h1>
+  <span class="sp"></span>
+  <label class="muted"><span data-t="market">Market</span>
+    <select id="mkt">
+      <option value="IN">India · NSE (prototype)</option>
+      <option value="US">United States (planned)</option>
+      <option value="EM">Gulf &amp; emerging (planned)</option>
+    </select></label>
+  <button id="lang" title="Arabic preview">العربية</button>
+</header>
+<div class="layout">
+<nav id="nav"></nav>
+<main id="main"></main>
+</div>
+<div class="tip" id="tip"></div>
+
+<script>
+// ---------- deterministic simulated data ----------
+let seed=7;function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}
+function nrm(){let u=0,v=0;while(!u)u=rnd();while(!v)v=rnd();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v)}
+const fmt=(v,d=0)=>v.toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:d});
+const sgn=(v,d=2)=>(v>=0?'+':'')+v.toFixed(d);
+const cls=v=>v>=0?'up':'dn';
+
+const MARKETS={
+ IN:{cur:'₹',idx:['NIFTY 50','BANK NIFTY','FIN NIFTY','MIDCAP NIFTY','INDIA VIX'],idxLvl:[25660,58210,27140,14450,13.4],
+   stocks:[['RELIANCE','Energy',1512],['HDFCBANK','Financials',1984],['INFY','IT',1876],['TCS','IT',4210],['ICICIBANK','Financials',1402],
+   ['SUNPHARMA','Healthcare',2170],['HCLTECH','IT',1990],['MPHASIS','IT',2394],['PERSISTENT','IT',6120],['HINDUNILVR','FMCG',2177],
+   ['LT','Capital Goods',3890],['TATAMOTORS','Auto',912],['SAIL','Metals',148],['KAYNES','Capital Goods',6610],['MCX','Financials',8280],['GLENMARK','Healthcare',1688]],
+   fut:'NIFTY',spot:25660,step:50,corpus:5000000},
+ US:{cur:'$',idx:['S&P 500','NASDAQ 100','DOW 30','RUSSELL 2000','VIX'],idxLvl:[6820,24510,47210,2480,15.1],
+   stocks:[['AAPL','Tech',242],['MSFT','Tech',512],['NVDA','Semis',188],['AMZN','Consumer',231],['JPM','Financials',301],['XOM','Energy',117],
+   ['UNH','Healthcare',344],['LLY','Healthcare',812],['AVGO','Semis',351],['META','Tech',702],['V','Financials',352],['COST','Consumer',968]],
+   fut:'ES',spot:6820,step:25,corpus:60000},
+ EM:{cur:'AED ',idx:['DFM General','ADX General','TASI (Saudi)','MSCI EM','Hang Seng'],idxLvl:[6120,10040,11280,1340,25610],
+   stocks:[['EMAAR','Real Estate',14.6],['FAB','Financials',16.8],['ADNOCDIST','Energy',3.6],['ETISALAT','Telecom',18.2],['DEWA','Utilities',2.7],
+   ['ALDAR','Real Estate',8.9],['ARAMCO','Energy',25.1],['ALRAJHI','Financials',96.4],['TENCENT','Tech',512],['TSMC','Semis',1120]],
+   fut:'DFMGI',spot:6120,step:20,corpus:220000}
+};
+let M='IN',D=null;
+function build(){
+ seed= M==='IN'?7:M==='US'?11:13;
+ const m=MARKETS[M];
+ const stocks=m.stocks.map(([s,sec,p])=>{const ch=nrm()*1.6;return{s,sec,p:p*(1+ch/100),ch,vol:Math.round(5e5+rnd()*9e6),rsi:Math.round(30+rnd()*45)}});
+ const idx=m.idx.map((n,i)=>({n,l:m.idxLvl[i],ch:nrm()*0.8}));
+ // equity curve of paper fund (90 sessions)
+ let nav=m.corpus,pts=[],gross=0,charges=0;
+ for(let d=0;d<90;d++){const g=nav*(nrm()*0.0042+0.00035);const c=nav*0.00022;gross+=g;charges+=c;nav+=g-c;pts.push({d,nav,bench:m.corpus*(1+0.0004*d+nrm()*0.002)})}
+ const agents=[['TREND_PULLBACK','swing',+0.31,-0.12,-0.07],['RSI2_MR','swing',+0.22,-0.10,-0.08],['BREAKOUT_52W','swing',+0.18,-0.15,-0.06],
+  ['VWAP_REV','intraday',-0.02,-0.42,-0.18],['ORB','intraday',-0.22,-0.12,-0.06],['VOL_SPIKE','intraday',+0.12,-0.08,-0.05],
+  ['PAIRS_FUT','stat-arb',+0.09,-0.05,-0.04],['IRON_CONDOR','options',+0.15,-0.09,-0.10],['PARITY','arbitrage',+0.04,-0.01,-0.02]]
+  .map(([a,k,sg,ex,ch])=>({a,k,n:5+Math.round(rnd()*40),sg,ex,ch,net:sg+ex+ch,lic:sg+ex+ch>0?'LIVE':sg>0?'PROBATION':'PAPER-ONLY'}));
+ const pos=stocks.slice(5,13).map((x,i)=>{const side=i%4===3?-1:1,qty=Math.round(m.corpus*0.04/x.p),entry=x.p*(1-nrm()*0.02),
+   r=(x.p-entry)*side/(x.p*0.025);const st=r<-1?'BROKEN':r<-0.3?'WATCH':'INTACT';
+   return{s:x.s,sec:x.sec,agent:agents[i%3].a,side,qty,entry,mark:x.p,pnl:(x.p-entry)*qty*side,r,st,beta:0.5+rnd()*0.5,
+   thesis:['Uptrend pulled back to the 20-day average and held','2-day RSI below 10 in an uptrend: mean reversion','Close above 52-week high on 2x volume'][i%3]}});
+ const chain=[];for(let k=-6;k<=6;k++){const K=m.spot+k*m.step*2,mny=k/6,iv=0.13+0.05*mny*mny-0.018*mny+nrm()*0.002;
+  chain.push({K,civ:iv,piv:iv+0.004,coi:Math.round(2e5+rnd()*2e6*(1-Math.abs(mny))),poi:Math.round(2e5+rnd()*2e6*(1-Math.abs(mny))),
+  cltp:Math.max(1,(m.spot-K)>0?m.spot-K+40*(1-Math.abs(mny)):60*Math.exp(-3*mny)),pltp:Math.max(1,(K-m.spot)>0?K-m.spot+40*(1-Math.abs(mny)):60*Math.exp(3*mny))})}
+ D={m,stocks,idx,pts,nav,gross,charges,agents,pos,chain};
+}
+
+// ---------- i18n (Arabic preview) ----------
+const AR={banner:'كل الأرقام في هذه الصفحة محاكاة لتوضيح طريقة عمل المنتج. ليست تداولاً حقيقياً ولا بيانات حية ولا نصيحة استثمارية.',
+ tag:'مكتب أبحاث بالذكاء الاصطناعي للمتداولين',market:'السوق',
+ home:'الرئيسية',board:'لوحة السوق',fno:'العقود الآجلة والخيارات',fund:'صندوق تجريبي بالذكاء الاصطناعي',cio:'مكتب كبير مسؤولي الاستثمار',
+ recs:'التوصيات',flow:'استوديو سير العمل',alerts:'التنبيهات',about:'عن المنتج',product:'المنتج',research:'البحث والمخاطر',build:'البناء'};
+let lang='en';
+const T=(k,en)=>lang==='ar'&&AR[k]?AR[k]:en;
+document.getElementById('lang').onclick=()=>{lang=lang==='en'?'ar':'en';document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.getElementById('lang').textContent=lang==='ar'?'English':'العربية';
+ document.querySelectorAll('[data-t]').forEach(e=>{if(!e.dataset.en)e.dataset.en=e.textContent;e.textContent=T(e.dataset.t,e.dataset.en)});render()};
+document.getElementById('mkt').onchange=e=>{M=e.target.value;build();render()};
+
+// ---------- tooltip ----------
+const tip=document.getElementById('tip');
+function showTip(ev,h){tip.innerHTML=h;tip.style.display='block';tip.style.left=Math.min(ev.clientX+14,innerWidth-230)+'px';tip.style.top=(ev.clientY+14)+'px'}
+function hideTip(){tip.style.display='none'}
+document.addEventListener('mouseover',e=>{const t=e.target.closest('[data-tip]');if(t)showTip(e,t.dataset.tip)});
+document.addEventListener('mousemove',e=>{const t=e.target.closest('[data-tip]');if(t)showTip(e,t.dataset.tip)});
+document.addEventListener('mouseout',e=>{if(e.target.closest('[data-tip]'))hideTip()});
+
+// ---------- charts ----------
+function lineChart(series,{w=760,h=240,yfmt=v=>fmt(v),xlab=i=>'Day '+(i+1)}={}){
+ const all=series.flatMap(s=>s.v),lo=Math.min(...all),hi=Math.max(...all),n=series[0].v.length,L=64,R=86,T=12,B=26;
+ const X=i=>L+i*(w-L-R)/(n-1),Y=v=>T+(hi-v)/(hi-lo||1)*(h-T-B);
+ let g='';for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;g+=`<line x1="${L}" x2="${w-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${yfmt(v)}</text>`}
+ const id='c'+Math.round(rnd()*1e9);
+ const paths=series.map(s=>`<polyline fill="none" stroke="${s.c}" stroke-width="2" stroke-linejoin="round" points="${s.v.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join(' ')}"/>
+  <text x="${w-R+6}" y="${Y(s.v[n-1])+4}" style="fill:var(--ink)">${s.name}</text>`).join('');
+ setTimeout(()=>{const el=document.getElementById(id);if(!el)return;const cross=el.querySelector('.x');
+  el.onmousemove=ev=>{const r=el.getBoundingClientRect(),px=(ev.clientX-r.left)*w/r.width,i=Math.max(0,Math.min(n-1,Math.round((px-L)/(w-L-R)*(n-1))));
+   cross.setAttribute('x1',X(i));cross.setAttribute('x2',X(i));cross.style.display='';
+   showTip(ev,`<b>${xlab(i)}</b><br>`+series.map(s=>`<i style="display:inline-block;width:9px;height:9px;background:${s.c};border-radius:2px"></i> ${s.name}: ${yfmt(s.v[i])}`).join('<br>'))};
+  el.onmouseleave=()=>{cross.style.display='none';hideTip()}},0);
+ return `<svg id="${id}" class="chart" viewBox="0 0 ${w} ${h}" role="img">${g}${paths}<line class="x" y1="${T}" y2="${h-B}" stroke="var(--ink2)" stroke-dasharray="3 3" style="display:none"/>
+  <text x="${L}" y="${h-6}">${xlab(0)}</text><text x="${w-R}" y="${h-6}" text-anchor="end">${xlab(n-1)}</text></svg>`;
+}
+function hbars(rows,{w=520,unit='',colorFn=()=>'var(--s1)',fmtv=v=>v.toFixed(2)}={}){
+ const max=Math.max(...rows.map(r=>Math.abs(r.v)))||1,has=rows.some(r=>r.v<0),L=120,mid=has?L+(w-L-50)/2:L,span=has?(w-L-50)/2:(w-L-50),bh=18,gap=6;
+ let s='';rows.forEach((r,i)=>{const y=6+i*(bh+gap),len=Math.abs(r.v)/max*span,x=r.v<0?mid-len:mid;
+  s+=`<text x="${L-8}" y="${y+13}" text-anchor="end" style="fill:var(--ink)">${r.k}</text><rect data-tip="<b>${r.k}</b><br>${fmtv(r.v)}${unit}" x="${x}" y="${y}" width="${Math.max(2,len)}" height="${bh}" rx="4" fill="${colorFn(r)}"/>
+  <text x="${r.v<0?x-4:x+len+4}" y="${y+13}" text-anchor="${r.v<0?'end':'start'}">${fmtv(r.v)}${unit}</text>`});
+ const h=6+rows.length*(bh+gap);
+ return `<svg class="chart" viewBox="0 0 ${w} ${h}">${has?`<line x1="${mid}" x2="${mid}" y1="0" y2="${h}" stroke="var(--ink2)"/>`:''}${s}</svg>`;
+}
+function stacked(rows,parts,{w=620}={}){ // diverging stacked per row (signal/exec/charges)
+ const L=120,mid=L+(w-L-20)/2,span=(w-L-20)/2,max=Math.max(...rows.map(r=>Math.max(parts.reduce((a,p)=>a+Math.max(0,r[p.k]),0),-parts.reduce((a,p)=>a+Math.min(0,r[p.k]),0))))||1,bh=18,gap=8;
+ let s='';rows.forEach((r,i)=>{const y=4+i*(bh+gap);let pos=mid,neg=mid;
+  s+=`<text x="${L-8}" y="${y+13}" text-anchor="end" style="fill:var(--ink)">${r.a}</text>`;
+  parts.forEach(p=>{const v=r[p.k],len=Math.abs(v)/max*span;if(len<0.5)return;const x=v>=0?pos:neg-len;
+   s+=`<rect data-tip="<b>${r.a}</b><br>${p.n}: ${sgn(v)} R<br>Net: ${sgn(r.net)} R" x="${x+1}" y="${y}" width="${Math.max(1,len-2)}" height="${bh}" rx="3" fill="${p.c}"/>`;
+   if(v>=0)pos+=len;else neg-=len});
+  s+=`<text x="${w-4}" y="${y+13}" text-anchor="end" class="${cls(r.net)}" style="fill:${r.net>=0?'var(--good)':'var(--crit)'}">${sgn(r.net)}</text>`});
+ const h=4+rows.length*(bh+gap);
+ return `<div class="legend">${parts.map(p=>`<span><i style="background:${p.c}"></i>${p.n}</span>`).join('')}<span>Net R at right</span></div>
+ <svg class="chart" viewBox="0 0 ${w} ${h}"><line x1="${mid}" x2="${mid}" y1="0" y2="${h}" stroke="var(--ink2)"/>${s}</svg>`;
+}
+const status=s=>({INTACT:'<span class="st good">✓ INTACT</span>',WATCH:'<span class="st warn">! WATCH</span>',BROKEN:'<span class="st crit">✕ BROKEN</span>',
+ LIVE:'<span class="st good">✓ LIVE</span>',PROBATION:'<span class="st warn">! PROBATION</span>','PAPER-ONLY':'<span class="st crit">✕ PAPER-ONLY</span>'}[s]||`<span class="st info">${s}</span>`);
+
+// ---------- pages ----------
+const PAGES=[
+ ['product',null,'Product'],['home','home','Home'],['board','board','Market board'],['fno','fno','Futures & options'],
+ ['research',null,'Research & risk'],['fund','fund','AI paper fund'],['cio','cio','CIO desk'],['recs','recs','Recommendations'],
+ ['build',null,'Build'],['flow','flow','Workflow studio'],['alerts','alerts','Alerts'],['about','about','About this demo']];
+let page='home',cioTab='thesis';
+function nav(){document.getElementById('nav').innerHTML=PAGES.map(([id,k,n])=>k===null?`<small>${T(id,n)}</small>`:`<a href="#${id}" class="${page===id?'on':''}">${T(k,n)}</a>`).join('')}
+window.onhashchange=()=>{const h=location.hash.slice(1).split('/');page=PAGES.some(p=>p[0]===h[0]&&p[1])?h[0]:'home';if(h[1])cioTab=h[1];render()};
+const cur=v=>D.m.cur+fmt(v);
+const planned=()=>M==='IN'?'':`<div class="note"><b>Planned market.</b> The working prototype covers India (NSE). This view shows how the same desk would look for ${M==='US'?'US stocks':'Gulf and emerging markets'}, with simulated numbers.</div>`;
+
+const P={
+home(){const net=D.nav-D.m.corpus;
+ const tiles=[['board','Market board',`${D.stocks.length} stocks · ${D.idx.length} indices`,'Live prices, sectors, movers'],
+  ['fno','Futures & options',`${D.m.fut} chain · IV smile`,'Option chains, open interest, volatility'],
+  ['fund','AI paper fund',`${cur(D.nav)} (${sgn(net/D.m.corpus*100)}%)`,`${D.agents.length} strategy agents trade on paper`],
+  ['cio','CIO desk','9 review views','Is it working? What did costs take?'],
+  ['recs','Recommendations','7 agents + CIO','Ranked ideas with expected value after costs'],
+  ['flow','Workflow studio','Drag-and-drop ML','Build and test a strategy without code']];
+ return `<h2>Good evening</h2><p class="sub">One place to see the market, run strategies on paper and check every evening whether they are really working.</p>${planned()}
+ <div class="grid">${D.idx.map(x=>`<div class="card"><div class="muted">${x.n}</div><div class="kpi">${fmt(x.l,x.l<100?2:0)}</div><span class="${cls(x.ch)}">${sgn(x.ch)}%</span></div>`).join('')}</div>
+ <h3 style="margin:22px 0 10px">What the product does</h3>
+ <div class="grid">${tiles.map(([id,n,k,d])=>`<a class="card tile" href="#${id}" style="color:inherit;text-decoration:none"><h3>${n}</h3><div class="kpi" style="font-size:16px">${k}</div><div class="muted">${d}</div></a>`).join('')}</div>
+ <div class="card" style="margin-top:14px"><h3>Tonight's evening review</h3>
+ <ul style="margin:0;padding-inline-start:18px">
+ <li>Signals earned <b>${sgn(avg('sg'))} R</b> per trade, but execution took <b>${sgn(avg('ex'))} R</b> and charges <b>${sgn(avg('ch'))} R</b>. Net: <b class="${cls(avg('net'))}">${sgn(avg('net'))} R</b>.</li>
+ <li><b>${D.pos.filter(p=>p.sec===D.pos[0].sec).map(p=>p.s).join(', ')||D.pos[0].s}</b> move together: treat them as one bet.</li>
+ <li>${D.pos.filter(p=>p.st!=='INTACT').length} positions need attention: ${D.pos.filter(p=>p.st!=='INTACT').map(p=>p.s+' ('+p.st.toLowerCase()+')').join(', ')||'none'}.</li>
+ <li>VWAP_REV stays paper-only: its edge is eaten by slippage.</li></ul></div>`},
+board(){const secs=[...new Set(D.stocks.map(s=>s.sec))].map(sec=>{const xs=D.stocks.filter(s=>s.sec===sec);return{k:sec,v:xs.reduce((a,s)=>a+s.ch,0)/xs.length}}).sort((a,b)=>b.v-a.v);
+ return `<h2>Market board</h2><p class="sub">Prices, daily change and momentum for the watchlist. Hover a bar for its value.</p>${planned()}
+ <div class="grid2"><div class="card"><h3>Watchlist</h3><table><tr><th>Symbol</th><th>Sector</th><th class="num">Price</th><th class="num">Change</th><th class="num">Volume</th><th class="num">RSI(14)</th></tr>
+ ${D.stocks.map(s=>`<tr><td><b>${s.s}</b></td><td>${s.sec}</td><td class="num">${fmt(s.p,2)}</td><td class="num ${cls(s.ch)}">${sgn(s.ch)}%</td><td class="num">${fmt(s.vol)}</td><td class="num">${s.rsi}</td></tr>`).join('')}</table></div>
+ <div class="card"><h3>Sector average change today (%)</h3>${hbars(secs,{unit:'%',colorFn:r=>r.v>=0?'var(--s1)':'var(--s2)'})}
+ <div class="legend"><span><i style="background:var(--s1)"></i>Up</span><span><i style="background:var(--s2)"></i>Down</span></div>
+ <h3 style="margin-top:16px">Top movers</h3>${hbars([...D.stocks].sort((a,b)=>Math.abs(b.ch)-Math.abs(a.ch)).slice(0,6).map(s=>({k:s.s,v:s.ch})),{unit:'%',colorFn:r=>r.v>=0?'var(--s1)':'var(--s2)'})}</div></div>`},
+fno(){const c=D.chain;
+ return `<h2>Futures &amp; options</h2><p class="sub">${D.m.fut} option chain with open interest and the implied-volatility smile.</p>${planned()}
+ <div class="grid2"><div class="card"><h3>Option chain · spot ${fmt(D.m.spot)}</h3><table><tr><th class="num">Call OI</th><th class="num">Call IV</th><th class="num">Call LTP</th><th class="num">Strike</th><th class="num">Put LTP</th><th class="num">Put IV</th><th class="num">Put OI</th></tr>
+ ${c.map(r=>`<tr ${r.K===D.m.spot?'style="background:var(--chip)"':''}><td class="num">${fmt(r.coi)}</td><td class="num">${(r.civ*100).toFixed(1)}%</td><td class="num">${fmt(r.cltp,1)}</td><td class="num"><b>${fmt(r.K)}</b></td><td class="num">${fmt(r.pltp,1)}</td><td class="num">${(r.piv*100).toFixed(1)}%</td><td class="num">${fmt(r.poi)}</td></tr>`).join('')}</table></div>
+ <div class="card"><h3>Volatility smile (implied vol by strike)</h3><div class="legend"><span><i style="background:var(--s1)"></i>Calls</span><span><i style="background:var(--s2)"></i>Puts</span></div>
+ ${lineChart([{name:'Calls',c:'var(--s1)',v:c.map(r=>r.civ*100)},{name:'Puts',c:'var(--s2)',v:c.map(r=>r.piv*100)}],{w:560,h:220,yfmt:v=>v.toFixed(1)+'%',xlab:i=>'Strike '+fmt(c[i].K)})}
+ <h3 style="margin-top:14px">Put/call open interest ratio</h3><div class="kpi">${(c.reduce((a,r)=>a+r.poi,0)/c.reduce((a,r)=>a+r.coi,0)).toFixed(2)}</div><div class="muted">Above 1: more puts open than calls.</div></div></div>`},
+fund(){const net=D.nav-D.m.corpus;
+ return `<h2>AI paper fund</h2><p class="sub">${D.agents.length} strategy agents trade a simulated ${cur(D.m.corpus)} fund. No real money, no real orders. A strategy earns real-money status only after passing its gates.</p>${planned()}
+ <div class="grid"><div class="card"><div class="muted">Fund value</div><div class="kpi">${cur(D.nav)}</div><span class="${cls(net)}">${sgn(net/D.m.corpus*100)}%</span></div>
+ <div class="card"><div class="muted">Gross result</div><div class="kpi">${cur(D.gross)}</div>before costs</div><div class="card"><div class="muted">Charges paid</div><div class="kpi">${cur(D.charges)}</div>brokerage, taxes, fees</div>
+ <div class="card"><div class="muted">Open positions</div><div class="kpi">${D.pos.length}</div>99% 1-day VaR ${cur(D.m.corpus*0.007)}</div></div>
+ <div class="card" style="margin-top:14px"><h3>Fund value vs market, 90 sessions</h3><div class="legend"><span><i style="background:var(--s1)"></i>Paper fund</span><span><i style="background:var(--s2)"></i>Buy-and-hold index</span></div>
+ ${lineChart([{name:'Fund',c:'var(--s1)',v:D.pts.map(p=>p.nav)},{name:'Index',c:'var(--s2)',v:D.pts.map(p=>p.bench)}],{yfmt:v=>D.m.cur+fmt(v/1000)+'k',xlab:i=>'Session '+(i+1)})}</div>
+ <div class="grid2" style="margin-top:14px"><div class="card"><h3>Strategy agents and their licence</h3><table><tr><th>Agent</th><th>Style</th><th class="num">Trades</th><th class="num">Net R</th><th>Status</th></tr>
+ ${D.agents.map(a=>`<tr><td><b>${a.a}</b></td><td>${a.k}</td><td class="num">${a.n}</td><td class="num ${cls(a.net)}">${sgn(a.net)}</td><td>${status(a.lic)}</td></tr>`).join('')}</table></div>
+ <div class="card"><h3>Open positions</h3><table><tr><th>Stock</th><th>Agent</th><th class="num">Qty</th><th class="num">Entry</th><th class="num">Mark</th><th class="num">P&amp;L</th></tr>
+ ${D.pos.map(p=>`<tr><td><b>${p.s}</b> ${p.side<0?'<span class="pill">short</span>':''}</td><td>${p.agent}</td><td class="num">${fmt(p.qty)}</td><td class="num">${fmt(p.entry,2)}</td><td class="num">${fmt(p.mark,2)}</td><td class="num ${cls(p.pnl)}">${fmt(p.pnl)}</td></tr>`).join('')}</table></div></div>`},
+cio(){const tabs=[['thesis','Thesis book'],['attribution','Where the money goes'],['decay','Signal decay'],['allocation','Same-bet allocator'],['hedge','Hedge lab'],['recall','Data recall'],['stops','Stop lab'],['surface','Vol surface & pricer'],['triage','Idea triage']];
+ return `<h2>CIO desk</h2><p class="sub">The second pair of eyes. Every evening it checks whether each strategy is really working and where the money went.</p>${planned()}
+ <div class="tabs">${tabs.map(([k,n])=>`<button class="${cioTab===k?'on':''}" onclick="location.hash='cio/${k}'">${n}</button>`).join('')}</div>${CIO[cioTab]()}`},
+recs(){const ideas=D.stocks.slice(0,7).map((s,i)=>({s:s.s,agent:['Momentum','Mean reversion','Breakout','Quality','Options flow','Event','Macro'][i],side:i%3===2?'SELL':'BUY',
+  p:0.45+rnd()*0.2,ev:(rnd()-0.35)*0.6,conf:Math.round(50+rnd()*40)})).sort((a,b)=>b.ev-a.ev);
+ return `<h2>Recommendations</h2><p class="sub">Seven specialist agents each propose ideas; a CIO agent ranks them by expected value after costs and keeps one slot per asset class. Research output only: nothing is sent to a broker.</p>${planned()}
+ <div class="grid2"><div class="card"><h3>Ranked ideas tonight</h3><table><tr><th>Stock</th><th>Agent</th><th>Side</th><th class="num">Win prob.</th><th class="num">EV after costs</th><th>CIO verdict</th></tr>
+ ${ideas.map((x,i)=>`<tr><td><b>${x.s}</b></td><td>${x.agent}</td><td>${x.side}</td><td class="num">${(x.p*100).toFixed(0)}%</td><td class="num ${cls(x.ev)}">${sgn(x.ev)} R</td><td>${x.ev>0.1&&i<3?status('LIVE').replace('LIVE','PICK'):x.ev>0?'<span class="st warn">! WATCH</span>':'<span class="st crit">✕ SKIP</span>'}</td></tr>`).join('')}</table></div>
+ <div class="card"><h3>Expected value after costs (R)</h3>${hbars(ideas.map(x=>({k:x.s,v:x.ev})),{unit:' R',colorFn:r=>r.v>=0?'var(--s1)':'var(--s2)'})}
+ <h3 style="margin-top:12px">Track record of past picks</h3><div class="kpi">${(52+rnd()*6).toFixed(0)}% <span class="muted">hit rate over 64 picks</span></div><div class="muted">Every pick is stored and scored after its horizon ends, including the misses.</div></div></div>`},
+flow(){const nodes=[['Data','NSE daily bars',20,40],['Features','RSI, ATR, returns',200,20],['Features','Sector, volume',200,110],['Model','LightGBM classifier',390,60],['Validate','Walk-forward split',570,20],['Costs','Slippage + charges',570,110],['Report','Net R, hit rate, drawdown',750,60]];
+ const edges=[[0,1],[0,2],[1,3],[2,3],[3,4],[3,5],[4,6],[5,6]];
+ const box=([k,t,x,y])=>`<g class="flowbox"><rect x="${x}" y="${y}" width="150" height="58" rx="8"/><text x="${x+10}" y="${y+22}" style="font-weight:600">${k}</text><text x="${x+10}" y="${y+42}" style="fill:var(--ink2)">${t}</text></g>`;
+ return `<h2>Workflow studio</h2><p class="sub">Drag-and-drop machine learning: connect blocks to build, test and cost a strategy without writing code. A built-in coach suggests the next block.</p>
+ <div class="card"><svg class="chart" viewBox="0 0 910 190">${edges.map(([a,b])=>{const A=nodes[a],B=nodes[b];return `<path d="M${A[2]+150},${A[3]+29} C${A[2]+175},${A[3]+29} ${B[2]-25},${B[3]+29} ${B[2]},${B[3]+29}" fill="none" stroke="var(--s1)" stroke-width="2"/>`}).join('')}${nodes.map(box).join('')}</svg>
+ <div class="note">Coach: “Add a <b>Costs</b> block before the report. Without it, the backtest overstates the result.”</div></div>
+ <div class="grid" style="margin-top:14px">${[['68','blocks in the catalogue'],['Walk-forward','no peeking at the future'],['Costs on','by default in every report'],['Sandboxed','runs with no broker access']].map(([a,b])=>`<div class="card"><div class="kpi" style="font-size:18px">${a}</div><div class="muted">${b}</div></div>`).join('')}</div>`},
+alerts(){const al=[['09:16','Volume spike','KAYNES traded 3.1x its usual first-minute volume','warn'],['10:42','Thesis broken','MPHASIS closed below its 50-day average: the uptrend case no longer holds','crit'],
+ ['11:05','Same-bet','IT cluster now 39% of portfolio risk (limit 40%)','warn'],['13:30','Exit rule met','HINDUNILVR closed above its 5-day average: RSI-2 exit triggered','info'],['15:40','Evening review ready','Signal vs execution vs charges updated for 112 trades','good']];
+ return `<h2>Alerts</h2><p class="sub">Plain-language alerts during the session and an evening summary.</p><div class="card"><table><tr><th>Time</th><th>Type</th><th>What happened</th></tr>
+ ${al.map(([t,k,d,s])=>`<tr><td>${t}</td><td><span class="st ${s}">${k}</span></td><td class="wrap">${d}</td></tr>`).join('')}</table></div>`},
+about(){return `<h2>About this demo</h2><div class="card"><p>This page shows what <b>Nexus Alpha</b> does, using simulated numbers so it can be shared publicly and opened on any device.</p>
+ <ul><li><b>Built and working (prototype):</b> live Indian market board, futures and options, AI paper fund with strategy agents, the CIO desk with all nine views, recommendations, the workflow studio and alerts. It runs read-only on live NSE data on the founder's machine.</li>
+ <li><b>Planned:</b> US stocks, Gulf and emerging markets, a hosted version customers can log into, and the Arabic interface (the toggle above is an early preview).</li>
+ <li><b>Real results:</b> the delayed snapshot of the real paper fund is at <a href="../">the public dashboard</a>. It does not show a profitable strategy, and says so.</li>
+ <li><b>Safety:</b> the product never places a real order.</li></ul></div>`}
+};
+function avg(k){return D.agents.reduce((a,x)=>a+x[k]*x.n,0)/D.agents.reduce((a,x)=>a+x.n,0)}
+
+const CIO={
+thesis(){return `<p class="muted">Each position keeps the reason it was bought. The desk checks every evening whether that reason still holds.</p>
+ <div class="card"><table><tr><th>Stock</th><th>Agent</th><th>Why it was bought</th><th class="num">R so far</th><th class="num">Market part</th><th>Status</th></tr>
+ ${D.pos.map(p=>`<tr><td><b>${p.s}</b></td><td>${p.agent}</td><td class="wrap">${p.thesis}</td><td class="num ${cls(p.r)}">${sgn(p.r)}</td><td class="num">${(p.beta*30).toFixed(0)}%</td><td>${status(p.st)}</td></tr>`).join('')}</table></div>`},
+attribution(){return `<p class="muted">Every closed trade is split into three parts: what the idea earned (signal), what getting in and out cost (execution) and fees (charges). Units: R = amount risked per trade.</p>
+ <div class="card"><h3>Per strategy, average per trade</h3>${stacked(D.agents,[{k:'sg',n:'Signal',c:'var(--s1)'},{k:'ex',n:'Execution',c:'var(--s2)'},{k:'ch',n:'Charges',c:'var(--s4)'}])}</div>
+ <div class="note">Read it like this: VWAP_REV's idea is roughly break-even, but slippage turns it into a clear loser. Fix the execution, not the signal.</div>`},
+decay(){const hz=['5 min','30 min','Close','1 day','3 days'],v=[-0.24,-0.18,-0.05,0.21,0.14];
+ return `<p class="muted">How fast does the edge appear and fade after entry? Markouts at each horizon, average across trades.</p>
+ <div class="card"><h3>Average markout by horizon (R)</h3>${hbars(hz.map((k,i)=>({k,v:v[i]})),{unit:' R',colorFn:r=>r.v>=0?'var(--s1)':'var(--s2)'})}
+ <div class="muted">t-statistics are hidden until at least 5 sessions exist, so early luck isn't mistaken for skill.</div></div>`},
+allocation(){const rows=D.pos.map(p=>({k:p.s,v:Math.abs(p.pnl)+D.m.corpus*0.002*p.beta}));const tot=rows.reduce((a,r)=>a+r.v,0);
+ return `<p class="muted">Risk contribution of each position. Positions that move together are grouped as one bet. Mode: <b>shadow</b> (records what it would block, changes nothing).</p>
+ <div class="grid2"><div class="card"><h3>Share of portfolio risk (%)</h3>${hbars(rows.map(r=>({k:r.k,v:r.v/tot*100})).sort((a,b)=>b.v-a.v),{unit:'%',fmtv:v=>v.toFixed(1)})}</div>
+ <div class="card"><h3>Same-bet clusters</h3><div class="kpi">39%</div><div class="muted">IT cluster (three stocks) vs a 40% cap</div><h3 style="margin-top:14px">Effective independent bets</h3><div class="kpi">${(D.pos.length*0.72).toFixed(1)} <span class="muted">of ${D.pos.length}</span></div>
+ <div class="note">Shadow verdict on the last new trade: <b>would block</b>. Adding another IT stock pushes the cluster over its cap.</div></div></div>`},
+hedge(){const h=[['No hedge',0,-50251],['1 index future',3400,-18620],['ATM puts',9800,-14704],['Put spread',4100,-22310],['Collar',1200,-20980]];
+ return `<p class="muted">What would protect the book in a bad week, and what does it cost? Worst path in a stress scenario (index −6%, volatility ×1.5).</p>
+ <div class="grid2"><div class="card"><table><tr><th>Hedge</th><th class="num">Cost</th><th class="num">Worst path</th></tr>${h.map(([k,c,w])=>`<tr><td>${k}</td><td class="num">${cur(c)}</td><td class="num dn">${cur(w)}</td></tr>`).join('')}</table></div>
+ <div class="card"><h3>Worst-path loss by hedge</h3>${hbars(h.map(([k,,w])=>({k,v:w/1000})),{unit:'k',colorFn:()=>'var(--s2)',fmtv:v=>v.toFixed(1)})}</div></div>
+ <div class="note">One index future over-hedges this book about 2×. A smaller put position gets most of the protection.</div>`},
+recall(){return `<p class="muted">Did the strategy see the right data at the moment it decided? The desk re-reads the data after the close and flags any decision made on stale or revised numbers.</p>
+ <div class="card"><table><tr><th>Date</th><th>Decisions</th><th>Stale inputs</th><th>Verdict</th></tr>
+ <tr><td>17 Dec</td><td class="num">14</td><td class="num">0</td><td>${status('INTACT').replace('INTACT','CLEAN')}</td></tr>
+ <tr><td>18 Dec</td><td class="num">11</td><td class="num">11</td><td><span class="st crit">✕ STALE</span> stock history missing the prior day</td></tr>
+ <tr><td>19 Dec</td><td class="num">9</td><td class="num">0</td><td>${status('INTACT').replace('INTACT','CLEAN')}</td></tr></table></div>`},
+stops(){const st=[['Fixed 2.5% stop',-0.08,41],['ATR 2x stop',0.05,38],['Time stop 10 days',0.02,46],['No stop',-0.21,52]];
+ return `<p class="muted">Would a different stop have helped? Each closed trade is replayed with alternative exit rules.</p>
+ <div class="card"><table><tr><th>Exit rule</th><th class="num">Net R vs actual</th><th class="num">Hit rate</th></tr>${st.map(([k,v,h])=>`<tr><td>${k}</td><td class="num ${cls(v)}">${sgn(v)}</td><td class="num">${h}%</td></tr>`).join('')}</table></div>`},
+surface(){const c=D.chain;return `<p class="muted">The implied-volatility smile fitted with a no-arbitrage model, and a pricer for any strike.</p>
+ <div class="grid2"><div class="card"><h3>Fitted smile</h3>${lineChart([{name:'Market',c:'var(--s1)',v:c.map(r=>r.civ*100)},{name:'Fit',c:'var(--s3)',v:c.map((r,i)=>13+5*((i-6)/6)**2*100/100-1.8*((i-6)/6))}],{w:520,h:210,yfmt:v=>v.toFixed(1)+'%',xlab:i=>'Strike '+fmt(c[i].K)})}
+ <div class="legend"><span><i style="background:var(--s1)"></i>Market</span><span><i style="background:var(--s3)"></i>Fitted model</span></div></div>
+ <div class="card"><h3>Pricer</h3><table><tr><th>Input</th><th class="num">Value</th></tr><tr><td>Strike</td><td class="num">${fmt(D.m.spot)}</td></tr><tr><td>Days to expiry</td><td class="num">7</td></tr><tr><td>Implied vol</td><td class="num">13.0%</td></tr>
+ <tr><td><b>Call fair value</b></td><td class="num"><b>${fmt(D.m.spot*0.13*Math.sqrt(7/365)*0.399,1)}</b></td></tr><tr><td>Delta</td><td class="num">0.51</td></tr></table>
+ <div class="muted">Checks: no butterfly arbitrage ✓ · no calendar arbitrage ✓</div></div></div>`},
+triage(){const v=[['Built now',9,'good'],['Already built',3,'good'],['Folded into existing views',5,'info'],['Deferred (needs data)',8,'warn'],['Rejected',23,'crit']];
+ const ex=[['Thesis book','Built now','Every position keeps its reason; the desk checks it nightly.'],['Signal decay','Built now','Shows how fast an edge fades after entry.'],['Overlap allocator','Built now','Groups positions that are really the same bet.'],
+  ['Earnings-calendar drift','Deferred','Needs a point-in-time results calendar.'],['Merger-arbitrage odds','Rejected','Too few Indian deals to estimate reliably.'],['Queue-aware execution','Rejected','Needs order-level data we do not get.']];
+ return `<p class="muted">48 ideas from a Chief Investment Officer review, each accepted or rejected with a reason. Saying no is part of the product.</p>
+ <div class="grid2"><div class="card"><h3>Verdicts</h3>${hbars(v.map(([k,n])=>({k,v:n})),{colorFn:()=>'var(--s1)',fmtv:v=>v.toFixed(0)})}</div>
+ <div class="card"><table><tr><th>Idea</th><th>Verdict</th><th>Why</th></tr>${ex.map(([a,b,c])=>`<tr><td>${a}</td><td>${status(b==='Built now'?'INTACT':b==='Deferred'?'WATCH':'BROKEN').replace(/INTACT|WATCH|BROKEN/,b.toUpperCase())}</td><td class="wrap">${c}</td></tr>`).join('')}</table></div></div>`}
+};
+
+function render(){nav();document.getElementById('main').innerHTML=P[page]();}
+build();window.onhashchange();
+</script>
+</body>
+</html>

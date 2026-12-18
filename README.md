@@ -1,6 +1,9 @@
 # Nexus Alpha (Tangirala Terminal)
 
 ### [Open the public dashboard](https://harshatangirala.github.io/nexus-alpha-terminal/)
+### [Try the interactive product demo (simulated data)](https://harshatangirala.github.io/nexus-alpha-terminal/demo/)
+
+The demo walks through every feature (market board, futures and options, AI paper fund, CIO desk, recommendations, workflow studio, alerts, market switch and an Arabic preview) using simulated numbers, clearly marked DEMO.
 
 A delayed, read-only snapshot of our ₹50 lakh **paper** fund: value over time, where the money goes (signal vs execution vs charges), the same-bet check, the thesis book and the triage of 48 ideas. It stays online when the author's computer is off. It is simulated money, not live, and not investment advice. It does not show a profitable strategy, and says so.
 
