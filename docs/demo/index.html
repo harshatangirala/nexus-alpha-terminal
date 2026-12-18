@@ -48,7 +48,7 @@ td.wrap{white-space:normal}
 .tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:14px}
 .tabs button{border-radius:16px}
 svg text{fill:var(--ink2);font-size:11px}
-.chart{width:100%;height:auto;display:block}
+.chart{width:100%;height:auto;display:block;direction:ltr}
 .tip{position:fixed;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:6px 9px;font-size:12px;box-shadow:0 4px 14px rgba(0,0,0,.15);display:none;z-index:9}
 .legend{display:flex;gap:14px;font-size:12px;color:var(--ink2);margin:4px 0 6px;flex-wrap:wrap}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-inline-end:5px;vertical-align:-1px}
@@ -111,6 +111,8 @@ function build(){
  // equity curve of paper fund (90 sessions)
  let nav=m.corpus,pts=[],gross=0,charges=0;
  for(let d=0;d<90;d++){const g=nav*(nrm()*0.0042+0.00035);const c=nav*0.00022;gross+=g;charges+=c;nav+=g-c;pts.push({d,nav,bench:m.corpus*(1+0.0004*d+nrm()*0.002)})}
+ // shape the simulated curve to end about -1% (matches the real paper fund's story: costs exceed the edge)
+ const endT=m.corpus*0.99,adj=(endT-nav)/89;pts.forEach((q,i)=>q.nav+=adj*i);nav=endT;gross=nav-m.corpus+charges;
  const agents=[['TREND_PULLBACK','swing',+0.31,-0.12,-0.07],['RSI2_MR','swing',+0.22,-0.10,-0.08],['BREAKOUT_52W','swing',+0.18,-0.15,-0.06],
   ['VWAP_REV','intraday',-0.02,-0.42,-0.18],['ORB','intraday',-0.22,-0.12,-0.06],['VOL_SPIKE','intraday',+0.12,-0.08,-0.05],
   ['PAIRS_FUT','stat-arb',+0.09,-0.05,-0.04],['IRON_CONDOR','options',+0.15,-0.09,-0.10],['PARITY','arbitrage',+0.04,-0.01,-0.02]]
