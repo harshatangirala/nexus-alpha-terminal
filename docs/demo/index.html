@@ -62,6 +62,7 @@ svg text{fill:var(--ink2);font-size:11px}
 </head>
 <body>
 <div class="banner"><b>DEMO</b> · <span data-t="banner">Every number on this page is simulated to show how the product works. It is not real trading, not live data and not investment advice.</span></div>
+<div class="banner" style="background:#e8f1fd;color:#0e3d7e;border-bottom-color:#9dc8f7"><b>About the real product:</b> <span data-t="local">The working prototype runs on the founder's own computer with licensed live market data. It is not available for public distribution, because the market data it uses is copyrighted and licensed for personal use only. This page is a replica with simulated numbers.</span></div>
 <header>
   <h1>Nexus Alpha <span class="muted" data-t="tag">AI research desk for traders</span></h1>
   <span class="sp"></span>
@@ -128,7 +129,8 @@ function build(){
 }
 
 // ---------- i18n (Arabic preview) ----------
-const AR={banner:'كل الأرقام في هذه الصفحة محاكاة لتوضيح طريقة عمل المنتج. ليست تداولاً حقيقياً ولا بيانات حية ولا نصيحة استثمارية.',
+const AR={local:'يعمل النموذج الأولي على جهاز المؤسس باستخدام بيانات سوق حية مرخّصة. وهو غير متاح للتوزيع العام لأن بيانات السوق التي يستخدمها محمية بحقوق النشر ومرخّصة للاستخدام الشخصي فقط. هذه الصفحة نسخة بأرقام محاكاة.',
+ banner:'كل الأرقام في هذه الصفحة محاكاة لتوضيح طريقة عمل المنتج. ليست تداولاً حقيقياً ولا بيانات حية ولا نصيحة استثمارية.',
  tag:'مكتب أبحاث بالذكاء الاصطناعي للمتداولين',market:'السوق',
  home:'الرئيسية',board:'لوحة السوق',fno:'العقود الآجلة والخيارات',fund:'صندوق تجريبي بالذكاء الاصطناعي',cio:'مكتب كبير مسؤولي الاستثمار',
  recs:'التوصيات',flow:'استوديو سير العمل',alerts:'التنبيهات',about:'عن المنتج',product:'المنتج',research:'البحث والمخاطر',build:'البناء'};
@@ -263,6 +265,7 @@ alerts(){const al=[['09:16','Volume spike',`${D.stocks[0].s} traded 3.1x its usu
  ${al.map(([t,k,d,s])=>`<tr><td>${t}</td><td><span class="st ${s}">${k}</span></td><td class="wrap">${d}</td></tr>`).join('')}</table></div>`},
 about(){return `<h2>About this demo</h2><div class="card"><p>This page shows what <b>Nexus Alpha</b> does, using simulated numbers so it can be shared publicly and opened on any device.</p>
  <ul><li><b>Built and working (prototype):</b> live Indian market board, futures and options, AI paper fund with strategy agents, the CIO desk with all nine views, recommendations, the workflow studio and alerts. It runs read-only on live NSE data on the founder's machine.</li>
+ <li><b>Why it isn't public yet:</b> the live market data is copyrighted and licensed for personal use, so the real prototype can't be redistributed. A hosted version needs a data licence that allows redistribution, which is part of our plan.</li>
  <li><b>Planned:</b> US stocks, Gulf and emerging markets, a hosted version customers can log into, and the Arabic interface (the toggle above is an early preview).</li>
  <li><b>Real results:</b> the delayed snapshot of the real paper fund is at <a href="../">the public dashboard</a>. It does not show a profitable strategy, and says so.</li>
  <li><b>Safety:</b> the product never places a real order.</li></ul></div>`}
