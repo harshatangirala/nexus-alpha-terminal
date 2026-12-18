@@ -1,0 +1,98 @@
+{
+ "id": "GX-R001",
+ "title": "Reproduction of the v3 numbers-only baselines",
+ "programme": "reproduction",
+ "kind": "reproduction",
+ "hypothesis": "The published v3 baseline scores follow from the stated data, labels, purge and models.",
+ "parent_ids": [],
+ "sources": [
+  "https://github.com/harshatangirala/nexus-alpha-v3-university-of-wollongong-in-dubai@37ff094"
+ ],
+ "dataset": {
+  "name": "nav3_bars_66.zip + spy_extension.parquet",
+  "content_hash": "",
+  "pit_definition": "decision at session close; labels t+1..t+h",
+  "market": "US",
+  "universe": "50 v3 stocks",
+  "information_date_max": "2026-10-06"
+ },
+ "split": {
+  "scheme": "v3 blocks: train 2016-10..2020, inner 2021, val 2022-23, test 2024-01..2026-08",
+  "purge_sessions": 40,
+  "embargo_sessions": 0,
+  "detail": {}
+ },
+ "target": "dir/vol/dd x 5/10/20/40",
+ "horizon_sessions": null,
+ "baselines": [
+  "prior",
+  "baseline_simple",
+  "tech_gbm"
+ ],
+ "candidate": "independent re-implementation",
+ "seeds": [
+  0
+ ],
+ "code_commit": "(this branch)",
+ "dependencies": {},
+ "compute_limit": {
+  "cpu_hours": 0.1,
+  "gpu_hours": 0.0,
+  "wall_clock_s": 3600,
+  "storage_gb": 1.0
+ },
+ "failure_criteria": "any |ours - v3| > 0.005 is not reproduced; > 0.02 is a failed reproduction",
+ "cost_schedule": "",
+ "cost_stress": [
+  1.0,
+  2.0,
+  3.0
+ ],
+ "metrics": [
+  "macro_f1",
+  "r2",
+  "auc"
+ ],
+ "results": {
+  "REPRODUCED": 72
+ },
+ "review": null,
+ "state": "REVIEWED",
+ "history": [
+  {
+   "from": "PROPOSED",
+   "to": "SCREENED",
+   "actor": "genesis",
+   "note": "",
+   "ts_utc": "2026-12-03T11:36:43+00:00"
+  },
+  {
+   "from": "SCREENED",
+   "to": "APPROVED_FOR_SANDBOX",
+   "actor": "owner-delegated (G0 instruction)",
+   "note": "",
+   "ts_utc": "2026-12-03T11:36:43+00:00"
+  },
+  {
+   "from": "APPROVED_FOR_SANDBOX",
+   "to": "RUNNING",
+   "actor": "scheduler",
+   "note": "",
+   "ts_utc": "2026-12-03T11:36:43+00:00"
+  },
+  {
+   "from": "RUNNING",
+   "to": "COMPLETED",
+   "actor": "scheduler",
+   "note": "",
+   "ts_utc": "2026-12-03T11:36:43+00:00"
+  },
+  {
+   "from": "COMPLETED",
+   "to": "REVIEWED",
+   "actor": "claude (auditor)",
+   "note": "",
+   "ts_utc": "2026-12-03T11:36:43+00:00"
+  }
+ ]
+}

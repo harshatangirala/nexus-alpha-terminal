@@ -1,0 +1,31 @@
+export interface Theme {
+    background: string;
+    grid: string;
+    axisLine: string;
+    text: string;
+    textStrong: string;
+    textMuted: string;
+    up: string;
+    down: string;
+    upVolume: string;
+    downVolume: string;
+    crosshair: string;
+    labelBg: string;
+    labelText: string;
+    accent: string;
+    accentFill: string;
+    gap: string;
+    ok: string;
+    warn: string;
+    danger: string;
+    sim: string;
+    panelBg: string;
+    panelBorder: string;
+    watermark: string;
+    palette: string[];
+    fontFamily: string;
+    monoFamily: string;
+}
+export declare const DARK: Theme;
+export declare const LIGHT: Theme;
+export declare function resolveTheme(t: 'dark' | 'light' | Partial<Theme> | undefined): Theme;

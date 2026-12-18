@@ -1,0 +1,135 @@
+{
+ "id": "GX-E002",
+ "title": "Evolutionary vs random factor search on the v3 US universe",
+ "programme": "evolutionary",
+ "kind": "exploratory",
+ "hypothesis": "Genetic programming over typed causal expressions finds 5-session cross-sectional factors whose rank IC survives later windows better than random search at an equal budget (R10).",
+ "parent_ids": [],
+ "sources": [
+  "arXiv:2306.12964 (AlphaGen, idea only)",
+  "arXiv:2505.15155 (RD-Agent(Q), idea only)"
+ ],
+ "dataset": {
+  "name": "nav3_bars_66.zip (50 v3 stocks, daily OHLCV)",
+  "content_hash": "",
+  "pit_definition": "factor at session close t uses bars <= t; label log(C[t+5]/C[t])",
+  "market": "US",
+  "universe": "50 v3 stocks",
+  "information_date_max": "2026-10-09"
+ },
+ "split": {
+  "scheme": "fit 2016-10-10..2020-12-31; evaluate 2021, 2022-23, 2024-01..2026-08 (all previously seen: exploratory)",
+  "purge_sessions": 5,
+  "embargo_sessions": 0,
+  "detail": {}
+ },
+ "target": "5-session forward log return (cross-sectional rank IC)",
+ "horizon_sessions": 5,
+ "baselines": [
+  "random search at equal budget",
+  "equal-weight book"
+ ],
+ "candidate": "genetic programming",
+ "seeds": [
+  0
+ ],
+ "code_commit": "",
+ "dependencies": {},
+ "compute_limit": {
+  "cpu_hours": 0.5,
+  "gpu_hours": 0.0,
+  "wall_clock_s": 1800,
+  "storage_gb": 1.0
+ },
+ "failure_criteria": "no factor with Holm p < 0.05, positive IC and |t| above the search-size hurdle in every window, or best-factor net excess CI including 0",
+ "cost_schedule": "",
+ "cost_stress": [
+  1.0,
+  2.0,
+  3.0
+ ],
+ "metrics": [
+  "rank_ic",
+  "nw_t",
+  "holm",
+  "net_excess"
+ ],
+ "results": {
+  "decision": "REJECT",
+  "reasons": [
+   "no factor positive with Holm p < 0.05 and |t| above the search-size hurdle 4.00 in every evaluation window",
+   "best-factor net excess return CI includes 0 or below in 6/6 windows",
+   "mean last-window IC of top factors: genetic +0.0145 vs random +0.0136 at equal budget",
+   "survivors: none"
+  ],
+  "total_trials": 3000
+ },
+ "review": null,
+ "state": "REVIEWED",
+ "history": [
+  {
+   "from": "PROPOSED",
+   "to": "SCREENED",
+   "actor": "genesis",
+   "note": "catalog entry parsed",
+   "ts_utc": "2026-12-03T11:43:49+00:00"
+  },
+  {
+   "from": "SCREENED",
+   "to": "APPROVED_FOR_SANDBOX",
+   "actor": "owner budget sha256:c2fb84047b85",
+   "note": "within the exploratory budget",
+   "ts_utc": "2026-12-03T11:43:49+00:00"
+  },
+  {
+   "from": "APPROVED_FOR_SANDBOX",
+   "to": "RUNNING",
+   "actor": "scheduler",
+   "note": "",
+   "ts_utc": "2026-12-03T11:43:49+00:00"
+  },
+  {
+   "from": "RUNNING",
+   "to": "COMPLETED",
+   "actor": "scheduler",
+   "note": "",
+   "ts_utc": "2026-12-03T11:44:41+00:00"
+  },
+  {
+   "from": "COMPLETED",
+   "to": "REVIEWED",
+   "actor": "genesis-auditor",
+   "note": "REJECT",
+   "ts_utc": "2026-12-03T11:44:41+00:00"
+  }
+ ],
+ "params": {
+  "experiment": "factor_search",
+  "budget": 1500,
+  "top_k": 10,
+  "seed": 0,
+  "horizon": 5,
+  "stride": 5,
+  "zip": "C:/Users/harsh/Downloads/nav3_bars_66.zip",
+  "spy_ext": "G:/My Drive/antigravity_workspace/nexus_alpha_v3/data/spy_extension.parquet",
+  "v3": "C:/Users/harsh/alpha-x-legacy/nexus-alpha-v3-university-of-wollongong-in-dubai",
+  "fit_window": [
+   "2016-10-10",
+   "2020-12-31"
+  ],
+  "eval_windows": {
+   "y2021": [
+    "2021-01-01",
+    "2021-12-31"
+   ],
+   "y2022_23": [
+    "2022-01-01",
+    "2023-12-31"
+   ],
+   "y2024_26": [
+    "2024-01-01",
+    "2026-08-31"
+   ]
+  }
+ }
+}

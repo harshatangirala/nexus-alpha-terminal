@@ -1,0 +1,44 @@
+# ---- Secrets: never commit -------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+**/Dhan_Pro_API*
+
+# ---- Runtime data (local only) --------------------------------------------
+/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.duckdb
+*.parquet
+logs/
+*.log
+
+# ---- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# ---- Node / web -----------------------------------------------------------
+node_modules/
+apps/web/dist/
+coverage/
+apps/web/test-results/
+apps/web/playwright-report/
+*.tsbuildinfo
+
+# ---- OS / editor ----------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/

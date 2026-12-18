@@ -1,0 +1,2996 @@
+[
+{
+"id": "B1.1.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Kelly Criterion"
+},
+{
+"id": "B1.1.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Fractional Kelly"
+},
+{
+"id": "B1.1.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Cross-Sectional Momentum"
+},
+{
+"id": "B1.1.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Time-Series Momentum (Trend Following)"
+},
+{
+"id": "B1.1.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Pairs Trading (Distance Method)"
+},
+{
+"id": "B1.1.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Cointegration (Engle-Granger / Johansen)"
+},
+{
+"id": "B1.1.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Ornstein-Uhlenbeck (OU) Process"
+},
+{
+"id": "B1.1.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Statistical Arbitrage (StatArb)"
+},
+{
+"id": "B1.1.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "PCA Eigenportfolios"
+},
+{
+"id": "B1.1.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Volatility Risk Premium (VRP)"
+},
+{
+"id": "B1.1.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Dispersion Trading"
+},
+{
+"id": "B1.1.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Gamma Scalping"
+},
+{
+"id": "B1.1.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Carry Trade (FX & Rates)"
+},
+{
+"id": "B1.1.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Roll Yield / Term Structure Arbitrage"
+},
+{
+"id": "B1.1.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Post-Earnings Announcement Drift (PEAD)"
+},
+{
+"id": "B1.1.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Order Flow Imbalance (OFI)"
+},
+{
+"id": "B1.1.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Lead-Lag Arbitrage"
+},
+{
+"id": "B1.1.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Index Rebalancing Arbitrage"
+},
+{
+"id": "B1.1.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Convertible Bond Arbitrage"
+},
+{
+"id": "B1.1.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Merger Arbitrage"
+},
+{
+"id": "B1.1.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Quality Minus Junk (QMJ)"
+},
+{
+"id": "B1.1.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Betting Against Beta (BAB)"
+},
+{
+"id": "B1.1.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Calendar Spreads"
+},
+{
+"id": "B1.1.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Intraday Seasonality / Overnight Drift"
+},
+{
+"id": "B1.1.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Alpha Generation & Strategy Models",
+"term": "Crypto Funding Rate Arbitrage"
+},
+{
+"id": "B1.2.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Look-Ahead Bias"
+},
+{
+"id": "B1.2.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Survivorship Bias"
+},
+{
+"id": "B1.2.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Point-in-Time (PIT) Data"
+},
+{
+"id": "B1.2.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Walk-Forward Optimization (WFO)"
+},
+{
+"id": "B1.2.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Purged K-Fold Cross-Validation"
+},
+{
+"id": "B1.2.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Embargoing"
+},
+{
+"id": "B1.2.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Combinatorial Purged Cross-Validation (CPCV)"
+},
+{
+"id": "B1.2.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Deflated Sharpe Ratio (DSR)"
+},
+{
+"id": "B1.2.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Probability of Backtest Overfitting (PBO)"
+},
+{
+"id": "B1.2.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Monte Carlo Permutation Testing"
+},
+{
+"id": "B1.2.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Synthetic Data Backtesting"
+},
+{
+"id": "B1.2.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Triple-Barrier Method"
+},
+{
+"id": "B1.2.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Meta-Labeling"
+},
+{
+"id": "B1.2.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Information Bars (Tick / Volume / Dollar Bars)"
+},
+{
+"id": "B1.2.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Fractional Differentiation"
+},
+{
+"id": "B1.2.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Data Snooping / P-Hacking"
+},
+{
+"id": "B1.2.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Regime Filtering (Bull/Bear/High-Vol)"
+},
+{
+"id": "B1.2.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Slippage Modeling"
+},
+{
+"id": "B1.2.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Market Impact Modeling (Square-Root Law)"
+},
+{
+"id": "B1.2.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Borrow Cost & Short Availability Simulation"
+},
+{
+"id": "B1.2.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Dividend & Split Adjustment Accuracy"
+},
+{
+"id": "B1.2.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Minimum Backtest Length (MinBTL)"
+},
+{
+"id": "B1.2.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Parameter Sensitivity Surface"
+},
+{
+"id": "B1.2.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Latency Injection Testing"
+},
+{
+"id": "B1.2.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Backtesting Rigor & Statistical Validation",
+"term": "Paper Trading / Shadow Execution"
+},
+{
+"id": "B1.3.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Volatility Targeting"
+},
+{
+"id": "B1.3.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Inverse Volatility Weighting"
+},
+{
+"id": "B1.3.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Risk Parity (Equal Risk Contribution)"
+},
+{
+"id": "B1.3.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Hierarchical Risk Parity (HRP)"
+},
+{
+"id": "B1.3.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Mean-Variance Optimization (Markowitz)"
+},
+{
+"id": "B1.3.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Covariance Matrix Shrinkage (Ledoit-Wolf)"
+},
+{
+"id": "B1.3.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Black-Litterman Allocation"
+},
+{
+"id": "B1.3.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Value at Risk (Parametric / Historical / Monte Carlo)"
+},
+{
+"id": "B1.3.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Conditional Value at Risk (CVaR / Expected Shortfall)"
+},
+{
+"id": "B1.3.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Cornish-Fisher VaR"
+},
+{
+"id": "B1.3.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Sharpe Ratio & Annualization"
+},
+{
+"id": "B1.3.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Sortino Ratio"
+},
+{
+"id": "B1.3.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Calmar Ratio"
+},
+{
+"id": "B1.3.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Ulcer Index"
+},
+{
+"id": "B1.3.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Tail Ratio"
+},
+{
+"id": "B1.3.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Factor Neutralization (Barra-Style)"
+},
+{
+"id": "B1.3.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Dollar Neutrality vs. Beta Neutrality"
+},
+{
+"id": "B1.3.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Dynamic Stop-Loss (ATR-Based)"
+},
+{
+"id": "B1.3.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Trailing Drawdown Kill-Switch"
+},
+{
+"id": "B1.3.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Gross & Net Leverage Caps"
+},
+{
+"id": "B1.3.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Concentration Limits"
+},
+{
+"id": "B1.3.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Liquidity Horizon Constraints"
+},
+{
+"id": "B1.3.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "GARCH(1,1) Volatility Forecasting"
+},
+{
+"id": "B1.3.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Copula Tail Dependence"
+},
+{
+"id": "B1.3.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Portfolio Sizing & Quantitative Risk",
+"term": "Return Attribution (Brinson / Factor)"
+},
+{
+"id": "B1.4.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Limit Order Book (LOB) Dynamics"
+},
+{
+"id": "B1.4.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Bid-Ask Spread Decomposition"
+},
+{
+"id": "B1.4.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Adverse Selection (Toxic Flow)"
+},
+{
+"id": "B1.4.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "VWAP (Volume-Weighted Average Price) Algo"
+},
+{
+"id": "B1.4.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "TWAP (Time-Weighted Average Price) Algo"
+},
+{
+"id": "B1.4.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Implementation Shortfall (IS) Algo"
+},
+{
+"id": "B1.4.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Percentage of Volume (POV) Algo"
+},
+{
+"id": "B1.4.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Almgren-Chriss Optimal Execution Framework"
+},
+{
+"id": "B1.4.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Iceberg / Hidden Orders"
+},
+{
+"id": "B1.4.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Dark Pool Routing"
+},
+{
+"id": "B1.4.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Smart Order Router (SOR)"
+},
+{
+"id": "B1.4.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Maker-Taker Fee Arbitrage"
+},
+{
+"id": "B1.4.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Queue Position Estimation"
+},
+{
+"id": "B1.4.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Order Book Imbalance (OBI) Signals"
+},
+{
+"id": "B1.4.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Micro-Price Calculation"
+},
+{
+"id": "B1.4.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "VPIN (Volume-Synchronized Probability of Informed Trading)"
+},
+{
+"id": "B1.4.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Quote Stuffing & Spoofing Detection"
+},
+{
+"id": "B1.4.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Pegged Orders (Midpoint / Primary Peg)"
+},
+{
+"id": "B1.4.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Fill-or-Kill (FOK) & Immediate-or-Cancel (IOC)"
+},
+{
+"id": "B1.4.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Closing Auction (MOC / LOC) Targeting"
+},
+{
+"id": "B1.4.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Transaction Cost Analysis (TCA)"
+},
+{
+"id": "B1.4.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Slippage Attribution"
+},
+{
+"id": "B1.4.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Cross-Venue Latency Arbitrage"
+},
+{
+"id": "B1.4.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Inventory Risk Management (Avellaneda-Stoikov)"
+},
+{
+"id": "B1.4.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Trade Execution & Market Microstructure",
+"term": "Pre-Trade Risk Checks (Fat-Finger Filters)"
+},
+{
+"id": "B2.1.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Gradient Boosted Decision Trees (XGBoost)"
+},
+{
+"id": "B2.1.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "LightGBM"
+},
+{
+"id": "B2.1.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "CatBoost"
+},
+{
+"id": "B2.1.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Random Forests"
+},
+{
+"id": "B2.1.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Lasso Regression (L₁ Regularization)"
+},
+{
+"id": "B2.1.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Ridge Regression (L₂ Regularization)"
+},
+{
+"id": "B2.1.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Elastic Net"
+},
+{
+"id": "B2.1.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Support Vector Machines (SVR / SVC)"
+},
+{
+"id": "B2.1.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Hidden Markov Models (HMM)"
+},
+{
+"id": "B2.1.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Gaussian Mixture Models (GMM)"
+},
+{
+"id": "B2.1.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "K-Means & Hierarchical Clustering"
+},
+{
+"id": "B2.1.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Principal Component Analysis (PCA)"
+},
+{
+"id": "B2.1.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Independent Component Analysis (ICA)"
+},
+{
+"id": "B2.1.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "SHAP (SHapley Additive exPlanations)"
+},
+{
+"id": "B2.1.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Mean Decrease Impurity (MDI) & MDA"
+},
+{
+"id": "B2.1.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Boruta Feature Selection"
+},
+{
+"id": "B2.1.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Bayesian Optimization (Optuna / Hyperopt)"
+},
+{
+"id": "B2.1.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Sample Weighting by Uniqueness"
+},
+{
+"id": "B2.1.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Sequential Bootstrapping"
+},
+{
+"id": "B2.1.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Isotonic & Platt Calibration"
+},
+{
+"id": "B2.1.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Online Learning (River / Vowpal Wabbit)"
+},
+{
+"id": "B2.1.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Concept Drift Detection (ADWIN / DDM)"
+},
+{
+"id": "B2.1.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Ensemble Stacking"
+},
+{
+"id": "B2.1.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Quantile Regression"
+},
+{
+"id": "B2.1.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Classical Machine Learning for Tabular Financial Data",
+"term": "Target Encoding & Rank Normalization"
+},
+{
+"id": "B2.2.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Multilayer Perceptron (MLP)"
+},
+{
+"id": "B2.2.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "1D Convolutional Neural Networks (1D-CNN)"
+},
+{
+"id": "B2.2.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "WaveNet / Dilated Causal Convolutions"
+},
+{
+"id": "B2.2.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Long Short-Term Memory (LSTM)"
+},
+{
+"id": "B2.2.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Gated Recurrent Unit (GRU)"
+},
+{
+"id": "B2.2.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Temporal Fusion Transformer (TFT)"
+},
+{
+"id": "B2.2.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "PatchTST (Patch Time-Series Transformer)"
+},
+{
+"id": "B2.2.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Informer / Autoformer"
+},
+{
+"id": "B2.2.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "N-BEATS / N-HiTS"
+},
+{
+"id": "B2.2.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "DeepLOB"
+},
+{
+"id": "B2.2.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Graph Neural Networks (GNN / GAT)"
+},
+{
+"id": "B2.2.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Variational Autoencoders (VAE)"
+},
+{
+"id": "B2.2.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "TimeGAN (Generative Adversarial Networks)"
+},
+{
+"id": "B2.2.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Diffusion Models for Time Series"
+},
+{
+"id": "B2.2.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Neural Controlled Differential Equations (Neural CDEs)"
+},
+{
+"id": "B2.2.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "State Space Models (Mamba / S4)"
+},
+{
+"id": "B2.2.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Deep Hedging (Buehler et al.)"
+},
+{
+"id": "B2.2.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Neural Stochastic Differential Equations (Neural SDEs)"
+},
+{
+"id": "B2.2.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Siamese & Contrastive Networks"
+},
+{
+"id": "B2.2.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Custom Differentiable Loss Functions"
+},
+{
+"id": "B2.2.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Dropout & Variational Dropout"
+},
+{
+"id": "B2.2.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Weight Decay (AdamW) & Cosine Annealing"
+},
+{
+"id": "B2.2.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Gradient Clipping"
+},
+{
+"id": "B2.2.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "BatchNorm vs. LayerNorm vs. RevIN"
+},
+{
+"id": "B2.2.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Deep Learning & Neural Network Architectures",
+"term": "Mixture of Experts (MoE)"
+},
+{
+"id": "B2.3.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Markov Decision Process (MDP)"
+},
+{
+"id": "B2.3.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Deep Q-Networks (DQN)"
+},
+{
+"id": "B2.3.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Proximal Policy Optimization (PPO)"
+},
+{
+"id": "B2.3.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Soft Actor-Critic (SAC)"
+},
+{
+"id": "B2.3.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Deep Deterministic Policy Gradient (DDPG)"
+},
+{
+"id": "B2.3.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Multi-Agent Reinforcement Learning (MARL)"
+},
+{
+"id": "B2.3.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Reward Shaping (Differential Sharpe Ratio)"
+},
+{
+"id": "B2.3.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Offline RL (Conservative Q-Learning)"
+},
+{
+"id": "B2.3.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Inverse Reinforcement Learning (IRL)"
+},
+{
+"id": "B2.3.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "FinBERT / Domain-Adapted Transformers"
+},
+{
+"id": "B2.3.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Large Language Model (LLM) Factor Extraction"
+},
+{
+"id": "B2.3.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Retrieval-Augmented Generation (RAG) for Research"
+},
+{
+"id": "B2.3.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Event-Driven News Embedding"
+},
+{
+"id": "B2.3.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Earnings Call Audio & Tone Analysis"
+},
+{
+"id": "B2.3.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Knowledge Graphs for Supply Chain Alpha"
+},
+{
+"id": "B2.3.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Geospatial & Satellite Computer Vision"
+},
+{
+"id": "B2.3.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Web-Scraped Pricing & Consumer Panel Data"
+},
+{
+"id": "B2.3.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Limit Order Book Tokenization"
+},
+{
+"id": "B2.3.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Causal Inference (Double Machine Learning)"
+},
+{
+"id": "B2.3.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Granger Causality & Transfer Entropy"
+},
+{
+"id": "B2.3.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Dynamic Time Warping (DTW)"
+},
+{
+"id": "B2.3.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Topological Data Analysis (Persistent Homology)"
+},
+{
+"id": "B2.3.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Wavelet Transforms"
+},
+{
+"id": "B2.3.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Kalman Filters & Extended Kalman Filters"
+},
+{
+"id": "B2.3.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Reinforcement Learning & Alternative Data NLP",
+"term": "Particle Filters (Sequential Monte Carlo)"
+},
+{
+"id": "B2.4.1",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Tick-by-Tick Data Ingestion (ITCH / OUCH / FIX)"
+},
+{
+"id": "B2.4.2",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "FIX Protocol (Financial Information eXchange)"
+},
+{
+"id": "B2.4.3",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Time-Series Databases (kdb+/q, TimescaleDB, ClickHouse)"
+},
+{
+"id": "B2.4.4",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Apache Parquet & Apache Arrow"
+},
+{
+"id": "B2.4.5",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Vectorized vs. Event-Driven Backtesters"
+},
+{
+"id": "B2.4.6",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Polars & DuckDB"
+},
+{
+"id": "B2.4.7",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Feature Store Architecture"
+},
+{
+"id": "B2.4.8",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Point-in-Time Joins (ASOF Join)"
+},
+{
+"id": "B2.4.9",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "C++20 / Rust Execution Engines"
+},
+{
+"id": "B2.4.10",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Lock-Free Ring Buffers (LMAX Disruptor)"
+},
+{
+"id": "B2.4.11",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Kernel Bypass Networking (Solarflare OpenOnload / DPDK)"
+},
+{
+"id": "B2.4.12",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "FPGA (Field-Programmable Gate Arrays)"
+},
+{
+"id": "B2.4.13",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Co-Location & Cross-Connects"
+},
+{
+"id": "B2.4.14",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "PTP (Precision Time Protocol) Clock Sync"
+},
+{
+"id": "B2.4.15",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "ONNX Runtime & TensorRT"
+},
+{
+"id": "B2.4.16",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Model Quantization (FP16 / INT8)"
+},
+{
+"id": "B2.4.17",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "GPU Cluster Orchestration (CUDA / Ray)"
+},
+{
+"id": "B2.4.18",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "MLOps & Experiment Tracking (MLflow / Weights & Biases)"
+},
+{
+"id": "B2.4.19",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Automated CI/CD for Trading Strategies"
+},
+{
+"id": "B2.4.20",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Real-Time Telemetry & Observability (Prometheus / Grafana)"
+},
+{
+"id": "B2.4.21",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Automated Circuit Breakers & Watchdogs"
+},
+{
+"id": "B2.4.22",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Chaos Engineering & Failover Testing"
+},
+{
+"id": "B2.4.23",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Docker & Kubernetes (K8s)"
+},
+{
+"id": "B2.4.24",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "ZeroMQ / Aeron Messaging"
+},
+{
+"id": "B2.4.25",
+"list": "Finance & Tech blueprint (200)",
+"section": "Quant Data Engineering & Low-Latency Execution Tech",
+"term": "Cryptographic Audit Logs"
+},
+{
+"id": "S1.1.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Accruals Anomaly (Sloan)"
+},
+{
+"id": "S1.1.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Asset Growth Anomaly"
+},
+{
+"id": "S1.1.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Net Share Issuance Anomaly"
+},
+{
+"id": "S1.1.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Short Interest Ratio / Days-to-Cover Alpha"
+},
+{
+"id": "S1.1.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Insider Cluster Buying Signals"
+},
+{
+"id": "S1.1.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Analyst Estimate Revision Momentum"
+},
+{
+"id": "S1.1.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Earnings Whisper / Standardized Unexpected Earnings (SUE)"
+},
+{
+"id": "S1.1.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "R&D-to-Market-Cap Intensity"
+},
+{
+"id": "S1.1.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Gross Profitability (Novy-Marx)"
+},
+{
+"id": "S1.1.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Low-Volatility Anomaly"
+},
+{
+"id": "S1.1.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Idiosyncratic Volatility (IVOL) Puzzle"
+},
+{
+"id": "S1.1.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "52-Week High Anchoring Bias"
+},
+{
+"id": "S1.1.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Industry Momentum / Lead-Lag"
+},
+{
+"id": "S1.1.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Customer-Supplier Momentum Spillover"
+},
+{
+"id": "S1.1.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Geographic / Conglomerate Comomentum"
+},
+{
+"id": "S1.1.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Short-Term Reversal (1-Week / 1-Month)"
+},
+{
+"id": "S1.1.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Turn-of-the-Month Effect"
+},
+{
+"id": "S1.1.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Pre-Holiday Drift"
+},
+{
+"id": "S1.1.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Open-to-Close vs. Close-to-Open Decomposition"
+},
+{
+"id": "S1.1.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Institutional Crowding / 13F Overlap Score"
+},
+{
+"id": "S1.1.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Dividend Capture & Ex-Dividend Drift"
+},
+{
+"id": "S1.1.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Spin-Off & Special Situations Mispricing"
+},
+{
+"id": "S1.1.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Dual-Class Share Spread Arbitrage"
+},
+{
+"id": "S1.1.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "ADR vs. Local Share Arbitrage"
+},
+{
+"id": "S1.1.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Alpha & Cross-Sectional Factor Strategies",
+"term": "Stock Split & Buyback Announcement Drift"
+},
+{
+"id": "S1.2.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Volatility Surface Skew Trading"
+},
+{
+"id": "S1.2.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Put-Call Parity Arbitrage"
+},
+{
+"id": "S1.2.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Box Spread Arbitrage"
+},
+{
+"id": "S1.2.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Jelly Roll Spread"
+},
+{
+"id": "S1.2.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Straddle / Strangle Earnings Crush"
+},
+{
+"id": "S1.2.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Reverse Iron Condor / Gamma Breakout"
+},
+{
+"id": "S1.2.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Ratio Backspreads (Call / Put)"
+},
+{
+"id": "S1.2.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Broken-Wing Butterfly"
+},
+{
+"id": "S1.2.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Jade Lizard Strategy"
+},
+{
+"id": "S1.2.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "ZEBRA (Zero Extrinsic Back Ratio)"
+},
+{
+"id": "S1.2.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Poor Man’s Covered Call (Diagonal Debit Spread)"
+},
+{
+"id": "S1.2.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Risk Reversal (Combo)"
+},
+{
+"id": "S1.2.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Vanna-Volga Pricing & Trading"
+},
+{
+"id": "S1.2.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Variance Swap Replication"
+},
+{
+"id": "S1.2.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Correlation Swap Trading"
+},
+{
+"id": "S1.2.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "0DTE (Zero Days to Expiration) Gamma Scalping"
+},
+{
+"id": "S1.2.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Pin Risk Arbitrage at Expiration"
+},
+{
+"id": "S1.2.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Dividend Play / Early Exercise Arbitrage"
+},
+{
+"id": "S1.2.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Skewness Swap Trading"
+},
+{
+"id": "S1.2.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Forward Volatility Agreements (FVAs)"
+},
+{
+"id": "S1.2.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "VIX Futures Term Structure Carry"
+},
+{
+"id": "S1.2.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "VIX / SPX Beta-Slippage Harvesting"
+},
+{
+"id": "S1.2.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Pin-Spread / Butterfly Overwriting"
+},
+{
+"id": "S1.2.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Stock Replacement via Synthetic Longs"
+},
+{
+"id": "S1.2.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Options & Volatility Strategies",
+"term": "Tail-Hedged Overwriting"
+},
+{
+"id": "S1.3.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Index Cash-and-Carry Arbitrage"
+},
+{
+"id": "S1.3.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Reverse Cash-and-Carry Arbitrage"
+},
+{
+"id": "S1.3.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Calendar Roll Arbitrage"
+},
+{
+"id": "S1.3.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Exchange for Physical (EFP) Basis Trading"
+},
+{
+"id": "S1.3.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Single-Stock Futures (SSF) Dividend Arbitrage"
+},
+{
+"id": "S1.3.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Cross-Index Relative Value (e.g., Russell 2000 vs. S&P 500)"
+},
+{
+"id": "S1.3.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Sector Futures Rotation (e.g., XLF vs. XLK Futures)"
+},
+{
+"id": "S1.3.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Dividend Futures Trading"
+},
+{
+"id": "S1.3.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Total Return Futures (TRF) Financing Spread"
+},
+{
+"id": "S1.3.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Opening Range Breakout (ORB) on Index Futures"
+},
+{
+"id": "S1.3.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Initial Balance (IB) & Market Profile Value Area"
+},
+{
+"id": "S1.3.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Cumulative Volume Delta (CVD) Divergence"
+},
+{
+"id": "S1.3.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Fair Value Gap (FVG) & Liquidity Void Fill"
+},
+{
+"id": "S1.3.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Pre-Market Globex Overnight Inventory Reversion"
+},
+{
+"id": "S1.3.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "MOC (Market-on-Close) Imbalance Scalping"
+},
+{
+"id": "S1.3.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Cross-Market Session Overlap Momentum"
+},
+{
+"id": "S1.3.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "ETF Creation/Redemption Basket Arbitrage"
+},
+{
+"id": "S1.3.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "MSCI / FTSE Country Futures Spread"
+},
+{
+"id": "S1.3.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Beta-Overlay Cash Equitization"
+},
+{
+"id": "S1.3.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Portable Alpha Overlay"
+},
+{
+"id": "S1.3.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Intraday Mean Reversion to VWAP"
+},
+{
+"id": "S1.3.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Stop-Run / Liquidity Sweep Reversal"
+},
+{
+"id": "S1.3.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Tick Index ($TICK) Extreme Reversal"
+},
+{
+"id": "S1.3.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "TRIN (Arms Index) Breadth Divergence"
+},
+{
+"id": "S1.3.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Equity Index Futures & Delta-One Frameworks",
+"term": "Multi-Timeframe Supertrend / Donchian Channel Breakout"
+},
+{
+"id": "S1.4.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Dynamic Delta Hedging"
+},
+{
+"id": "S1.4.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Gamma-Vega Neutralization"
+},
+{
+"id": "S1.4.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Vanna & Charm (Delta Decay) Hedging"
+},
+{
+"id": "S1.4.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Shadow Gamma / Pin Risk Hedging"
+},
+{
+"id": "S1.4.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Local Volatility vs. Stochastic Volatility (SABR) Hedging"
+},
+{
+"id": "S1.4.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Minimum-Variance Hedge Ratio"
+},
+{
+"id": "S1.4.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Cross-Hedging Basis Risk Management"
+},
+{
+"id": "S1.4.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Tail-Risk Collar Construction"
+},
+{
+"id": "S1.4.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Put-Spread Collar"
+},
+{
+"id": "S1.4.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Dynamic Beta Hedging (Kalman-Filtered)"
+},
+{
+"id": "S1.4.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Factor-Neutral Orthogonalization"
+},
+{
+"id": "S1.4.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Idiosyncratic Event Hedging"
+},
+{
+"id": "S1.4.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Short-Squeeze Circuit Breakers"
+},
+{
+"id": "S1.4.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Crowding & Liquidity-Adjusted VaR (L-VaR)"
+},
+{
+"id": "S1.4.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Expected Shortfall (ES) Marginal Contribution"
+},
+{
+"id": "S1.4.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Stress-Test Scenario Replay (1987, 2000, 2008, 2020)"
+},
+{
+"id": "S1.4.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Vol-of-Vol (VVIX) Regime Overlay"
+},
+{
+"id": "S1.4.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Correlation Breakdown Stress Testing"
+},
+{
+"id": "S1.4.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Margin Utilization & SPAN / TIMS Stress Buffer"
+},
+{
+"id": "S1.4.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Hard-to-Borrow Recall Protection"
+},
+{
+"id": "S1.4.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Intraday Drawdown Velocity Kill-Switch"
+},
+{
+"id": "S1.4.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Greeks Exposure Limits (Hard Caps)"
+},
+{
+"id": "S1.4.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Asymmetric Profit-Lock Trailing Stops"
+},
+{
+"id": "S1.4.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Capital Allocation via Risk Budgeting"
+},
+{
+"id": "S1.4.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Dynamic Hedging & Advanced Risk Management",
+"term": "Post-Trade Risk Decomposition (Brinson-Fachler + Greeks)"
+},
+{
+"id": "S2.1.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Black-Scholes-Merton PDE Solver"
+},
+{
+"id": "S2.1.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Binomial & Trinomial Lattice Trees (CRR)"
+},
+{
+"id": "S2.1.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Finite Difference Methods (Explicit, Implicit, Crank-Nicolson)"
+},
+{
+"id": "S2.1.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Monte Carlo Path Simulation with Antithetic Variates"
+},
+{
+"id": "S2.1.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Control Variates in Monte Carlo"
+},
+{
+"id": "S2.1.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Quasi-Monte Carlo (Sobol & Halton Sequences)"
+},
+{
+"id": "S2.1.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Heston Stochastic Volatility Model"
+},
+{
+"id": "S2.1.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "SABR Volatility Model"
+},
+{
+"id": "S2.1.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Dupire Local Volatility Surface"
+},
+{
+"id": "S2.1.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "SVI (Stochastic Volatility Inspired) Parameterization"
+},
+{
+"id": "S2.1.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "SSVI (Surface SVI)"
+},
+{
+"id": "S2.1.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Carr-Madan FFT Option Pricing"
+},
+{
+"id": "S2.1.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "COS Method (Fourier-Cosine Expansion)"
+},
+{
+"id": "S2.1.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Adjoint Algorithmic Differentiation (AAD)"
+},
+{
+"id": "S2.1.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "American Option Early Exercise Boundary (Barone-Adesi-Whaley)"
+},
+{
+"id": "S2.1.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Discrete Dividend Escrowed vs. Forward Model"
+},
+{
+"id": "S2.1.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Implied Repo & Dividend Extraction"
+},
+{
+"id": "S2.1.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Realized Volatility Estimators (Parkinson, Garman-Klass, Yang-Zhang)"
+},
+{
+"id": "S2.1.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "HAR-RV (Heterogeneous Autoregressive Realized Volatility)"
+},
+{
+"id": "S2.1.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Rough Volatility (rBergomi) Models"
+},
+{
+"id": "S2.1.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Jump-Diffusion Models (Merton / Kou)"
+},
+{
+"id": "S2.1.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Bates Model"
+},
+{
+"id": "S2.1.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Deep Calibration of Volatility Surfaces"
+},
+{
+"id": "S2.1.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Static Arbitrage Surface Cleaner"
+},
+{
+"id": "S2.1.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Greeks Surface Interpolation (Cubic Splines / RBF)"
+},
+{
+"id": "S2.1.26",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Variance Reduction via Importance Sampling"
+},
+{
+"id": "S2.1.27",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Longstaff-Schwartz Least-Squares Monte Carlo (LSMC)"
+},
+{
+"id": "S2.1.28",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Implied Correlation Matrix Solver"
+},
+{
+"id": "S2.1.29",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "Pin-Risk Probability Simulator"
+},
+{
+"id": "S2.1.30",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Option Pricing, Volatility Modeling & Numerical Tech",
+"term": "GPU-Accelerated Option Chain Pricer (CUDA)"
+},
+{
+"id": "S2.2.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Cross-Sectional Rank Loss (ListNet / LambdaMART)"
+},
+{
+"id": "S2.2.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Information Coefficient (IC) Loss Function"
+},
+{
+"id": "S2.2.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Orthogonalized Target Residualization"
+},
+{
+"id": "S2.2.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Symbolic Regression / Genetic Programming (GP Alpha)"
+},
+{
+"id": "S2.2.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Neural Architecture Search (NAS) for Alpha"
+},
+{
+"id": "S2.2.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Spatio-Temporal Graph Attention Networks (ST-GAT)"
+},
+{
+"id": "S2.2.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Hierarchical Attention Networks (HAN) for Filings"
+},
+{
+"id": "S2.2.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Contrastive Representation Learning (SimCLR for Time Series)"
+},
+{
+"id": "S2.2.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Foundation Time-Series Models (TimesFM / Chronos / Lag-Llama)"
+},
+{
+"id": "S2.2.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Cross-Asset Attention Transformers"
+},
+{
+"id": "S2.2.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Meta-Learning (MAML) for Fast Regime Adaptation"
+},
+{
+"id": "S2.2.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Adversarial Validation"
+},
+{
+"id": "S2.2.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Orthogonal Feature Pruning"
+},
+{
+"id": "S2.2.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Multi-Task Learning (Predicting Return + Volatility + Volume)"
+},
+{
+"id": "S2.2.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Double Machine Learning (Chernozhukov)"
+},
+{
+"id": "S2.2.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Synthetic Control Method (SCM)"
+},
+{
+"id": "S2.2.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Conformal Prediction Intervals"
+},
+{
+"id": "S2.2.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Bayesian Neural Networks / MC Dropout"
+},
+{
+"id": "S2.2.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Explainable Boosting Machines (EBM)"
+},
+{
+"id": "S2.2.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Survival Analysis (Cox Proportional Hazards) for Trades"
+},
+{
+"id": "S2.2.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Point Process / Hawkes Process Modeling"
+},
+{
+"id": "S2.2.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "NLP Entity Linking & Ticker Disambiguation"
+},
+{
+"id": "S2.2.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "SEC Filing Diff & Redline Sentiment"
+},
+{
+"id": "S2.2.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Earnings Call Q&A Evasiveness Scoring"
+},
+{
+"id": "S2.2.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Patent & Trademark Innovation Velocity Mining"
+},
+{
+"id": "S2.2.26",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Job Posting & LinkedIn Headcount Tracking"
+},
+{
+"id": "S2.2.27",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "App Store Rank & Web Traffic Nowcasting"
+},
+{
+"id": "S2.2.28",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Options Flow Unusual Activity Classifier"
+},
+{
+"id": "S2.2.29",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Ensemble Regime Gating"
+},
+{
+"id": "S2.2.30",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "AI, Machine Learning & Alpha Discovery for Equities",
+"term": "Automated Alpha Decay & Retirement Pipeline"
+},
+{
+"id": "S2.3.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "RL Limit Order Placement Agent"
+},
+{
+"id": "S2.3.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "RL Optimal Execution (Almgren-Chriss Environment)"
+},
+{
+"id": "S2.3.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "RL Market Making (Avellaneda-Stoikov Gym)"
+},
+{
+"id": "S2.3.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "RL Dynamic Delta Hedging Agent"
+},
+{
+"id": "S2.3.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "RL Portfolio Rebalancing with Transaction Costs"
+},
+{
+"id": "S2.3.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Distributional RL (C51 / QR-DQN)"
+},
+{
+"id": "S2.3.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Risk-Sensitive RL (CVaR-PPO)"
+},
+{
+"id": "S2.3.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Hierarchical Reinforcement Learning (HRL)"
+},
+{
+"id": "S2.3.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Imitation Learning / Behavioral Cloning"
+},
+{
+"id": "S2.3.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Model-Based RL (World Models for Order Books)"
+},
+{
+"id": "S2.3.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Counterfactual Market Impact Simulator (ABIDES)"
+},
+{
+"id": "S2.3.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Adversarial Execution Training"
+},
+{
+"id": "S2.3.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Multi-Venue Smart Order Routing Bandits"
+},
+{
+"id": "S2.3.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Dark Pool Fill Probability Estimator"
+},
+{
+"id": "S2.3.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Queue Position Markov Chain Model"
+},
+{
+"id": "S2.3.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Toxic Flow / VPIN Real-Time Guardrail"
+},
+{
+"id": "S2.3.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Adaptive Child-Order Sizing"
+},
+{
+"id": "S2.3.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Auction Participation Optimizer (MOC / MOO)"
+},
+{
+"id": "S2.3.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Intraday Volume Curve Forecaster"
+},
+{
+"id": "S2.3.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Slippage Prediction Model (Pre-Trade TCA)"
+},
+{
+"id": "S2.3.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Latency-Aware Execution Scheduling"
+},
+{
+"id": "S2.3.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Cross-Asset Hedging Execution Coordinator"
+},
+{
+"id": "S2.3.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Self-Play Market Simulator"
+},
+{
+"id": "S2.3.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Offline Safe Policy Improvement (SPIBB)"
+},
+{
+"id": "S2.3.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Reward Shaping with Implementation Shortfall"
+},
+{
+"id": "S2.3.26",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Action Masking for Compliance & Risk"
+},
+{
+"id": "S2.3.27",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Attention-Based Order Book Encoder"
+},
+{
+"id": "S2.3.28",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Meta-Execution Algo Selector"
+},
+{
+"id": "S2.3.29",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Post-Trade Counterfactual TCA"
+},
+{
+"id": "S2.3.30",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Reinforcement Learning & Optimal Execution AI",
+"term": "Continuous Online Bandit Tuning"
+},
+{
+"id": "S2.4.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Order Book Reconstruction Engine (MBO / MBP)"
+},
+{
+"id": "S2.4.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Nanosecond PCAP Replay Engine"
+},
+{
+"id": "S2.4.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Exchange Matching Engine Simulator"
+},
+{
+"id": "S2.4.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Corporate Action & Symbology Master"
+},
+{
+"id": "S2.4.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Point-in-Time Fundamentals & Estimates Store"
+},
+{
+"id": "S2.4.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Consolidated Tape (SIP) vs. Direct Feed Arbitration"
+},
+{
+"id": "S2.4.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Arbitration & Gap-Fill Handlers"
+},
+{
+"id": "S2.4.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Zero-Copy Shared Memory (IPC)"
+},
+{
+"id": "S2.4.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "CPU Core Pinning & NUMA Optimization"
+},
+{
+"id": "S2.4.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Busy-Spinning vs. Interrupt-Driven Sockets"
+},
+{
+"id": "S2.4.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Cache-Line Alignment (False Sharing Prevention)"
+},
+{
+"id": "S2.4.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "FIX / OUCH / Binary Order Gateway"
+},
+{
+"id": "S2.4.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Drop-Copy Reconciliation Engine"
+},
+{
+"id": "S2.4.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Pre-Trade Risk Firewall (Hardware / Inline Software)"
+},
+{
+"id": "S2.4.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Kill-Switch & Cancel-on-Disconnect (CoD)"
+},
+{
+"id": "S2.4.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Self-Trade Prevention (STP) Logic"
+},
+{
+"id": "S2.4.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Short-Locate Automated API Integration"
+},
+{
+"id": "S2.4.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Real-Time Greeks & Margin Aggregation Bus"
+},
+{
+"id": "S2.4.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Distributed Backtest Grid (Ray / Dask)"
+},
+{
+"id": "S2.4.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Deterministic Random Number Seeding"
+},
+{
+"id": "S2.4.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Data Quality & Anomaly Quarantine Pipeline"
+},
+{
+"id": "S2.4.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Incremental Feature Computation DAG"
+},
+{
+"id": "S2.4.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Bitemporal Time-Series Versioning (ArcticDB / LakeFS)"
+},
+{
+"id": "S2.4.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Shadow / Canary Production Deployment"
+},
+{
+"id": "S2.4.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Automated Model Retraining & Drift Trigger"
+},
+{
+"id": "S2.4.26",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Tick-to-Trade Latency Histogramming (HdrHistogram)"
+},
+{
+"id": "S2.4.27",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Redundant Cross-Connect Failover"
+},
+{
+"id": "S2.4.28",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Synthetic Stress Feed Generator"
+},
+{
+"id": "S2.4.29",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Post-Trade Surveillance & Wash-Trade Auditor"
+},
+{
+"id": "S2.4.30",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Market Data Engineering, Simulation & Trading Systems",
+"term": "Immutable Event-Sourced State Store"
+},
+{
+"id": "S2.5.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Convex Optimization Solvers (CVXPY / OSQP / Clarabel)"
+},
+{
+"id": "S2.5.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Mixed-Integer Linear Programming (MILP)"
+},
+{
+"id": "S2.5.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Factor Covariance Matrix Engine"
+},
+{
+"id": "S2.5.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Dynamic Risk-Model Horizon Blending"
+},
+{
+"id": "S2.5.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Intraday Real-Time VaR & Stress Engine"
+},
+{
+"id": "S2.5.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Automated Pair & Basket Cointegration Scanner"
+},
+{
+"id": "S2.5.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Cross-Margin & Portfolio Margin Optimizer"
+},
+{
+"id": "S2.5.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Tax-Loss Harvesting & Wash-Sale Tracker"
+},
+{
+"id": "S2.5.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Corporate Action Auto-Adjuster"
+},
+{
+"id": "S2.5.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Dividend & Borrow-Rate Forecast Engine"
+},
+{
+"id": "S2.5.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Liquidity-Adjusted Position Sizer"
+},
+{
+"id": "S2.5.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Drawdown-Controlled Leverage Scaler"
+},
+{
+"id": "S2.5.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Multi-Pod Capital Allocator"
+},
+{
+"id": "S2.5.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Correlation Regime Change Detector"
+},
+{
+"id": "S2.5.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Automated Hedge Ratio Rebalancer"
+},
+{
+"id": "S2.5.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Option Assignment & Expiration Workflow Engine"
+},
+{
+"id": "S2.5.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Broker Slippage & Fill-Quality Scorecard"
+},
+{
+"id": "S2.5.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Live P&L Attribution Waterfall"
+},
+{
+"id": "S2.5.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Synthetic Instrument / Spread Builder"
+},
+{
+"id": "S2.5.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Automated News & Earnings Calendar Blocker"
+},
+{
+"id": "S2.5.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Circuit-Breaker & LULD (Limit Up-Limit Down) Handler"
+},
+{
+"id": "S2.5.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Disaster Recovery & State Persistence"
+},
+{
+"id": "S2.5.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Multi-Account / Multi-Fund Allocation Engine"
+},
+{
+"id": "S2.5.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Historical Replay Attribution Dashboard"
+},
+{
+"id": "S2.5.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Feature Drift & PSI (Population Stability Index) Monitor"
+},
+{
+"id": "S2.5.26",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Automated Regression Testing for Financial Math"
+},
+{
+"id": "S2.5.27",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Low-Latency Serialization (FlatBuffers / Cap'n Proto / SBE)"
+},
+{
+"id": "S2.5.28",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Time-Series Anomaly & Outlier Filter"
+},
+{
+"id": "S2.5.29",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "Dynamic Slippage & Impact Calibration"
+},
+{
+"id": "S2.5.30",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Quantitative Portfolio & Risk Engineering Tech",
+"term": "End-of-Day Reconciliation & Ledger Sign-Off"
+},
+{
+"id": "S3.1.1",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Kelly Criterion"
+},
+{
+"id": "S3.1.2",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Fractional Kelly"
+},
+{
+"id": "S3.1.3",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Modern Portfolio Theory (MPT)"
+},
+{
+"id": "S3.1.4",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Black-Litterman Model"
+},
+{
+"id": "S3.1.5",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Risk Parity"
+},
+{
+"id": "S3.1.6",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Mean-Variance Optimization (MVO)"
+},
+{
+"id": "S3.1.7",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Capital Asset Pricing Model (CAPM)"
+},
+{
+"id": "S3.1.8",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Fama-French Multi-Factor Models"
+},
+{
+"id": "S3.1.9",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Arbitrage Pricing Theory (APT)"
+},
+{
+"id": "S3.1.10",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Hierarchical Risk Parity (HRP)"
+},
+{
+"id": "S3.1.11",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Pairs Trading / Cointegration"
+},
+{
+"id": "S3.1.12",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Statistical Arbitrage (StatArb)"
+},
+{
+"id": "S3.1.13",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Momentum Factor Modeling"
+},
+{
+"id": "S3.1.14",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Mean Reversion Modeling"
+},
+{
+"id": "S3.1.15",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Volatility Targeting"
+},
+{
+"id": "S3.1.16",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Discounted Cash Flow (DCF) Valuation"
+},
+{
+"id": "S3.1.17",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Sum-of-the-Parts (SOTP) Valuation"
+},
+{
+"id": "S3.1.18",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Merger Arbitrage Spread Analysis"
+},
+{
+"id": "S3.1.19",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Convertible Arbitrage Delta-Hedging"
+},
+{
+"id": "S3.1.20",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Yield Curve Modeling (Nelson-Siegel)"
+},
+{
+"id": "S3.1.21",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Option Greeks Optimization"
+},
+{
+"id": "S3.1.22",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Implied vs. Realized Volatility Spread"
+},
+{
+"id": "S3.1.23",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Execution Algorithms (VWAP / TWAP)"
+},
+{
+"id": "S3.1.24",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Transaction Cost Analysis (TCA)"
+},
+{
+"id": "S3.1.25",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Portfolio Construction & Quantitative Models",
+"term": "Alpha Decay Modeling"
+},
+{
+"id": "S3.2.26",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Value at Risk (VaR)"
+},
+{
+"id": "S3.2.27",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Conditional Value at Risk (CVaR / Expected Shortfall)"
+},
+{
+"id": "S3.2.28",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Sharpe Ratio"
+},
+{
+"id": "S3.2.29",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Sortino Ratio"
+},
+{
+"id": "S3.2.30",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Calmar Ratio"
+},
+{
+"id": "S3.2.31",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Treynor Ratio"
+},
+{
+"id": "S3.2.32",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Information Ratio (IR)"
+},
+{
+"id": "S3.2.33",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Omega Ratio"
+},
+{
+"id": "S3.2.34",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Maximum Drawdown (MDD)"
+},
+{
+"id": "S3.2.35",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Drawdown Recovery Time"
+},
+{
+"id": "S3.2.36",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Monte Carlo Stress Testing"
+},
+{
+"id": "S3.2.37",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Historical Scenario Stress Testing"
+},
+{
+"id": "S3.2.38",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Gross vs. Net Exposure Limits"
+},
+{
+"id": "S3.2.39",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Beta-Adjusted Net Exposure"
+},
+{
+"id": "S3.2.40",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Sector & Geographic Concentration Caps"
+},
+{
+"id": "S3.2.41",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Liquidity Risk Profiling (Days-to-Liquidate)"
+},
+{
+"id": "S3.2.42",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Counterparty Credit Risk Monitoring"
+},
+{
+"id": "S3.2.43",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Margin-to-Equity Ratio"
+},
+{
+"id": "S3.2.44",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Correlation Matrix & Eigenvalue Decomposition"
+},
+{
+"id": "S3.2.45",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Tail-Risk Hedging"
+},
+{
+"id": "S3.2.46",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Stop-Loss & Drawdown Triggers"
+},
+{
+"id": "S3.2.47",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Factor Exposure Attribution"
+},
+{
+"id": "S3.2.48",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Skewness & Kurtosis Tracking"
+},
+{
+"id": "S3.2.49",
+"list": "Stock-market & quant tech (250) + portfolio & risk (49)",
+"section": "Risk Management & Performance Metrics",
+"term": "Short Squeeze Vulnerability Scoring"
+}
+]

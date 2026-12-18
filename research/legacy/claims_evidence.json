@@ -1,0 +1,151 @@
+{
+ "v3_repo_head": "37ff0940e34bbda0bd9929cff5dc2d8c51777b77",
+ "v31_protocol_sha256": "601eff4e1b8c33ac9f18addad9481daa13b0cf23ca98436e624b3802bfbf5840",
+ "claims": [
+  {
+   "id": "C01",
+   "claim": "50 large US stocks in five sectors",
+   "recomputed": "50 stocks, 5 sectors (Communication Services, Consumer Discretionary, Financials, Health Care, Information Technology)",
+   "status": "MATCH",
+   "evidence": "results/tables/dataset_stocks.csv",
+   "note": ""
+  },
+  {
+   "id": "C02",
+   "claim": "64,550 stock-date rows",
+   "recomputed": "64,550",
+   "status": "MATCH",
+   "evidence": "results/tables/image_dataset.csv",
+   "note": ""
+  },
+  {
+   "id": "C03",
+   "claim": "193,650 weekly/daily/hourly images",
+   "recomputed": "64,550 x 3 views = 193,650",
+   "status": "MATCH",
+   "evidence": "results/tables/image_dataset.csv",
+   "note": ""
+  },
+  {
+   "id": "C04",
+   "claim": "6,550 locked test rows",
+   "recomputed": "6,550 (train 51,250, inner 2,150, val 4,600)",
+   "status": "MATCH",
+   "evidence": "results/tables/image_dataset.csv",
+   "note": ""
+  },
+  {
+   "id": "C05",
+   "claim": "10,269 SEC filings (554 10-K, 1,700 10-Q, 8,015 8-K)",
+   "recomputed": "10,269 (10-K 554, 10-Q 1,700, 8-K 8,015)",
+   "status": "MATCH",
+   "evidence": "results/tables/sec_text_stats.csv",
+   "note": ""
+  },
+  {
+   "id": "C06",
+   "claim": "Seven vision and seven text approaches (text incl. TF-IDF)",
+   "recomputed": "CV test leaderboard models: 23; NLP test leaderboard models: 17",
+   "status": "QUALIFIED",
+   "evidence": "results/tables/cv_leaderboard_test.csv, nlp_leaderboard_test.csv; notebook s00_title.pct:4",
+   "note": "Leaderboards list every variant (frozen/fine-tuned, panel/event) rather than architectures; the notebook title says '7 computer-vision models and 6 language models (plus baselines)': 6 LMs + TF-IDF = 7 text approaches. CV variants: baseline_simple, convnext_t_frozen, convnext_t_ft, cv_all7, cv_top3, effnet_b0_frozen, effnet_b0_ft, jkx_cnn_ft, prior, resnet50_frozen, resnet50_frozen_shuffled, resnet50_ft, resnet50_ft_noaug, resnet50_random_frozen, resnet50_scratch, swin_t_frozen, swin_t_ft, tech_gbm, vit_b16_frozen, vit_b16_ft, yolov8_cls_frozen, yolov8_cls_ft, yolov8_det_patterns. NLP variants: deberta_l_frozen, deberta_l_frozen_1chunk, deberta_l_ft, finbert_frozen, finbert_frozen_1chunk, finbert_ft, fingpt_frozen, longformer_frozen, longformer_ft, prior_event, roberta_l_frozen, roberta_l_frozen_1chunk, roberta_l_ft, secbert_frozen, secbert_frozen_1chunk, secbert_ft, tfidf_lr."
+  },
+  {
+   "id": "C07",
+   "claim": "Splits: train Oct 2016-Dec 2020, inner 2021, validation 2022-23, locked Jan 2024-Aug 2026",
+   "recomputed": "train 2016-10-10..2020-12-31, inner 2021, val 2022-2023, test block 2024-01-01..2026-10-09 (decisions to 2026-08)",
+   "status": "MATCH",
+   "evidence": "notebook/notebook_src/s02_setup.pct:95; notebook/notebook_src/s00_title.pct:19",
+   "note": "Test block config ends at data end 2026-10-09 because labels need 40 sessions after the last decision (2026-08)."
+  },
+  {
+   "id": "C08",
+   "claim": "40-session purge between blocks",
+   "recomputed": "14 source lines mention purge/embargo/40-session label span",
+   "status": "QUALIFIED",
+   "evidence": "notebook/notebook_src/s00_title.pct:35; notebook/notebook_src/s00_title.pct:70; notebook/notebook_src/s02_setup.pct:97; notebook/notebook_src/s04_labels.pct:13; notebook/notebook_src/s04_labels.pct:71; notebook/notebook_src/s04_labels.pct:104",
+   "note": "Verify the exact purge rule in s04_labels/s02_setup before quoting it as a 40-session purge."
+  },
+  {
+   "id": "C09",
+   "claim": "4,000-path Monte Carlo illustration",
+   "recomputed": "dashboard example uses 4,000 paths; the evaluated MC uses 2,000 paths",
+   "status": "QUALIFIED",
+   "evidence": "notebook/notebook_src/s02_setup.pct:135; notebook/notebook_src/s06_core_render.pct:336; notebook/notebook_src/s20_fusion_mc.pct:138; notebook/notebook_src/s24_dashboard.pct:268",
+   "note": "Quote 4,000 only for the illustration."
+  },
+  {
+   "id": "C10",
+   "claim": "CV vs uninformed benchmark 6/12 supported (direction 2, volatility 1, drawdown 3)",
+   "recomputed": "6/12 (dir 2, vol 1, dd 3)",
+   "status": "MATCH",
+   "evidence": "results/tables/test_H1.csv",
+   "note": ""
+  },
+  {
+   "id": "C11",
+   "claim": "NLP vs uninformed 4/12 (all drawdown)",
+   "recomputed": "4/12 (dir 0, vol 0, dd 4)",
+   "status": "MATCH",
+   "evidence": "results/tables/test_H2.csv",
+   "note": "NLP rows are filing events (n ~2,160), not the 6,550-row panel."
+  },
+  {
+   "id": "C12",
+   "claim": "Fusion over better individual modality 6/12; top-3+top-3 over top-3 CV 3/12",
+   "recomputed": "H3 6/12; H4 3/12",
+   "status": "MATCH",
+   "evidence": "results/tables/test_H3.csv, test_H4.csv",
+   "note": ""
+  },
+  {
+   "id": "C13",
+   "claim": "Post-hoc vs strongest numeric baseline: best CV better 4/12, NLP panel 1/12, fusion 4/12",
+   "recomputed": "CV 4/12, NLP panel 1/12, fusion 4/12",
+   "status": "MATCH",
+   "evidence": "results/tables/test_H1c.csv, test_H2c_panel.csv, test_H3c.csv",
+   "note": "Post-hoc (Phase A, after the test was opened): exploratory, not confirmatory."
+  },
+  {
+   "id": "C14",
+   "claim": "Technical LightGBM + CV/NLP: better 6/12, no clear difference 4, worse 2",
+   "recomputed": "better 6, no clear difference 4, worse 2",
+   "status": "MATCH",
+   "evidence": "results/tables/test_H8.csv",
+   "note": "Post-hoc (Phase A)."
+  },
+  {
+   "id": "C15",
+   "claim": "Volatility R2 gain: +0.075 technical+text, +0.063 calendar alone, +0.013 text beyond calendar, +0.007 beyond calendar and company",
+   "recomputed": "H8c +0.0754, H8d +0.0626, H8e +0.0128, H8f +0.0065",
+   "status": "MATCH",
+   "evidence": "results/tables/test_H8c/d/e/f.csv (mean of the 4 volatility deltas)",
+   "note": "'technical+text' is H8c (fusion_tech_nlp vs tech_gbm); H8 (technical+CV+NLP) is +0.0806. Means over 4 horizons. Post-hoc (Phase A2)."
+  },
+  {
+   "id": "C16",
+   "claim": "Direction advantage over the numeric baseline with own shuffled nulls only 1/4",
+   "recomputed": "1/4",
+   "status": "MATCH",
+   "evidence": "results/tables/test_H1d.csv",
+   "note": ""
+  },
+  {
+   "id": "C17",
+   "claim": "Drawdown AUC 0.54-0.63 but negative Brier skill vs constant baseline",
+   "recomputed": "CV best/top-3 AUC 0.50-0.62; NLP best 0.61-0.65; numbers-only baseline 0.60-0.69. BSS negative for 12/12 CV/NLP rows",
+   "status": "QUALIFIED",
+   "evidence": "results/tables/secondary_cv_dd_test.csv, secondary_nlp_dd_test.csv",
+   "note": "No single row group gives exactly 0.54-0.63. Every CV/NLP drawdown row has negative Brier skill, and the numbers-only baseline ranks drawdowns better than the best CV model at every horizon."
+  },
+  {
+   "id": "C18",
+   "claim": "v3.1 preregistration 22 Nov 2026, SHA prefix 601eff4e1b8c33ac",
+   "recomputed": "sha256 601eff4e1b8c33ac9f18addad9481daa13b0cf23ca98436e624b3802bfbf5840",
+   "status": "MATCH",
+   "evidence": "G:\\My Drive\\antigravity_workspace\\nexus_alpha_v3\\artifacts_full_research\\results\\v31_protocol.md",
+   "note": "Registered 2026-11-22T12:29:26Z; forward decisions 2026-12-01 to at least 2027-08-31."
+  }
+ ],
+ "hypothesis_register_rows": 26
+}

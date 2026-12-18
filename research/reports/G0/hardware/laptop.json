@@ -1,0 +1,21 @@
+{
+ "inventory": {
+  "utc": "2026-12-03T10:18:28+00:00",
+  "host": "KrishnaHarsha",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+  "logical_cpus": 12,
+  "ram_gb": 16.46,
+  "disk_free_gb": 19.6,
+  "disk_total_gb": 510.8,
+  "gpus": null,
+  "colab": false,
+  "torch": null
+ },
+ "cpu": {
+  "numpy_gemm_float64_gflops": 164.6,
+  "numpy_gemm_float32_gflops": 355.2,
+  "lightgbm_cpu_400k_x40_200trees_s": 5.82
+ }
+}

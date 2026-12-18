@@ -1,0 +1,2084 @@
+{
+ "experiment": "GX-E001",
+ "utc": "2026-12-03T11:39:05+00:00",
+ "periods": {
+  "val_2022_23": {
+   "decisions": 92,
+   "ic": {
+    "tech_gbm": {
+     "mean_rank_ic": 0.0046230377682736365,
+     "nw_t": 0.220465972000616,
+     "p": 0.825508270820229,
+     "dates": 92
+    },
+    "baseline_simple": {
+     "mean_rank_ic": -0.004306636265362224,
+     "nw_t": -0.17049675136983952,
+     "p": 0.8646194889925471,
+     "dates": 92
+    },
+    "momentum_20d": {
+     "mean_rank_ic": -0.017029951219804936,
+     "nw_t": -0.7084859945847121,
+     "p": 0.47864350651653087,
+     "dates": 92
+    },
+    "reversal_5d": {
+     "mean_rank_ic": -0.010940508689065424,
+     "nw_t": -0.4075201805736427,
+     "p": 0.6836259753412022,
+     "dates": 92
+    },
+    "low_vol_20d": {
+     "mean_rank_ic": -0.03548473082173427,
+     "nw_t": -1.2684078793579,
+     "p": 0.2046523292556235,
+     "dates": 92
+    }
+   },
+   "books": {
+    "equal_weight_50": {
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.06718367749788068,
+      "ann_vol": 0.19646687621634387,
+      "sharpe": 0.42905719127888897,
+      "max_drawdown": -0.24302904066914843,
+      "avg_turnover": 0.01818698160099501,
+      "trades": 4500,
+      "costs": {
+       "fees": 26.04,
+       "spread": 322.15,
+       "impact": 100.68
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": 0.06695239385637874,
+      "ann_vol": 0.19645972567157852,
+      "sharpe": 0.42796229231222455,
+      "max_drawdown": -0.24311639142902208,
+      "avg_turnover": 0.0181879262758797,
+      "trades": 4500,
+      "costs": {
+       "fees": 26.03,
+       "spread": 644.17,
+       "impact": 201.34
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": 0.06672115163089631,
+      "ann_vol": 0.19645264496425946,
+      "sharpe": 0.42686718886246144,
+      "max_drawdown": -0.24320372995707884,
+      "avg_turnover": 0.01818887050867596,
+      "trades": 4500,
+      "costs": {
+       "fees": 26.03,
+       "spread": 966.06,
+       "impact": 301.96
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     }
+    },
+    "tech_gbm_top5": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.15638082773244344,
+      "ann_vol": 0.20831695437967893,
+      "sharpe": 0.8017525966452662,
+      "max_drawdown": -0.1649188968586066,
+      "avg_turnover": 0.6613873039983452,
+      "trades": 750,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.13492217269372064,
+      "ann_vol": 0.2084112772109228,
+      "sharpe": 0.7115715276490765,
+      "max_drawdown": -0.16819653590551764,
+      "avg_turnover": 0.661516718625199,
+      "trades": 750,
+      "costs": {
+       "fees": 1401.02,
+       "spread": 12070.0,
+       "impact": 23649.52
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": 0.11485930866482352,
+      "ann_vol": 0.2085362210851329,
+      "sharpe": 0.625712275123328,
+      "max_drawdown": -0.17135074681969908,
+      "avg_turnover": 0.6616402379542433,
+      "trades": 750,
+      "costs": {
+       "fees": 1375.75,
+       "spread": 23711.8,
+       "impact": 46075.97
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": 0.09535379319116633,
+      "ann_vol": 0.20869329649436727,
+      "sharpe": 0.5407979316817835,
+      "max_drawdown": -0.17709100985926263,
+      "avg_turnover": 0.661763925765057,
+      "trades": 750,
+      "costs": {
+       "fees": 1351.25,
+       "spread": 34944.98,
+       "impact": 67354.27
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": 0.10779483339048768,
+      "ann_vol": 0.20854540219404363,
+      "sharpe": 0.5952030193875721,
+      "max_drawdown": -0.17161991730440407,
+      "avg_turnover": 0.661684864613424,
+      "trades": 750,
+      "costs": {
+       "fees": 1367.46,
+       "spread": 58928.65,
+       "impact": 22838.35
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 0.0002539841460934518,
+      "lo": -0.0004028202329381588,
+      "hi": 0.0009620307078449846,
+      "p": 0.4575084983003399,
+      "ann": 0.06400400481554985,
+      "info_ratio": 0.5154799183043126,
+      "psr_vs_0": 0.7663859290923283,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.3726528655385315
+     },
+     "excess_vs_ew_2x_ann": 0.046406318795360335
+    },
+    "tech_gbm_top10": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.10400533646653187,
+      "ann_vol": 0.19954333345846506,
+      "sharpe": 0.5955954651744458,
+      "max_drawdown": -0.19890815308320653,
+      "avg_turnover": 0.6063945156175522,
+      "trades": 1448,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.08816562667652539,
+      "ann_vol": 0.1996113355029952,
+      "sharpe": 0.5230466734911805,
+      "max_drawdown": -0.20210181042878472,
+      "avg_turnover": 0.6064860658486986,
+      "trades": 1448,
+      "costs": {
+       "fees": 1270.25,
+       "spread": 10995.2,
+       "impact": 16124.15
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": 0.07335111445048015,
+      "ann_vol": 0.19969604876188485,
+      "sharpe": 0.45425508751043675,
+      "max_drawdown": -0.20688303050048928,
+      "avg_turnover": 0.6065735634120949,
+      "trades": 1448,
+      "costs": {
+       "fees": 1252.56,
+       "spread": 21688.23,
+       "impact": 31607.08
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": 0.05884162781073221,
+      "ann_vol": 0.19979980666121824,
+      "sharpe": 0.38599644559681323,
+      "max_drawdown": -0.21340768367136254,
+      "avg_turnover": 0.6066609997297769,
+      "trades": 1448,
+      "costs": {
+       "fees": 1235.29,
+       "spread": 32089.6,
+       "impact": 46478.64
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": 0.06424108200704826,
+      "ann_vol": 0.19974593284708325,
+      "sharpe": 0.41151297716528057,
+      "max_drawdown": -0.2097222143891807,
+      "avg_turnover": 0.6066276693105238,
+      "trades": 1448,
+      "costs": {
+       "fees": 1242.29,
+       "spread": 53781.66,
+       "impact": 15618.55
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 7.980364657639668e-05,
+      "lo": -0.000292003926270047,
+      "hi": 0.00045181977118663805,
+      "p": 0.6662667466506699,
+      "ann": 0.020110518937251964,
+      "info_ratio": 0.2324564447857456,
+      "psr_vs_0": 0.6284916008120792,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.23452133659090402
+     },
+     "excess_vs_ew_2x_ann": 0.006635591560378906
+    },
+    "baseline_simple_top5": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.020728963463689132,
+      "ann_vol": 0.3085395079320592,
+      "sharpe": 0.22068178600287483,
+      "max_drawdown": -0.34249957049036184,
+      "avg_turnover": 0.3629362215087664,
+      "trades": 609,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.008492696851357673,
+      "ann_vol": 0.30862869975460167,
+      "sharpe": 0.18164532618409004,
+      "max_drawdown": -0.35035132084733667,
+      "avg_turnover": 0.36296945043997314,
+      "trades": 609,
+      "costs": {
+       "fees": 709.69,
+       "spread": 5818.26,
+       "impact": 14466.51
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": -0.003105067451497079,
+      "ann_vol": 0.3087254623332641,
+      "sharpe": 0.14423526306809858,
+      "max_drawdown": -0.3578478479263504,
+      "avg_turnover": 0.36300239469207873,
+      "trades": 609,
+      "costs": {
+       "fees": 701.05,
+       "spread": 11497.49,
+       "impact": 28476.99
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": -0.014488690887736855,
+      "ann_vol": 0.308833233869937,
+      "sharpe": 0.10712289106086087,
+      "max_drawdown": -0.36522910113163687,
+      "avg_turnover": 0.36303520628148883,
+      "trades": 609,
+      "costs": {
+       "fees": 692.59,
+       "spread": 17042.01,
+       "impact": 42049.57
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": -0.004865264452174833,
+      "ann_vol": 0.3087566768409568,
+      "sharpe": 0.1385271666340158,
+      "max_drawdown": -0.3578000742253019,
+      "avg_turnover": 0.36300351570272194,
+      "trades": 609,
+      "costs": {
+       "fees": 700.53,
+       "spread": 28722.51,
+       "impact": 14226.58
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.00011204192560327558,
+      "lo": -0.0008692422856935839,
+      "hi": 0.0005950253510849776,
+      "p": 0.7750449910017997,
+      "ann": -0.028234565252025445,
+      "info_ratio": -0.15523172092652845,
+      "psr_vs_0": 0.4129108738952756,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.10073916072519051
+     },
+     "excess_vs_ew_2x_ann": -0.03954825626998082
+    },
+    "baseline_simple_top10": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.06977459703019018,
+      "ann_vol": 0.26427429769200583,
+      "sharpe": 0.38718946863753234,
+      "max_drawdown": -0.30911727567682457,
+      "avg_turnover": 0.31851412166457704,
+      "trades": 1177,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.06111500101004852,
+      "ann_vol": 0.2643663302553813,
+      "sharpe": 0.35640335617205376,
+      "max_drawdown": -0.3128552840978698,
+      "avg_turnover": 0.31853136745483046,
+      "trades": 1177,
+      "costs": {
+       "fees": 643.78,
+       "spread": 5468.19,
+       "impact": 8995.76
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": 0.05292390742255315,
+      "ann_vol": 0.26445972655562294,
+      "sharpe": 0.32707041290884586,
+      "max_drawdown": -0.3164260725780743,
+      "avg_turnover": 0.3185483367552172,
+      "trades": 1177,
+      "costs": {
+       "fees": 638.53,
+       "spread": 10848.52,
+       "impact": 17795.76
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": 0.044829781957141046,
+      "ann_vol": 0.2645580046598889,
+      "sharpe": 0.29788058907676906,
+      "max_drawdown": -0.31996926397218806,
+      "avg_turnover": 0.31856607540470294,
+      "trades": 1177,
+      "costs": {
+       "fees": 633.35,
+       "spread": 16142.83,
+       "impact": 26405.18
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": 0.04877353315164057,
+      "ann_vol": 0.2644848279080542,
+      "sharpe": 0.31213094004674247,
+      "max_drawdown": -0.31745882132166114,
+      "avg_turnover": 0.3185557781891006,
+      "trades": 1177,
+      "costs": {
+       "fees": 636.31,
+       "spread": 27028.52,
+       "impact": 8857.37
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 3.938698917930873e-05,
+      "lo": -0.0005215987064432096,
+      "hi": 0.0005987960924417777,
+      "p": 0.8890221955608878,
+      "ann": 0.0099255212731858,
+      "info_ratio": 0.07902268221079868,
+      "psr_vs_0": 0.5443963972994259,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.17336340216230967
+     },
+     "excess_vs_ew_2x_ann": 0.0024195974168685352
+    },
+    "momentum_20d_top5": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.044310709807036774,
+      "ann_vol": 0.2448224725190165,
+      "sharpe": 0.29887711495714697,
+      "max_drawdown": -0.3550615904704638,
+      "avg_turnover": 0.4571679933240767,
+      "trades": 656,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.030145828659342566,
+      "ann_vol": 0.24497335218100916,
+      "sharpe": 0.2430961697656621,
+      "max_drawdown": -0.3618633263734332,
+      "avg_turnover": 0.457268701806116,
+      "trades": 656,
+      "costs": {
+       "fees": 846.59,
+       "spread": 7311.22,
+       "impact": 15494.56
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": 0.016774775302462297,
+      "ann_vol": 0.2451353636910448,
+      "sharpe": 0.18980434835451981,
+      "max_drawdown": -0.3683436298963825,
+      "avg_turnover": 0.45736714821663005,
+      "trades": 656,
+      "costs": {
+       "fees": 834.89,
+       "spread": 14423.44,
+       "impact": 30384.76
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": 0.0036782595679483165,
+      "ann_vol": 0.24531367173345012,
+      "sharpe": 0.13700325467105276,
+      "max_drawdown": -0.3748657238298524,
+      "avg_turnover": 0.4574648076659936,
+      "trades": 656,
+      "costs": {
+       "fees": 823.47,
+       "spread": 21343.46,
+       "impact": 44698.97
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": 0.012960044077769295,
+      "ann_vol": 0.2451814816753938,
+      "sharpe": 0.17448428227549334,
+      "max_drawdown": -0.36985687779685683,
+      "avg_turnover": 0.45739072178033835,
+      "trades": 656,
+      "costs": {
+       "fees": 831.96,
+       "spread": 35934.29,
+       "impact": 15117.14
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -9.818826380501481e-05,
+      "lo": -0.0009679474398421868,
+      "hi": 0.0008184656700480945,
+      "p": 0.8366326734653069,
+      "ann": -0.02474344247886373,
+      "info_ratio": -0.15814740268884794,
+      "psr_vs_0": 0.4121160644201396,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.10212642485299861
+     },
+     "excess_vs_ew_2x_ann": -0.03754959658141255
+    },
+    "momentum_20d_top10": {
+     "gross": {
+      "days": 504,
+      "ann_return": -0.04682102722166037,
+      "ann_vol": 0.2149452753941723,
+      "sharpe": -0.1156141976950668,
+      "max_drawdown": -0.3767119052137796,
+      "avg_turnover": 0.39932348531645606,
+      "trades": 1259,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": -0.05559329931771528,
+      "ann_vol": 0.2149890532368323,
+      "sharpe": -0.1585381486148822,
+      "max_drawdown": -0.38133710861444337,
+      "avg_turnover": 0.39938478741429223,
+      "trades": 1259,
+      "costs": {
+       "fees": 669.2,
+       "spread": 5862.55,
+       "impact": 8089.71
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": -0.06385274452341838,
+      "ann_vol": 0.21503860059956648,
+      "sharpe": -0.19928577879238993,
+      "max_drawdown": -0.3857203563736996,
+      "avg_turnover": 0.3994437931631103,
+      "trades": 1259,
+      "costs": {
+       "fees": 663.16,
+       "spread": 11620.72,
+       "impact": 15977.28
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": -0.0720046373228338,
+      "ann_vol": 0.2150963110410458,
+      "sharpe": -0.23981905314845733,
+      "max_drawdown": -0.3900647322008879,
+      "avg_turnover": 0.3995027338650935,
+      "trades": 1259,
+      "costs": {
+       "fees": 657.22,
+       "spread": 17276.87,
+       "impact": 23668.79
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": -0.06941770648918166,
+      "ann_vol": 0.21508646232737733,
+      "sharpe": -0.22690268292257132,
+      "max_drawdown": -0.38825662016326834,
+      "avg_turnover": 0.3994815181128565,
+      "trades": 1259,
+      "costs": {
+       "fees": 659.46,
+       "spread": 28891.79,
+       "impact": 7927.18
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.0004697598911164896,
+      "lo": -0.0011754082105754995,
+      "hi": 0.0002415264736220692,
+      "p": 0.1883623275344931,
+      "ann": -0.11837949256135538,
+      "info_ratio": -1.0414815396043355,
+      "psr_vs_0": 0.07105969721790621,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.005882091291615519
+     },
+     "excess_vs_ew_2x_ann": -0.1269314895363498
+    },
+    "reversal_5d_top5": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.03468067123864382,
+      "ann_vol": 0.28328325827919515,
+      "sharpe": 0.26141318658052165,
+      "max_drawdown": -0.32513259703270025,
+      "avg_turnover": 0.8555775237334757,
+      "trades": 838,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.00664273675834548,
+      "ann_vol": 0.28341291918613737,
+      "sharpe": 0.16451266258977185,
+      "max_drawdown": -0.33950841430086376,
+      "avg_turnover": 0.8558061035572111,
+      "trades": 838,
+      "costs": {
+       "fees": 1666.29,
+       "spread": 14027.29,
+       "impact": 33725.51
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": -0.01929595699228226,
+      "ann_vol": 0.2835854767566319,
+      "sharpe": 0.07256188155788425,
+      "max_drawdown": -0.3534737880487294,
+      "avg_turnover": 0.8560232037796283,
+      "trades": 838,
+      "costs": {
+       "fees": 1623.45,
+       "spread": 27338.56,
+       "impact": 65108.3
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": -0.04417109717347356,
+      "ann_vol": 0.28380390968239455,
+      "sharpe": -0.01776197451367423,
+      "max_drawdown": -0.376256442899935,
+      "avg_turnover": 0.8562368055741739,
+      "trades": 838,
+      "costs": {
+       "fees": 1582.52,
+       "spread": 39981.62,
+       "impact": 94349.01
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": -0.02435557471135652,
+      "ann_vol": 0.2836478762864493,
+      "sharpe": 0.0543746110809249,
+      "max_drawdown": -0.35612960835733076,
+      "avg_turnover": 0.8560703514755146,
+      "trades": 838,
+      "costs": {
+       "fees": 1618.28,
+       "spread": 68130.09,
+       "impact": 32419.11
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.00014948615928996178,
+      "lo": -0.0011063668834646891,
+      "hi": 0.000813875492021738,
+      "p": 0.7822435512897421,
+      "ann": -0.03767051214107037,
+      "info_ratio": -0.22859185882268335,
+      "psr_vs_0": 0.3732548443600563,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.08412217684320883
+     },
+     "excess_vs_ew_2x_ann": -0.06349985876948866
+    },
+    "reversal_5d_top10": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.09436620374931692,
+      "ann_vol": 0.24535162297765678,
+      "sharpe": 0.48959641341000437,
+      "max_drawdown": -0.2046460007296751,
+      "avg_turnover": 0.7715825790106752,
+      "trades": 1597,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.07275583023060683,
+      "ann_vol": 0.24543828065759773,
+      "sharpe": 0.40823977586319266,
+      "max_drawdown": -0.20679637438065457,
+      "avg_turnover": 0.7717178104172456,
+      "trades": 1597,
+      "costs": {
+       "fees": 1628.2,
+       "spread": 13851.69,
+       "impact": 23425.2
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": 0.05266027188494271,
+      "ann_vol": 0.24554815569543864,
+      "sharpe": 0.33115114453766464,
+      "max_drawdown": -0.21581992046320464,
+      "avg_turnover": 0.7718460638717659,
+      "trades": 1597,
+      "costs": {
+       "fees": 1596.81,
+       "spread": 27173.05,
+       "impact": 45611.34
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": 0.03314144623299087,
+      "ann_vol": 0.24568575804388346,
+      "sharpe": 0.2549254700027155,
+      "max_drawdown": -0.2284509844173036,
+      "avg_turnover": 0.7719729601874369,
+      "trades": 1597,
+      "costs": {
+       "fees": 1566.42,
+       "spread": 39989.51,
+       "impact": 66636.7
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": 0.04285386925991097,
+      "ann_vol": 0.24567154768566618,
+      "sharpe": 0.2930087715318208,
+      "max_drawdown": -0.22069414957610245,
+      "avg_turnover": 0.7719097750729166,
+      "trades": 1597,
+      "costs": {
+       "fees": 1583.72,
+       "spread": 67379.62,
+       "impact": 22551.91
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 6.310374045707702e-05,
+      "lo": -0.0005346105579997297,
+      "hi": 0.0006543439206395693,
+      "p": 0.8150369926014797,
+      "ann": 0.01590214259518341,
+      "info_ratio": 0.1420388269479576,
+      "psr_vs_0": 0.5795838936499109,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.19664455027682365
+     },
+     "excess_vs_ew_2x_ann": -0.0027638017477823462
+    },
+    "low_vol_20d_top5": {
+     "gross": {
+      "days": 504,
+      "ann_return": 0.022849930588830114,
+      "ann_vol": 0.14479817467298925,
+      "sharpe": 0.22827719472747854,
+      "max_drawdown": -0.13033614451078823,
+      "avg_turnover": 0.3015631784273145,
+      "trades": 584,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": 0.015507186150905738,
+      "ann_vol": 0.14485804638423244,
+      "sharpe": 0.17850588189384317,
+      "max_drawdown": -0.1345561738702069,
+      "avg_turnover": 0.30158249906962714,
+      "trades": 584,
+      "costs": {
+       "fees": 615.53,
+       "spread": 5487.75,
+       "impact": 8131.09
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": 0.008556452676321769,
+      "ann_vol": 0.14492325803445272,
+      "sharpe": 0.1310994436861212,
+      "max_drawdown": -0.13856676930384337,
+      "avg_turnover": 0.30160105115059316,
+      "trades": 584,
+      "costs": {
+       "fees": 611.27,
+       "spread": 10900.38,
+       "impact": 16098.53
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": 0.001677906224945458,
+      "ann_vol": 0.14499614530806623,
+      "sharpe": 0.08390965943210339,
+      "max_drawdown": -0.14255410259892487,
+      "avg_turnover": 0.30162006297364924,
+      "trades": 584,
+      "costs": {
+       "fees": 607.05,
+       "spread": 16239.21,
+       "impact": 23906.14
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": 0.00430456233411558,
+      "ann_vol": 0.14497132008879365,
+      "sharpe": 0.10196305012055824,
+      "max_drawdown": -0.14094600928577983,
+      "avg_turnover": 0.3016221437580351,
+      "trades": 584,
+      "costs": {
+       "fees": 608.75,
+       "spread": 27139.48,
+       "impact": 8000.7
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.00023189489194240078,
+      "lo": -0.0009695401913986936,
+      "hi": 0.0005178611620073991,
+      "p": 0.5490901819636073,
+      "ann": -0.058437512769485,
+      "info_ratio": -0.3900265132004068,
+      "psr_vs_0": 0.289632639938151,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.05318901843322108
+     },
+     "excess_vs_ew_2x_ann": -0.06507799603994258
+    },
+    "low_vol_20d_top10": {
+     "gross": {
+      "days": 504,
+      "ann_return": -0.020887717864930377,
+      "ann_vol": 0.14471003460508394,
+      "sharpe": -0.0736856521790995,
+      "max_drawdown": -0.18031953779522425,
+      "avg_turnover": 0.23772651754453183,
+      "trades": 1109,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 504,
+      "ann_return": -0.025828252525044837,
+      "ann_vol": 0.14471031491402692,
+      "sharpe": -0.10863771649022542,
+      "max_drawdown": -0.18296033841438508,
+      "avg_turnover": 0.2377411072819049,
+      "trades": 1109,
+      "costs": {
+       "fees": 460.86,
+       "spread": 4085.77,
+       "impact": 4897.27
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 504,
+      "ann_return": -0.030493608349948853,
+      "ann_vol": 0.14471432245020452,
+      "sharpe": -0.14179795257999153,
+      "max_drawdown": -0.18546567395500635,
+      "avg_turnover": 0.23775488972301667,
+      "trades": 1109,
+      "costs": {
+       "fees": 458.64,
+       "spread": 8132.95,
+       "impact": 9727.85
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 504,
+      "ann_return": -0.03512626537946906,
+      "ann_vol": 0.1447220160642697,
+      "sharpe": -0.1748734347132645,
+      "max_drawdown": -0.18796149868729162,
+      "avg_turnover": 0.23776875546784187,
+      "trades": 1109,
+      "costs": {
+       "fees": 456.44,
+       "spread": 12142.01,
+       "impact": 14492.79
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 504,
+      "ann_return": -0.03431251200766283,
+      "ann_vol": 0.14472199580439477,
+      "sharpe": -0.16904945269480204,
+      "max_drawdown": -0.187291174622347,
+      "avg_turnover": 0.23777184185671432,
+      "trades": 1109,
+      "costs": {
+       "fees": 456.92,
+       "spread": 20257.35,
+       "impact": 4838.06
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.0003968909692601704,
+      "lo": -0.0010618518248917339,
+      "hi": 0.00026020449328825675,
+      "p": 0.23075384923015396,
+      "ann": -0.10001652425356294,
+      "info_ratio": -0.8162381430138241,
+      "psr_vs_0": 0.12241526718711326,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.013019118040797088
+     },
+     "excess_vs_ew_2x_ann": -0.10459754917787922
+    }
+   },
+   "pbo": {
+    "pbo": 0.7698412698412699,
+    "n_combinations": 252,
+    "median_logit": -0.9808292530117264,
+    "is_oos_slope": -0.8086571634600497,
+    "prob_oos_loss": 0.8531746031746031
+   }
+  },
+  "test_2024_26": {
+   "decisions": 131,
+   "ic": {
+    "tech_gbm": {
+     "mean_rank_ic": -0.011761827405470153,
+     "nw_t": -0.5549126687305681,
+     "p": 0.5789543960928984,
+     "dates": 131
+    },
+    "baseline_simple": {
+     "mean_rank_ic": 0.026201259129606046,
+     "nw_t": 1.182703815541018,
+     "p": 0.23692655150772635,
+     "dates": 131
+    },
+    "momentum_20d": {
+     "mean_rank_ic": -0.028391814741163635,
+     "nw_t": -1.3008336215488168,
+     "p": 0.1933154108609223,
+     "dates": 131
+    },
+    "reversal_5d": {
+     "mean_rank_ic": 0.01066722872355049,
+     "nw_t": 0.6535104829624179,
+     "p": 0.5134272334580943,
+     "dates": 131
+    },
+    "low_vol_20d": {
+     "mean_rank_ic": -0.03668630811103067,
+     "nw_t": -1.6897391658560945,
+     "p": 0.09107786675967011,
+     "dates": 131
+    }
+   },
+   "books": {
+    "equal_weight_50": {
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.18210464233461154,
+      "ann_vol": 0.14086069050244,
+      "sharpe": 1.2581686738982731,
+      "max_drawdown": -0.1699547688363574,
+      "avg_turnover": 0.017747286466297307,
+      "trades": 6450,
+      "costs": {
+       "fees": 52.05,
+       "spread": 558.79,
+       "impact": 119.61
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.18185361681266965,
+      "ann_vol": 0.14086098843404585,
+      "sharpe": 1.2566577137084158,
+      "max_drawdown": -0.16997356667403785,
+      "avg_turnover": 0.01774793985955601,
+      "trades": 6450,
+      "costs": {
+       "fees": 52.03,
+       "spread": 1117.24,
+       "impact": 239.14
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.18160264154548433,
+      "ann_vol": 0.1408613465606048,
+      "sharpe": 1.2551462668058648,
+      "max_drawdown": -0.16999236369898674,
+      "avg_turnover": 0.01774859278503928,
+      "trades": 6450,
+      "costs": {
+       "fees": 52.02,
+       "spread": 1675.36,
+       "impact": 358.59
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     }
+    },
+    "tech_gbm_top5": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.2210640985904584,
+      "ann_vol": 0.18712359632597325,
+      "sharpe": 1.1608495397480982,
+      "max_drawdown": -0.19586886204100296,
+      "avg_turnover": 0.6876073311833047,
+      "trades": 1090,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.19679461963742528,
+      "ann_vol": 0.18709980280410912,
+      "sharpe": 1.0536083095112179,
+      "max_drawdown": -0.1995721300083657,
+      "avg_turnover": 0.6877383449779076,
+      "trades": 1090,
+      "costs": {
+       "fees": 2652.46,
+       "spread": 23495.98,
+       "impact": 43934.21
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.17425119838712022,
+      "ann_vol": 0.18711586740705008,
+      "sharpe": 0.9518525405163833,
+      "max_drawdown": -0.2030153840164507,
+      "avg_turnover": 0.6878634550004243,
+      "trades": 1090,
+      "costs": {
+       "fees": 2581.03,
+       "spread": 45717.83,
+       "impact": 84309.98
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.15246252998570142,
+      "ann_vol": 0.18716943308938563,
+      "sharpe": 0.8515201704905311,
+      "max_drawdown": -0.2063524642892498,
+      "avg_turnover": 0.6879877758585338,
+      "trades": 1090,
+      "costs": {
+       "fees": 2512.75,
+       "spread": 66750.49,
+       "impact": 121447.95
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.1652377021369058,
+      "ann_vol": 0.18716722953778084,
+      "sharpe": 0.9104505428520799,
+      "max_drawdown": -0.20477660918194085,
+      "avg_turnover": 0.687916028632019,
+      "trades": 1090,
+      "costs": {
+       "fees": 2552.58,
+       "spread": 113027.61,
+       "impact": 41454.01
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 7.898174114472079e-05,
+      "lo": -0.000673254421071403,
+      "hi": 0.0007785935205730852,
+      "p": 0.8474305138972206,
+      "ann": 0.019903398768469638,
+      "info_ratio": 0.15140690116377023,
+      "psr_vs_0": 0.597463556879502,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.05190954268375093
+     },
+     "excess_vs_ew_2x_ann": 0.0010926660860916676
+    },
+    "tech_gbm_top10": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.15639947063281978,
+      "ann_vol": 0.16215634689810693,
+      "sharpe": 0.9770025855649546,
+      "max_drawdown": -0.13075246154339448,
+      "avg_turnover": 0.6266065881968557,
+      "trades": 2099,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.13884842035787104,
+      "ann_vol": 0.16215893951638036,
+      "sharpe": 0.8826367498940982,
+      "max_drawdown": -0.1310460781174997,
+      "avg_turnover": 0.6266983304684483,
+      "trades": 2099,
+      "costs": {
+       "fees": 2247.77,
+       "spread": 19881.77,
+       "impact": 27260.75
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.12251116039191379,
+      "ann_vol": 0.16218607960130896,
+      "sharpe": 0.7933927765907703,
+      "max_drawdown": -0.1313968243721224,
+      "avg_turnover": 0.6267855530294423,
+      "trades": 2099,
+      "costs": {
+       "fees": 2202.52,
+       "spread": 38962.04,
+       "impact": 52910.84
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.10656931957915261,
+      "ann_vol": 0.16223717890821002,
+      "sharpe": 0.7050011058047154,
+      "max_drawdown": -0.13457124489300354,
+      "avg_turnover": 0.6268722928252758,
+      "trades": 2099,
+      "costs": {
+       "fees": 2158.75,
+       "spread": 57280.09,
+       "impact": 77057.47
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.11133208682741813,
+      "ann_vol": 0.16224324334969262,
+      "sharpe": 0.7314575391633531,
+      "max_drawdown": -0.13322496484580582,
+      "avg_turnover": 0.6268471167217003,
+      "trades": 2099,
+      "costs": {
+       "fees": 2172.68,
+       "spread": 96083.75,
+       "impact": 25929.6
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.00013531376520967606,
+      "lo": -0.0006240746111870444,
+      "hi": 0.000326463826963207,
+      "p": 0.5806838632273545,
+      "ann": -0.034099068832838364,
+      "info_ratio": -0.3723392483831515,
+      "psr_vs_0": 0.2716201405455375,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.006487093828696283
+     },
+     "excess_vs_ew_2x_ann": -0.04833678365698148
+    },
+    "baseline_simple_top5": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.3133803047298791,
+      "ann_vol": 0.2266033146765226,
+      "sharpe": 1.3161179261729368,
+      "max_drawdown": -0.14353092131978484,
+      "avg_turnover": 0.42605333177919225,
+      "trades": 914,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.2940555130197482,
+      "ann_vol": 0.22655065368318222,
+      "sharpe": 1.250885819608766,
+      "max_drawdown": -0.14438340366009905,
+      "avg_turnover": 0.4261032124543251,
+      "trades": 914,
+      "costs": {
+       "fees": 1902.31,
+       "spread": 16688.1,
+       "impact": 40904.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.27585173933600204,
+      "ann_vol": 0.22652077989505082,
+      "sharpe": 1.1884288173765574,
+      "max_drawdown": -0.14537277354312594,
+      "avg_turnover": 0.42615124335131416,
+      "trades": 914,
+      "costs": {
+       "fees": 1863.44,
+       "spread": 32688.53,
+       "impact": 79295.08
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.25812357751791737,
+      "ann_vol": 0.22651120464315297,
+      "sharpe": 1.1266491128492069,
+      "max_drawdown": -0.14635039308579678,
+      "avg_turnover": 0.4261998787256537,
+      "trades": 914,
+      "costs": {
+       "fees": 1825.9,
+       "spread": 48036.53,
+       "impact": 115347.23
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.27277644019518044,
+      "ann_vol": 0.22653477450902987,
+      "sharpe": 1.1777078367204215,
+      "max_drawdown": -0.14541577495392977,
+      "avg_turnover": 0.4261540228218236,
+      "trades": 914,
+      "costs": {
+       "fees": 1856.77,
+       "spread": 81427.66,
+       "impact": 39433.25
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 0.0004212797299267425,
+      "lo": -0.00030331636702958406,
+      "hi": 0.0011414565775390024,
+      "p": 0.25834833033393323,
+      "ann": 0.10616249194153911,
+      "info_ratio": 0.6706866995919502,
+      "psr_vs_0": 0.8626102124744761,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.2178590138187404
+     },
+     "excess_vs_ew_2x_ann": 0.09218977488565502
+    },
+    "baseline_simple_top10": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.2484908389491196,
+      "ann_vol": 0.19300087990308845,
+      "sharpe": 1.2462644390669444,
+      "max_drawdown": -0.1647630638695573,
+      "avg_turnover": 0.315969628304909,
+      "trades": 1682,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.23843668499744286,
+      "ann_vol": 0.19297653685912255,
+      "sharpe": 1.204469142888687,
+      "max_drawdown": -0.16525259575811901,
+      "avg_turnover": 0.3159833959006725,
+      "trades": 1682,
+      "costs": {
+       "fees": 1201.09,
+       "spread": 10568.96,
+       "impact": 15776.07
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.22894988253820747,
+      "ann_vol": 0.1929593878182125,
+      "sharpe": 1.164681295453852,
+      "max_drawdown": -0.16572136726374131,
+      "avg_turnover": 0.31599698551222855,
+      "trades": 1682,
+      "costs": {
+       "fees": 1187.76,
+       "spread": 20903.32,
+       "impact": 31033.52
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.2195889588344666,
+      "ann_vol": 0.19294868099738588,
+      "sharpe": 1.125082696901509,
+      "max_drawdown": -0.16618748718849585,
+      "avg_turnover": 0.31601067276278355,
+      "trades": 1682,
+      "costs": {
+       "fees": 1174.68,
+       "spread": 31009.44,
+       "impact": 45791.63
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.2232410240451559,
+      "ann_vol": 0.19296398612262866,
+      "sharpe": 1.1405115826348637,
+      "max_drawdown": -0.16591147064810363,
+      "avg_turnover": 0.3160043193328598,
+      "trades": 1682,
+      "costs": {
+       "fees": 1179.86,
+       "spread": 51910.7,
+       "impact": 15363.75
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 0.00021907847529557326,
+      "lo": -0.0003121862342047788,
+      "hi": 0.0007473531919870197,
+      "p": 0.4371125774845031,
+      "ann": 0.05520777577448446,
+      "info_ratio": 0.5041034630133874,
+      "psr_vs_0": 0.7946440052492729,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.14617559961375387
+     },
+     "excess_vs_ew_2x_ann": 0.047722142097862255
+    },
+    "momentum_20d_top5": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.28228131568553017,
+      "ann_vol": 0.23152206986071341,
+      "sharpe": 1.189609555378485,
+      "max_drawdown": -0.2120132398398641,
+      "avg_turnover": 0.46140092009842226,
+      "trades": 942,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.26369169928160807,
+      "ann_vol": 0.2315795426010151,
+      "sharpe": 1.126255158535997,
+      "max_drawdown": -0.2160320695689929,
+      "avg_turnover": 0.46150628994498816,
+      "trades": 942,
+      "costs": {
+       "fees": 1835.45,
+       "spread": 16389.62,
+       "impact": 35309.82
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.2462120286819005,
+      "ann_vol": 0.23165403307922264,
+      "sharpe": 1.0657893017428723,
+      "max_drawdown": -0.22574361712034285,
+      "avg_turnover": 0.46160774361011564,
+      "trades": 942,
+      "costs": {
+       "fees": 1799.96,
+       "spread": 32145.28,
+       "impact": 68457.64
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.229174624999257,
+      "ann_vol": 0.23174613055170673,
+      "sharpe": 1.0060112309934488,
+      "max_drawdown": -0.23527160946521564,
+      "avg_turnover": 0.4617083046757714,
+      "trades": 942,
+      "costs": {
+       "fees": 1765.64,
+       "spread": 47298.38,
+       "impact": 99593.22
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.24116162215792802,
+      "ann_vol": 0.23168160426853907,
+      "sharpe": 1.048148415396641,
+      "max_drawdown": -0.2290908514434743,
+      "avg_turnover": 0.4616319873815444,
+      "trades": 942,
+      "costs": {
+       "fees": 1788.06,
+       "spread": 79833.93,
+       "impact": 33873.36
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 0.00033171089798392824,
+      "lo": -0.0007198876644446069,
+      "hi": 0.0014410504405341213,
+      "p": 0.5402919416116777,
+      "ann": 0.08359114629194991,
+      "info_ratio": 0.4281452101476277,
+      "psr_vs_0": 0.7583143422284977,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.11887147245641233
+     },
+     "excess_vs_ew_2x_ann": 0.06988034248518929
+    },
+    "momentum_20d_top10": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.2169403798128,
+      "ann_vol": 0.17676102843210753,
+      "sharpe": 1.1992976575517882,
+      "max_drawdown": -0.1616178731046377,
+      "avg_turnover": 0.39604258760375305,
+      "trades": 1798,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.20547071416928175,
+      "ann_vol": 0.17679989655830078,
+      "sharpe": 1.1454739294697467,
+      "max_drawdown": -0.168309755944537,
+      "avg_turnover": 0.39610186174835377,
+      "trades": 1798,
+      "costs": {
+       "fees": 1454.19,
+       "spread": 12975.62,
+       "impact": 17295.57
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.19469615119197492,
+      "ann_vol": 0.17684702394095822,
+      "sharpe": 1.0944139275467926,
+      "max_drawdown": -0.1746132195750818,
+      "avg_turnover": 0.39615864423298885,
+      "trades": 1798,
+      "costs": {
+       "fees": 1436.2,
+       "spread": 25629.37,
+       "impact": 33936.77
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.1840843694869585,
+      "ann_vol": 0.17690339605634733,
+      "sharpe": 1.04365520971035,
+      "max_drawdown": -0.18084616388530372,
+      "avg_turnover": 0.3962152009044839,
+      "trades": 1798,
+      "costs": {
+       "fees": 1418.57,
+       "spread": 37971.11,
+       "impact": 49951.56
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.18698355328766447,
+      "ann_vol": 0.17689367583156818,
+      "sharpe": 1.0575350555926961,
+      "max_drawdown": -0.17920499441245197,
+      "avg_turnover": 0.39619628806952445,
+      "trades": 1798,
+      "costs": {
+       "fees": 1423.08,
+       "spread": 63487.84,
+       "impact": 16731.86
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 0.00010036969867710918,
+      "lo": -0.0005010166496395656,
+      "hi": 0.0007444323883707192,
+      "p": 0.772245550889822,
+      "ann": 0.025293164066631513,
+      "info_ratio": 0.19739524041953452,
+      "psr_vs_0": 0.6265359794562114,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.05982811577429523
+     },
+     "excess_vs_ew_2x_ann": 0.016529798369950097
+    },
+    "reversal_5d_top5": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.3112279372449034,
+      "ann_vol": 0.24451430122487186,
+      "sharpe": 1.2289892128328963,
+      "max_drawdown": -0.3109309540788564,
+      "avg_turnover": 0.8863220367250036,
+      "trades": 1220,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.27388842734768093,
+      "ann_vol": 0.24449094005067085,
+      "sharpe": 1.1108312642970235,
+      "max_drawdown": -0.3185910254508999,
+      "avg_turnover": 0.8865592354085279,
+      "trades": 1220,
+      "costs": {
+       "fees": 3263.82,
+       "spread": 28533.66,
+       "impact": 63705.81
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.23965388850561653,
+      "ann_vol": 0.24452662225916927,
+      "sharpe": 0.9992282182735654,
+      "max_drawdown": -0.32577960536404693,
+      "avg_turnover": 0.8867841330155664,
+      "trades": 1220,
+      "costs": {
+       "fees": 3141.71,
+       "spread": 54915.94,
+       "impact": 120220.85
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.20708651557567737,
+      "ann_vol": 0.24461507063851046,
+      "sharpe": 0.8900632974473691,
+      "max_drawdown": -0.3327580281571816,
+      "avg_turnover": 0.8870038993539299,
+      "trades": 1220,
+      "costs": {
+       "fees": 3027.26,
+       "spread": 79350.15,
+       "impact": 170477.82
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.23097027699124584,
+      "ann_vol": 0.2445284651143973,
+      "sharpe": 0.97045649632719,
+      "max_drawdown": -0.3270988258874181,
+      "avg_turnover": 0.8868422294513044,
+      "trades": 1220,
+      "costs": {
+       "fees": 3110.77,
+       "spread": 135927.44,
+       "impact": 59212.49
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 0.0003744510788563669,
+      "lo": -0.00031555723062149906,
+      "hi": 0.0010595847064922726,
+      "p": 0.29114177164567084,
+      "ann": 0.09436167187180446,
+      "info_ratio": 0.5633735318422899,
+      "psr_vs_0": 0.8260355443268688,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.16446322757315246
+     },
+     "excess_vs_ew_2x_ann": 0.0673238534042472
+    },
+    "reversal_5d_top10": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.2925411102492377,
+      "ann_vol": 0.2096675651818693,
+      "sharpe": 1.3281422865219052,
+      "max_drawdown": -0.22467593057128155,
+      "avg_turnover": 0.8036055775560226,
+      "trades": 2328,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.2664153004914891,
+      "ann_vol": 0.20956966084129802,
+      "sharpe": 1.2311507578614023,
+      "max_drawdown": -0.23043499214757235,
+      "avg_turnover": 0.8037402538367151,
+      "trades": 2328,
+      "costs": {
+       "fees": 3023.52,
+       "spread": 26541.19,
+       "impact": 39610.83
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.24227831127199995,
+      "ann_vol": 0.2095100099734858,
+      "sharpe": 1.1395271391649955,
+      "max_drawdown": -0.23584080988248057,
+      "avg_turnover": 0.8038672006797122,
+      "trades": 2328,
+      "costs": {
+       "fees": 2942.54,
+       "spread": 51655.27,
+       "impact": 75996.05
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.21893094717512618,
+      "ann_vol": 0.2094827305850226,
+      "sharpe": 1.0490204083465737,
+      "max_drawdown": -0.2413889681086988,
+      "avg_turnover": 0.8039923106190786,
+      "trades": 2328,
+      "costs": {
+       "fees": 2865.1,
+       "spread": 75435.98,
+       "impact": 109451.13
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.22749438697964441,
+      "ann_vol": 0.20949651180082965,
+      "sharpe": 1.0824004794598396,
+      "max_drawdown": -0.23900759919263892,
+      "avg_turnover": 0.8039463725791193,
+      "trades": 2328,
+      "costs": {
+       "fees": 2892.51,
+       "spread": 126934.05,
+       "impact": 37016.12
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": 0.0003205767404590124,
+      "lo": -0.00020807164565959176,
+      "hi": 0.0008437970137216914,
+      "p": 0.22715456908618276,
+      "ann": 0.08078533859567112,
+      "info_ratio": 0.6741642358149155,
+      "psr_vs_0": 0.8677896540055188,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.21575119474439436
+     },
+     "excess_vs_ew_2x_ann": 0.061728294615280246
+    },
+    "low_vol_20d_top5": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.0516739870809626,
+      "ann_vol": 0.15041526601643537,
+      "sharpe": 0.41005604964647197,
+      "max_drawdown": -0.18122922811759312,
+      "avg_turnover": 0.386740802045338,
+      "trades": 893,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.041499869478072604,
+      "ann_vol": 0.15034979257453202,
+      "sharpe": 0.34550946729311915,
+      "max_drawdown": -0.18292243285124243,
+      "avg_turnover": 0.38677311584289487,
+      "trades": 893,
+      "costs": {
+       "fees": 1230.14,
+       "spread": 10943.96,
+       "impact": 15896.9
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.03192712538429854,
+      "ann_vol": 0.15030112864964498,
+      "sharpe": 0.28413793323639325,
+      "max_drawdown": -0.18453127140896408,
+      "avg_turnover": 0.3868043824694191,
+      "trades": 893,
+      "costs": {
+       "fees": 1214.69,
+       "spread": 21615.05,
+       "impact": 31210.35
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.022504218075144466,
+      "ann_vol": 0.15026631098892498,
+      "sharpe": 0.22312464148998762,
+      "max_drawdown": -0.1861267774466805,
+      "avg_turnover": 0.386836071331501,
+      "trades": 893,
+      "costs": {
+       "fees": 1199.56,
+       "spread": 32021.83,
+       "impact": 45964.99
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.025868049664476755,
+      "ann_vol": 0.15029222532981673,
+      "sharpe": 0.24496077316224418,
+      "max_drawdown": -0.18533939830010038,
+      "avg_turnover": 0.38683621431083726,
+      "trades": 893,
+      "costs": {
+       "fees": 1205.19,
+       "spread": 53616.86,
+       "impact": 15425.85
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.0004971398072769542,
+      "lo": -0.0012013972071784934,
+      "hi": 0.00017706597307215168,
+      "p": 0.14357128574285144,
+      "ann": -0.12527923143379247,
+      "info_ratio": -1.0107137453564417,
+      "psr_vs_0": 0.04952543204043246,
+      "p_holm": 1.0,
+      "dsr_10_trials": 0.00021157822133436002
+     },
+     "excess_vs_ew_2x_ann": -0.1343077956186283
+    },
+    "low_vol_20d_top10": {
+     "gross": {
+      "days": 672,
+      "ann_return": 0.03323115260587883,
+      "ann_vol": 0.130611061902461,
+      "sharpe": 0.31565250566151637,
+      "max_drawdown": -0.16851451433056353,
+      "avg_turnover": 0.2926188614996983,
+      "trades": 1661,
+      "costs": {
+       "fees": 0.0,
+       "spread": 0.0,
+       "impact": 0.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_1x": {
+      "days": 672,
+      "ann_return": 0.026694398863090996,
+      "ann_vol": 0.13057876953744993,
+      "sharpe": 0.2670912430043445,
+      "max_drawdown": -0.16974387715330863,
+      "avg_turnover": 0.29263635490306955,
+      "trades": 1661,
+      "costs": {
+       "fees": 909.38,
+       "spread": 8108.86,
+       "impact": 8937.85
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_2x": {
+      "days": 672,
+      "ann_return": 0.020550464357820042,
+      "ann_vol": 0.13055398235846158,
+      "sharpe": 0.2211405237429429,
+      "max_drawdown": -0.17090969944624013,
+      "avg_turnover": 0.29265283022842803,
+      "trades": 1661,
+      "costs": {
+       "fees": 902.07,
+       "spread": 16088.76,
+       "impact": 17665.0
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "stress_3x": {
+      "days": 672,
+      "ann_return": 0.01446628488528301,
+      "ann_vol": 0.13053523038773068,
+      "sharpe": 0.17534495946294446,
+      "max_drawdown": -0.1720693127264552,
+      "avg_turnover": 0.2926693457258627,
+      "trades": 1661,
+      "costs": {
+       "fees": 894.86,
+       "spread": 23942.24,
+       "impact": 26187.12
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "spread_10bps": {
+      "days": 672,
+      "ann_return": 0.01499746780211364,
+      "ann_vol": 0.13055488998834072,
+      "sharpe": 0.17934783858413722,
+      "max_drawdown": -0.17177899127866603,
+      "avg_turnover": 0.2926758076491384,
+      "trades": 1661,
+      "costs": {
+       "fees": 895.58,
+       "spread": 39934.55,
+       "impact": 8738.93
+      },
+      "unfilled_notional": 2000000.0,
+      "failed": null
+     },
+     "excess_vs_ew_1x": {
+      "mean_daily": -0.0005648811996353755,
+      "lo": -0.0010631331779456567,
+      "hi": -0.00010183733277791508,
+      "p": 0.01199760047990402,
+      "ann": -0.14235006230811464,
+      "info_ratio": -1.389742253541609,
+      "psr_vs_0": 0.011479511265406027,
+      "p_holm": 0.11997600479904019,
+      "dsr_10_trials": 1.62736010218779e-05
+     },
+     "excess_vs_ew_2x_ann": -0.14814327164075852
+    }
+   },
+   "pbo": {
+    "pbo": 0.8492063492063492,
+    "n_combinations": 252,
+    "median_logit": -0.5596157879354225,
+    "is_oos_slope": -0.850572321334901,
+    "prob_oos_loss": 0.746031746031746
+   }
+  }
+ },
+ "assumptions": {
+  "spread_bps": 2.0,
+  "sensitivity_spread_bps": 10.0,
+  "eta": 0.7,
+  "max_participation": 0.05,
+  "capital_usd": 1000000,
+  "fees": "US-2026-12-03, zero commission, no FX cost",
+  "execution": "next open after the decision close"
+ },
+ "runtime_s": 57.1
+}

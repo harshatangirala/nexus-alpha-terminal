@@ -1,0 +1,729 @@
+{
+ "schema": "nexus.protected_boundary/1",
+ "generated_utc": "2026-12-03T10:08:26+00:00",
+ "note": "Built by tools/alpha_x/build_boundary.py. PROPOSED locks are enforced as if ACTIVE until the owner signs or changes them. Enforcement is procedural on a single-user PC (see docs/alpha-x/PROTECTED_BOUNDARY.md).",
+ "locks": [
+  {
+   "id": "V31-FWD",
+   "study": "NEXUS Alpha v3.1 (university v3 follow-up)",
+   "kind": "forward-window",
+   "status": "ACTIVE",
+   "lanes": [
+    "bars",
+    "recorded"
+   ],
+   "market": "US",
+   "universe": {
+    "tickers": [
+     "AAPL",
+     "MSFT",
+     "NVDA",
+     "TXN",
+     "INTC",
+     "CSCO",
+     "ORCL",
+     "QCOM",
+     "AMD",
+     "ADBE",
+     "JPM",
+     "BAC",
+     "WFC",
+     "C",
+     "GS",
+     "MS",
+     "V",
+     "MA",
+     "BRK.B",
+     "SCHW",
+     "UNH",
+     "JNJ",
+     "LLY",
+     "PFE",
+     "MRK",
+     "ABT",
+     "TMO",
+     "AMGN",
+     "GILD",
+     "CVS",
+     "AMZN",
+     "HD",
+     "MCD",
+     "NKE",
+     "SBUX",
+     "F",
+     "LOW",
+     "TJX",
+     "MAR",
+     "ROST",
+     "GOOG",
+     "NFLX",
+     "DIS",
+     "T",
+     "VZ",
+     "META",
+     "OMC",
+     "TTWO",
+     "NYT",
+     "LYV"
+    ],
+    "rule": "plus S&P 500 members (protocol 'Universe' section): GENESIS treats EVERY US equity as in scope"
+   },
+   "information_dates": {
+    "start": "2026-12-01",
+    "end": null,
+    "end_note": "at least 2027-08-31; open until the owner closes v3.1"
+   },
+   "rule": "No GENESIS search, tuning, selection or report may use any US price, label or outcome with information date >= 2026-12-01 (information date = max(decision date, label end date)). Operational terminal display is allowed; it is an exposure risk to document, not a research input.",
+   "source": {
+    "path": "G:\\My Drive\\antigravity_workspace\\nexus_alpha_v3\\artifacts_full_research\\results\\v31_protocol.md",
+    "sha256": "601eff4e1b8c33ac9f18addad9481daa13b0cf23ca98436e624b3802bfbf5840",
+    "registered_utc": "2026-11-22T12:29:26Z"
+   }
+  },
+  {
+   "id": "V1-FWD",
+   "study": "NEXUS Alpha V1 forward shadow test",
+   "kind": "files+outcomes",
+   "status": "ACTIVE",
+   "market": "US",
+   "repo": "harshatangirala/nexus-alpha",
+   "commit": "03d4a3e452cc24f73ef2847f2e73dcbd6711f724",
+   "rule": "Forward forecasts, chains and scores are never read for tuning or selection, never modified, never re-run by GENESIS. Hash verification only.",
+   "files": {
+    "shadow/committee/summary.json": {
+     "sha256": "091a6a89687107cf50a6b96420bd1c542f96c12889d0172d0da920f2eff17e58",
+     "bytes": 66,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/forward_criteria.json": {
+     "sha256": "08e199b6b49c43eec9a919fff69e4dfc4c35d09efcc21c8d377fa85b8cc82c94",
+     "bytes": 616,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/iv_snapshot/2026-11-11.json": {
+     "sha256": "8b1e121839738c748351672230006cc994a73316472a17a365e5238510f79caf",
+     "bytes": 636,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/iv_snapshot/2026-11-12.json": {
+     "sha256": "8e43b57073e12561f66a475bd28d155ce557863e63c686b3fe1608bf95ddf913",
+     "bytes": 636,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/iv_snapshot/2026-11-13.json": {
+     "sha256": "114369fbb48dda3dcd87c6ac4889faeb5adbab1ea1fe3c5f5eda9bb705b71e46",
+     "bytes": 636,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/iv_snapshot/2026-11-18.json": {
+     "sha256": "7a553ab3f609a10710b9e274ec7e9ce6f45c64f6f37d6a8480fc227165d8b381",
+     "bytes": 635,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/iv_snapshot/benchmark.json": {
+     "sha256": "5e40f63cb1dd0be030ec29f3275a657e3436aad9f2a91b85ad83ec577b51ddf0",
+     "bytes": 1719,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/iv_snapshot/chain.csv": {
+     "sha256": "780cfa00487e436fd7ee02564158db9d2ac16bad555332200e023462036bcef2",
+     "bytes": 1063,
+     "mode": "append-only"
+    },
+    "shadow/market_e19/chain.csv": {
+     "sha256": "71f8467a768151ddeac5ec39413e0b6f81b85ae242fe54e818838a69a8c6030c",
+     "bytes": 2667,
+     "mode": "append-only"
+    },
+    "shadow/market_e19/forecasts/2026-11-05.csv": {
+     "sha256": "a1516a78a6b4b68a4972677bddab477575f06c67ea685ef83e605100839d44a9",
+     "bytes": 346,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-06.csv": {
+     "sha256": "ffeccece088659be3757fbfcc14d959310d502a281f93fa9787851600f1e12cf",
+     "bytes": 348,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-09.csv": {
+     "sha256": "0bf83d53dd9b829c7e6208f4d2ef6beb5a7d4f07acf2baf49101bfcaecdc919b",
+     "bytes": 348,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-11.csv": {
+     "sha256": "aaaba4019f637ea50c89b566b1ae38db8a8eb5c0d98cb877e43ffa55e8f93700",
+     "bytes": 348,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-12.csv": {
+     "sha256": "7cfff491764eda2fe86584b8344b855d191e2b1dfe015eb104391b5324b6a2e0",
+     "bytes": 343,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-13.csv": {
+     "sha256": "373c3f29cdd0aa644cb44c0ffedb514c08ac66dececa453cb9b462e913d95baa",
+     "bytes": 348,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-16.csv": {
+     "sha256": "4e98033d31f90ef4d976b4279dc7a7bb2c5df3f4f44be4d31fc1e61ff36c61f5",
+     "bytes": 347,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-18.csv": {
+     "sha256": "2fbf9379094c0d19cd93e5e0a035a3304cbdfba03f9a475ec9154ac5037d48ca",
+     "bytes": 347,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-23.csv": {
+     "sha256": "80fd5e9230283d3653faa28859d7db37aaba6865b58584af57a7ac2dd5f58f2c",
+     "bytes": 349,
+     "mode": "immutable"
+    },
+    "shadow/market_e19/forecasts/2026-11-25.csv": {
+     "sha256": "bd6cd71a8cc5575c3556c099067e56c4a0204bd3633b79fc333c7a1bca9b9455",
+     "bytes": 347,
+     "mode": "immutable"
+    },
+    "shadow/spc_report.json": {
+     "sha256": "d4d97f2b5f794e94483ee2828d038f75e69000f6dbf4b77282448d3fb3feb279",
+     "bytes": 5171,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v1.1/chain.csv": {
+     "sha256": "b1008c9ab894f92497b33c45214e8cd41877d9e524bd99a2856cdf491e74b8c3",
+     "bytes": 2699,
+     "mode": "append-only"
+    },
+    "shadow/v1.1/forecasts/2026-11-05.csv": {
+     "sha256": "553eaad1fcb5908e0a62caf15c216bd299650ba61d0fc7a7b75191bcb07d9885",
+     "bytes": 556313,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-05_add1.csv": {
+     "sha256": "003ed07913b13df8f7319965036ce7bed5b0cd77f652f47a4d6ca34884a435db",
+     "bytes": 22270,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-06.csv": {
+     "sha256": "119c03030a439422a1c64dbe24516dfa20a0786087923b6f78a071d90826b680",
+     "bytes": 583553,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-09.csv": {
+     "sha256": "dac8b94c919b69fb1cc8c26ea7f3eefd560955149b71a6c893e2bece311a29c0",
+     "bytes": 580595,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-11.csv": {
+     "sha256": "95ddfb688d71ee6248aa34b312d91f7836627fcacf7d616c768e4cf865b7f9a3",
+     "bytes": 581578,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-12.csv": {
+     "sha256": "78e276a409d95ea748b80fd622c8246f39bbf4742139be620b555a0371957f43",
+     "bytes": 581285,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-13.csv": {
+     "sha256": "efe54ac5358791f294651592995e109c1ef56e01cffaebf8105df948ea6ef7ff",
+     "bytes": 562735,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-19.csv": {
+     "sha256": "d444ff2817f13823fb6eaf8bf22d9446223cbad4e717be3c40af2172ed27f582",
+     "bytes": 1320,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-20.csv": {
+     "sha256": "b991c05bcdabacc4e255204100eddf464f22519f3d6fbf3c78e9d4d816d06492",
+     "bytes": 578848,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/forecasts/2026-11-23.csv": {
+     "sha256": "2e26f2277b06f769d530830a9cd51b47f4dc60b9fd9bf3c02990e69917316b52",
+     "bytes": 579583,
+     "mode": "immutable"
+    },
+    "shadow/v1.1/last_run_failures.csv": {
+     "sha256": "036d97a64297ebee4d2b9c23dfd16d0a5f098457149119b6f10f46212d6161ad",
+     "bytes": 231,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v1.1/scores.csv": {
+     "sha256": "54370fa05048f840b00f25bb465a90da51efa0083c5892314bd5782203d5edc5",
+     "bytes": 3065527,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v1.1/summary.json": {
+     "sha256": "607040dbae7dde89a63fd1bbce5508d3827f6dac1ebfede5cc63d3ba7569967e",
+     "bytes": 2100,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v1.1_news/chain.csv": {
+     "sha256": "d61c87054ae076062e22d9050af7ad78f4c7b6916966772ea35d092b7ea8975c",
+     "bytes": 561,
+     "mode": "append-only"
+    },
+    "shadow/v1.1_news/forecasts/2026-11-13.csv": {
+     "sha256": "d40d7a1fcac3b3c375ab4152f7a6347046efa474d908976d8d111b78145edec8",
+     "bytes": 441011,
+     "mode": "immutable"
+    },
+    "shadow/v1.1_news/forecasts/2026-11-23.csv": {
+     "sha256": "6181c64b16a49f79cc91cbf74bccb0f8e0b8e16ded6b835ed7ed59faf0119419",
+     "bytes": 467847,
+     "mode": "immutable"
+    },
+    "shadow/v1.2/chain.csv": {
+     "sha256": "f0d370899ab86e48ec30df64fc3131b5b2c456d7f8d04a94dc9c7e87d183dbe5",
+     "bytes": 825,
+     "mode": "append-only"
+    },
+    "shadow/v1.2/forecasts/2026-11-06.csv": {
+     "sha256": "f18cdd2ca18663bf72ec1ef80aaa96c36d526b060b7a42e12ca9cdb88bec3333",
+     "bytes": 1195,
+     "mode": "immutable"
+    },
+    "shadow/v1.2/forecasts/2026-11-13.csv": {
+     "sha256": "6ecb8dfe1b13a96f9c42319d04195841c723e3e094b8b4c4f863b96967210659",
+     "bytes": 505392,
+     "mode": "immutable"
+    },
+    "shadow/v1.2/forecasts/2026-11-23.csv": {
+     "sha256": "3789ffd0059a0ad970b510007acd1286fdd123265adf5d31801f9df1ea431336",
+     "bytes": 504276,
+     "mode": "immutable"
+    },
+    "shadow/v1.2/last_run_failures.csv": {
+     "sha256": "036d97a64297ebee4d2b9c23dfd16d0a5f098457149119b6f10f46212d6161ad",
+     "bytes": 231,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v1.2/scores.csv": {
+     "sha256": "67441a0726138c09e2717035624d7c46fc811093a7fc55151bec582949b6df1a",
+     "bytes": 503582,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v1.2/summary.json": {
+     "sha256": "1150efc6187d6962575fcb7baea58efd43d28b86828fdc1cdf1a901cc934ab3d",
+     "bytes": 1602,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v2/chain.csv": {
+     "sha256": "4f18df114625a989633b7f294224f6c4a07fe0a4927ff88565f138c2879f8438",
+     "bytes": 1903,
+     "mode": "append-only"
+    },
+    "shadow/v2/forecasts/2026-11-05.csv": {
+     "sha256": "66d5e0b2926a6b6e720a59cfdd487143e5afa632cc4a007a9410484b1e061c22",
+     "bytes": 2392545,
+     "mode": "immutable"
+    },
+    "shadow/v2/forecasts/2026-11-06.csv": {
+     "sha256": "5c73f9a467c8f2e353b3ada2c87d245cd466711159fe5bd75f535a0b6b4fa2a9",
+     "bytes": 2492626,
+     "mode": "immutable"
+    },
+    "shadow/v2/forecasts/2026-11-09.csv": {
+     "sha256": "7e748302a8742a42da9189c833c44469cb0b4cc5f495b8b524d1b780c04d6ec9",
+     "bytes": 2479147,
+     "mode": "immutable"
+    },
+    "shadow/v2/forecasts/2026-11-11.csv": {
+     "sha256": "e5eab69c340ae5b47adbca3159658cf567986681ae76034b3ad7813fc57ec928",
+     "bytes": 2484394,
+     "mode": "immutable"
+    },
+    "shadow/v2/forecasts/2026-11-12.csv": {
+     "sha256": "e0c1e4ab13dcbba95f0486157c1e48ae29705c13e38a78c0f5c3894819344cf7",
+     "bytes": 2482623,
+     "mode": "immutable"
+    },
+    "shadow/v2/forecasts/2026-11-13.csv": {
+     "sha256": "c5e0a23319e921961743ed579fa89dbbb86ebe102c1844928b29f9b8a5493179",
+     "bytes": 2404031,
+     "mode": "immutable"
+    },
+    "shadow/v2/forecasts/2026-11-23.csv": {
+     "sha256": "cd75dcfbab9474f6d900d452524479467428a47697163dce58fc848728ee66a1",
+     "bytes": 2478560,
+     "mode": "immutable"
+    },
+    "shadow/v2/last_run_failures.csv": {
+     "sha256": "a416025bf16e00c0d26d9e62dc7f8160ee41456521816af53d307bd72b730bd2",
+     "bytes": 230,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v2/scores.csv": {
+     "sha256": "7f388cf53fc27255cd51d1098b97458fcba3241f7fdc544ffb7aaaf415bacd73",
+     "bytes": 9306355,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v2/summary.json": {
+     "sha256": "22a338da7ffe9dc5c3d41260399d57a72456b9b8bb9c11d0883d0575ac7b6154",
+     "bytes": 11061,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v3_alpha/chain.csv": {
+     "sha256": "2ff919b10819766e028ab5c9d95848280510ff7c94bc56ad62857a004992930c",
+     "bytes": 1362,
+     "mode": "append-only"
+    },
+    "shadow/v3_alpha/forecasts/2026-11-09.csv": {
+     "sha256": "b4f206c30316103d2f69f72ff09dc1754920cceee1a1b2399fd72192f875c2d1",
+     "bytes": 635488,
+     "mode": "immutable"
+    },
+    "shadow/v3_alpha/forecasts/2026-11-11.csv": {
+     "sha256": "fbbd27d71371d38c6cae128c4349bcf65b3d0036a7fcec8594bc335ff814201f",
+     "bytes": 636774,
+     "mode": "immutable"
+    },
+    "shadow/v3_alpha/forecasts/2026-11-12.csv": {
+     "sha256": "219305e45fbd1605d3b1932b5b7603ee45b6820856bdaa629586984afae000a0",
+     "bytes": 636628,
+     "mode": "immutable"
+    },
+    "shadow/v3_alpha/forecasts/2026-11-13.csv": {
+     "sha256": "3f3e5b133a2a49438f89e1c0ca47c4c3abdbe24458df0716b5d1a2fa86c6c070",
+     "bytes": 616237,
+     "mode": "immutable"
+    },
+    "shadow/v3_alpha/forecasts/2026-11-23.csv": {
+     "sha256": "9e56e42c8b74ab6acda2c12d203189839142b880da8e96906da191b7dbbf6d76",
+     "bytes": 635127,
+     "mode": "immutable"
+    },
+    "shadow/v3_alpha/scores.csv": {
+     "sha256": "e83273d1a2eccf34bfb5e9424112d2c03de7bf166bb7509a672961cf61f74808",
+     "bytes": 751228,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v3_alpha/summary.json": {
+     "sha256": "8da229ea14c18f6e319cf2aed7124922d4a70d6299573537fa0bb8947f1f2556",
+     "bytes": 1625,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v3_fund/chain.csv": {
+     "sha256": "8cc84dc3c87761d22646b3d2b13c3012633709b596578d633b5c3e1c6aeea175",
+     "bytes": 1893,
+     "mode": "append-only"
+    },
+    "shadow/v3_fund/forecasts/2026-11-05.csv": {
+     "sha256": "cb715cdaaaaccf913ab8d9ced3164d59bb07af5d5558aa7d83aec1239c60e9cb",
+     "bytes": 1781,
+     "mode": "immutable"
+    },
+    "shadow/v3_fund/forecasts/2026-11-06.csv": {
+     "sha256": "de1e6f3abdcff30ebb58d1893e8bb098b3e821ea3916be1f05309987846f884f",
+     "bytes": 812993,
+     "mode": "immutable"
+    },
+    "shadow/v3_fund/forecasts/2026-11-09.csv": {
+     "sha256": "c7a8cb4a4c7d2bd25cc26a37c6d03792715043e13fd4bd48efb1286cffbae93f",
+     "bytes": 808402,
+     "mode": "immutable"
+    },
+    "shadow/v3_fund/forecasts/2026-11-11.csv": {
+     "sha256": "71017c7802d7d883364548d15761bfe2d829331501d5060e59f2022ea795ab5f",
+     "bytes": 810119,
+     "mode": "immutable"
+    },
+    "shadow/v3_fund/forecasts/2026-11-12.csv": {
+     "sha256": "3dec743d169b76992bbe55dd6458cd6a5e6bd9b0e385490c31ad3eacc4ab0160",
+     "bytes": 810133,
+     "mode": "immutable"
+    },
+    "shadow/v3_fund/forecasts/2026-11-13.csv": {
+     "sha256": "c6cc51b8ce80be898f7d210496b9caa32a9112f71bfb88455b989d97953e36ae",
+     "bytes": 784094,
+     "mode": "immutable"
+    },
+    "shadow/v3_fund/forecasts/2026-11-23.csv": {
+     "sha256": "749f9192a86b8ad954ea9057dfb17a0479d08d460661faa8e44b1edff71afc97",
+     "bytes": 807924,
+     "mode": "immutable"
+    },
+    "shadow/v3_fund/scores.csv": {
+     "sha256": "175973e4dc71f8df2508698ea77bcb5f30ccbc846feca706c0dfaa4b7385fffc",
+     "bytes": 2232993,
+     "mode": "owner-process-mutable"
+    },
+    "shadow/v3_fund/summary.json": {
+     "sha256": "361430dff6cc239423775d6fa6aa8fad1caf80541bcb32382984dcf9750e1df0",
+     "bytes": 3130,
+     "mode": "owner-process-mutable"
+    },
+    "scripts/shadow/committee_score.py": {
+     "sha256": "bdb5d8715030e823376effe1ea2e1baef73897bfa1f9c9a44fe70aab9a143448",
+     "bytes": 5089,
+     "mode": "immutable"
+    },
+    "scripts/shadow/e29_score.py": {
+     "sha256": "3773e787504c5a18198abb50d61cab944e32d784b3c77cde1e7cb5e010c5c510",
+     "bytes": 8048,
+     "mode": "immutable"
+    },
+    "scripts/shadow/e31_score.py": {
+     "sha256": "9eb81c5ea753294e10dfb75c39e764b93771f73a29053814428814a0b82a7db8",
+     "bytes": 3368,
+     "mode": "immutable"
+    },
+    "scripts/shadow/forward_criteria.py": {
+     "sha256": "34df36c7e864911ba93bec63e8396e231284002bf511a12159e848f5a455bb21",
+     "bytes": 1575,
+     "mode": "immutable"
+    },
+    "scripts/shadow/freeze_model.py": {
+     "sha256": "67e5a00b4998d60adf599b88dcc53f795edd7618007e5a2838b9fa3dab766478",
+     "bytes": 4881,
+     "mode": "immutable"
+    },
+    "scripts/shadow/iv_benchmark_score.py": {
+     "sha256": "a4fc9219465462bfeabbd8a6ca9882a4adaf86c115f84ff1c9e9cd838232b86d",
+     "bytes": 3596,
+     "mode": "immutable"
+    },
+    "scripts/shadow/iv_snapshot.py": {
+     "sha256": "1efc6d8caab2f0ee81894e13177890ee1264430b35f9c55a6f47e5dbcc3e780c",
+     "bytes": 5010,
+     "mode": "immutable"
+    },
+    "scripts/shadow/keep_awake.py": {
+     "sha256": "4c5f6d9422bf392ff8a49c1a3c61006ba25501b92c8aa710f9af6ede137b5a1d",
+     "bytes": 4572,
+     "mode": "immutable"
+    },
+    "scripts/shadow/kronos_forecast.py": {
+     "sha256": "481d69d5d070b6c85f7b6c2f7df67e174dad135eea7218bcbdb5ecde5fc95a75",
+     "bytes": 7732,
+     "mode": "immutable"
+    },
+    "scripts/shadow/live_fundamentals.py": {
+     "sha256": "61a9e9c1a4a5a6a49fd8750603066575029ec9189e815305a6043463041c4f70",
+     "bytes": 6565,
+     "mode": "immutable"
+    },
+    "scripts/shadow/market_read.py": {
+     "sha256": "346d0fe613a7d250aa8ee34d9cd9ce193a49bf1cbde85bbd489f1532b0c3d76c",
+     "bytes": 4071,
+     "mode": "immutable"
+    },
+    "scripts/shadow/news_on_forecast.py": {
+     "sha256": "001767343471f739c66b1451e22a51f15d44ad4f165c54a8903f0d63ad5fbb45",
+     "bytes": 7747,
+     "mode": "immutable"
+    },
+    "scripts/shadow/news_snapshot.py": {
+     "sha256": "745d6c8f2ea6ab932c8b29b1b68610a34b90d973d1629e5cf447ccfcce6314ff",
+     "bytes": 4479,
+     "mode": "immutable"
+    },
+    "scripts/shadow/owner_fix_task.ps1": {
+     "sha256": "36142f770ddc79715e0a8e2c0528b11b6278196db500895178727329cfd14ed0",
+     "bytes": 3504,
+     "mode": "immutable"
+    },
+    "scripts/shadow/preflight.py": {
+     "sha256": "1b192e403dcd289b5e1c4c1b7c4a950252253fe8137dbb3a3d944b76b0053432",
+     "bytes": 6599,
+     "mode": "immutable"
+    },
+    "scripts/shadow/run_daily.cmd": {
+     "sha256": "f1eb43bc32fa3646a9b54903a141021e90c8b974314d84b42c9459e3091ec363",
+     "bytes": 6843,
+     "mode": "immutable"
+    },
+    "scripts/shadow/shadow_forecast.py": {
+     "sha256": "0f22bba36e02c5823a2548cfbef41a99532d9e1c4f0e31ea74244b58b3763fa3",
+     "bytes": 11493,
+     "mode": "immutable"
+    },
+    "scripts/shadow/shadow_score.py": {
+     "sha256": "93750455224a51d459f1e57036254e5205a17f352ddcd5fed83acf5e9a0f16e5",
+     "bytes": 6556,
+     "mode": "immutable"
+    },
+    "scripts/shadow/spc_monitor.py": {
+     "sha256": "2078c1bc9d9cd598fe49ea72267736eec9ad3b0cad6dff5218bdcbddd68c1144",
+     "bytes": 5815,
+     "mode": "immutable"
+    },
+    "scripts/shadow/v3_alpha_forecast.py": {
+     "sha256": "b82436b4aa03ce5d9cbf707a675224a5f8741e1dd571fe00521c1595bdfd2587",
+     "bytes": 6180,
+     "mode": "immutable"
+    },
+    "scripts/shadow/v3_fund_forecast.py": {
+     "sha256": "01a46c7fdc2ea34a34ae594108050986e89c55b56d50ffe0ec812041d154bd1d",
+     "bytes": 5304,
+     "mode": "immutable"
+    }
+   }
+  },
+  {
+   "id": "V1-FROZEN",
+   "study": "NEXUS Alpha V1 frozen model records",
+   "kind": "files",
+   "status": "ACTIVE",
+   "market": "US",
+   "rule": "Never re-frozen, edited or retrained under the same name.",
+   "files": {
+    "registry/frozen_models/market_e19.json": {
+     "sha256": "663b22581855c91e8d64cb79853033f87f7762103b212f82eae2589c908c5136",
+     "bytes": 1018,
+     "mode": "immutable"
+    },
+    "registry/frozen_models/v1.1.json": {
+     "sha256": "cbba5f79b93410e0e0b9815939f4c47aeb5f1ee4f9c830b88496260eaaa58a39",
+     "bytes": 3168,
+     "mode": "immutable"
+    },
+    "registry/frozen_models/v1.2.json": {
+     "sha256": "fa0a4929b7644a7747e3ce1ad6b4888d9bc22f296f6d7f5e51e56472b31e6019",
+     "bytes": 3122,
+     "mode": "immutable"
+    },
+    "registry/frozen_models/v2.json": {
+     "sha256": "c7924d7481329e84f07f3136060dd7c5352cd25e998cd46d73f50f5141a86679",
+     "bytes": 6451,
+     "mode": "immutable"
+    },
+    "registry/frozen_models/v3_alpha.json": {
+     "sha256": "4fd466706dd33ea6a553ca41f04851976c06f6b203428d8a5a44343734c47afb",
+     "bytes": 2660,
+     "mode": "immutable"
+    },
+    "registry/frozen_models/v3_fund.json": {
+     "sha256": "edd134c216d8123f8692e39475403d939ed56ed01fb5f5af824f1b8875428690",
+     "bytes": 2758,
+     "mode": "immutable"
+    }
+   }
+  },
+  {
+   "id": "V1-SEALED",
+   "study": "NEXUS Alpha V1 sealed 2023-2026 evaluation",
+   "kind": "scorer",
+   "status": "ACTIVE",
+   "market": "US",
+   "rule": "Owner-run only: GENESIS never executes the scorer, never writes its config, never sets NEXUS_HOLDOUT_* variables. The period itself is not virgin (V1 LIMITATIONS 17).",
+   "files": {
+    "scripts/sealed/build_period.py": {
+     "sha256": "3c507f8c2e457ea27a289cf9978d6a49299880a3f2105cd69071e749ba663dce",
+     "bytes": 3403,
+     "mode": "immutable"
+    },
+    "scripts/sealed/rehearse.py": {
+     "sha256": "ef67adbd55fc828cb724f02a5ae0db8776c6e343ddf504b74a9f37a6a67ef8b0",
+     "bytes": 5674,
+     "mode": "immutable"
+    },
+    "scripts/sealed/run_sealed_eval.py": {
+     "sha256": "6c5c17e02019ba38c871a05f51dc0f2f6061ae92b49490f46c45e23b5d3e6e1b",
+     "bytes": 15991,
+     "mode": "immutable"
+    },
+    "src/nexus_alpha/sealed/__init__.py": {
+     "sha256": "09a4cda416274072b2f803a13e0e89e7fe6e55a0cd4ec92e6cca32a228919d39",
+     "bytes": 803,
+     "mode": "immutable"
+    },
+    "src/nexus_alpha/sealed/apply.py": {
+     "sha256": "ad101910b8020fe3407fdbe19f83af5fcee117ce3e4ddfd1265eb884cff3ad6a",
+     "bytes": 5312,
+     "mode": "immutable"
+    },
+    "src/nexus_alpha/sealed/assemble.py": {
+     "sha256": "ee96055f41d1357ce2d15a6725aa99b4d51f8c6a25c48b68384e2a317880ae58",
+     "bytes": 1573,
+     "mode": "immutable"
+    },
+    "src/nexus_alpha/sealed/frame.py": {
+     "sha256": "20f435365b363d1b8060bd7c01c50612454a7b40a40d5b765f2b0366287eaea8",
+     "bytes": 6534,
+     "mode": "immutable"
+    },
+    "src/nexus_alpha/sealed/metrics.py": {
+     "sha256": "17460f1ffcea5d26f63514e6fd6317f7d2eeed39736d8b4ecd444b047fe7bd6c",
+     "bytes": 6201,
+     "mode": "immutable"
+    },
+    "src/nexus_alpha/sealed/text.py": {
+     "sha256": "091854cda5eafc6ec7f2290bfac5e5913bc5578421141384c21982c99a2d5561",
+     "bytes": 4911,
+     "mode": "immutable"
+    }
+   }
+  },
+  {
+   "id": "V2P-SEALED",
+   "study": "NEXUS Alpha V2-project (MAAI, superseded by v3)",
+   "kind": "historical-window",
+   "status": "INFO",
+   "market": "US",
+   "information_dates": {
+    "start": "2023-01-03",
+    "end": "2026-10-02"
+   },
+   "rule": "Registered and never opened, but the US market period is already exposed by V1/TriFrame and v3. Not enforced unless the owner revives the V2-project.",
+   "source": {
+    "repo": "C:/Users/harsh/nexus-alpha-v2",
+    "commit": "d241c41"
+   }
+  },
+  {
+   "id": "AX-IN-HIST",
+   "study": "Alpha X / GENESIS",
+   "kind": "historical-window",
+   "status": "PROPOSED",
+   "lanes": [
+    "bars"
+   ],
+   "market": "IN",
+   "universe": {
+    "rule": "all NSE/BSE equities and indices"
+   },
+   "information_dates": {
+    "start": "2025-01-01",
+    "end": "2026-11-30"
+   },
+   "rule": "Locked before any India research. Development uses information dates <= 2024-12-31. Opened once, after the G5 design freeze, by the owner. Enforced from today even while PROPOSED.",
+   "exposure": "Owner and AI assistants know the broad 2025-26 Indian market path from news; automated search cannot read the vault."
+  },
+  {
+   "id": "AX-IN-FWD",
+   "study": "Alpha X / GENESIS",
+   "kind": "forward-window",
+   "status": "PROPOSED",
+   "lanes": [
+    "bars"
+   ],
+   "market": "IN",
+   "universe": {
+    "rule": "all NSE/BSE equities and indices"
+   },
+   "information_dates": {
+    "start": "2026-12-01",
+    "end": null
+   },
+   "rule": "Daily/intraday bar labels from 2026-12-01 are forward evidence for the frozen candidates (G5). Recorder-only lanes (depth, option-chain snapshots, news, auction) follow AX-REC instead."
+  },
+  {
+   "id": "AX-REC",
+   "study": "Alpha X / GENESIS",
+   "kind": "recorded-lanes",
+   "status": "PROPOSED",
+   "lanes": [
+    "recorded"
+   ],
+   "market": "IN+US",
+   "information_dates": {
+    "start": "2027-03-01",
+    "end": null
+   },
+   "rule": "Recorder-only lanes have no history: recordings before 2027-03-01 are development, recordings from 2027-03-01 are locked until the owner opens them. Adjust the split date before the first LOB study is registered."
+  }
+ ]
+}

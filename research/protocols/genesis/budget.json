@@ -1,0 +1,16 @@
+{
+ "schema": "nexus.genesis_budget/1",
+ "authorised_by": "owner",
+ "authorisation": "Owner instruction 2026-12-03: 'Permit automated discovery and candidate training, but prohibit autonomous changes to production trading code, risk limits and live model deployment.' Follow-up: 'go full on end to end'.",
+ "scope": "EXPLORATORY ONLY. Confirmatory manifests, protected windows, live trading and production code are out of scope.",
+ "limits": {
+  "max_trials_per_run": 5000,
+  "max_runs_per_day": 20,
+  "max_wall_clock_s_per_run": 1800,
+  "max_cpu_hours_per_day": 4,
+  "max_gpu_hours": 0
+ },
+ "markets": {"US": {"information_date_max": "2026-11-30"}, "IN": {"information_date_max": "2024-12-31"}},
+ "expires": "2027-01-31",
+ "note": "Drafted by Claude from the owner's instruction; the owner may tighten or revoke it at any time by editing or deleting this file. Without this file the orchestrator refuses to run."
+}
