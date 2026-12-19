@@ -1,7 +1,7 @@
 # Nexus Alpha (Tangirala Terminal)
 
-### [Open the public dashboard](https://harshatangirala.github.io/nexus-alpha-production-version/)
-### [Try the interactive product demo (simulated data)](https://harshatangirala.github.io/nexus-alpha-production-version/demo/)
+### [Open the public dashboard](https://harshatangirala.github.io/nexus-alpha-terminal/)
+### [Try the interactive product demo (simulated data)](https://harshatangirala.github.io/nexus-alpha-terminal/demo/)
 
 The demo walks through every feature (market board, futures and options, AI paper fund, CIO desk, recommendations, workflow studio, alerts, market switch and an Arabic preview) using simulated numbers, clearly marked DEMO.
 

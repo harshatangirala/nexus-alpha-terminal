@@ -59,5 +59,5 @@ table{{border-collapse:collapse;width:100%;background:#fff;font-size:13px}}th,td
 <table><tr><th>Stock</th><th>Strategy</th><th>Type</th><th>Result</th><th>Status</th><th>Why it was bought</th></tr>{cards}</table>
 <h2>48 ideas, triaged</h2><p>Each idea from the Chief Investment Officer review was accepted or rejected with a reason.</p>
 <table><tr><th>#</th><th>Idea</th><th>Verdict</th><th>Reason</th></tr>{tri_rows}</table>
-<footer>Source: <a href="https://github.com/harshatangirala/nexus-alpha-production-version">github.com/harshatangirala/nexus-alpha-production-version</a>. Prototype built on the Indian market (NSE); US and other emerging markets planned. Arabic version planned.</footer></main></body></html>"""
+<footer>Source: <a href="https://github.com/harshatangirala/nexus-alpha-terminal">github.com/harshatangirala/nexus-alpha-terminal</a>. Prototype built on the Indian market (NSE); US and other emerging markets planned. Arabic version planned.</footer></main></body></html>"""
 open(sys.argv[1],'w',encoding='utf-8').write(html_doc); print(len(html_doc))
